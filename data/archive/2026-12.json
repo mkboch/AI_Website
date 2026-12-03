@@ -1,9 +1,2870 @@
 {
   "schema_version": 2,
   "month": "2026-12",
-  "updated_at": "2026-12-02T03:05:40.047031+00:00",
-  "item_count": 77,
+  "updated_at": "2026-12-03T07:51:07.360573+00:00",
+  "item_count": 153,
   "items": [
+    {
+      "id": "18c950f23a41bc810228",
+      "title": "CoLSI: A benchmark for cooperative UAV landing perception and surface tilt estimation",
+      "url": "https://arxiv.org/abs/2612.02653",
+      "source": "arXiv - Computer Vision",
+      "source_id": "arxiv_cv",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-03T05:00:00+00:00",
+      "category": "Trustworthy AI",
+      "categories": [
+        "Trustworthy AI"
+      ],
+      "tags": [
+        "Trustworthy AI",
+        "Safety",
+        "Evaluation",
+        "Vision"
+      ],
+      "excerpt": "Cooperative unmanned aerial vehicle (UAV) landing requires identifying target markers and measuring the tilt of their supporting surfaces. Perspective and camera pose create ambiguity between appearance and physical slope, while inclined contact introduces risks of sliding, overturning, and rotor strikes. We introduce CoLSI, the first benchmark for jointly perceiving the class, complete…",
+      "authors": [
+        "Zhongtian Wang, Yiquan Wu, Shipeng Zhou"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [
+        "https://arxiv.org/static/browse/0.3.4/images/icons/social/bibsonomy.png",
+        "https://arxiv.org/static/browse/0.3.4/images/icons/social/reddit.png"
+      ],
+      "arxiv_id": "2612.02653",
+      "relevance_score": 78.7,
+      "freshness_score": 100.0,
+      "priority_score": 78.7,
+      "priority_label": "Relevant",
+      "rank": 31
+    },
+    {
+      "id": "adea80884f9a92581ccb",
+      "title": "LLM Report Pseudo-Labeling for Multi-Label Knee MRI Classification: Shared Errors, Bounded Student Gains, and Evaluation Pitfalls",
+      "url": "https://arxiv.org/abs/2612.03312",
+      "source": "arXiv - Image and Video Processing",
+      "source_id": "arxiv_imaging",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-03T05:00:00+00:00",
+      "category": "Medical Imaging",
+      "categories": [
+        "Medical Imaging",
+        "Foundation Models"
+      ],
+      "tags": [
+        "Medical Imaging",
+        "LLM",
+        "Agents",
+        "Evaluation",
+        "Imaging",
+        "Education",
+        "Vision"
+      ],
+      "excerpt": "Free-text radiology reports offer cheap supervision for imaging models, and LLMs make extraction easy to scale. We retrospectively audit whether stronger or more elaborate report labelers improve image models in the RSNA 2026 Knee Abnormality Detection challenge (4,407 knee MRI studies, 12 findings, 58 image-adjudicated studies [GT58], no test reports), plus prospective prompt-ablation,…",
+      "authors": [
+        "Sanghyeok Park, Hyekyo Jeong, Seungchan Baek, Kanghoun Lee, Eunchan Hwang, Namkug Kim"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.03312",
+      "relevance_score": 82.0,
+      "freshness_score": 100.0,
+      "priority_score": 78.0,
+      "priority_label": "Relevant",
+      "rank": 39
+    },
+    {
+      "id": "327ccc94c936f130d981",
+      "title": "EGAL: Evidence-Grounded Multi-Agent Adversarial Learning at Inference Time for Research Ideation",
+      "url": "https://arxiv.org/abs/2612.03867",
+      "source": "arXiv - Computation and Language",
+      "source_id": "arxiv_cl",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-03T05:00:00+00:00",
+      "category": "AI Agents",
+      "categories": [
+        "AI Agents",
+        "Trustworthy AI",
+        "Foundation Models"
+      ],
+      "tags": [
+        "AI Agents",
+        "LLM",
+        "Agents"
+      ],
+      "excerpt": "Large language models have shown promise in automating research ideation, yet their quality is fundamentally constrained by the frozen parametric knowledge encoded during pre-training. We introduce EGAL (Evidence-Grounded Adversarial Learning), an inference-time multi-agent framework that addresses this limitation by grounding every adversarial optimisation step in dynamically retrieved…",
+      "authors": [
+        "Riasad Alvi, Md. Ahashan Habib, Md. Faiyaz Abdullah Sayeedi"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.03867",
+      "relevance_score": 73.8,
+      "freshness_score": 100.0,
+      "priority_score": 76.2,
+      "priority_label": "Relevant",
+      "rank": 68
+    },
+    {
+      "id": "b8611e38139eb3386578",
+      "title": "Aligning Arm-Guided Prosthetic Hands with Latent Human Intent through Uncertainty-Aware Semantic Reasoning",
+      "url": "https://arxiv.org/abs/2612.02685",
+      "source": "arXiv - Robotics",
+      "source_id": "arxiv_robotics",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-03T05:00:00+00:00",
+      "category": "Foundation Models",
+      "categories": [
+        "Foundation Models",
+        "Trustworthy AI",
+        "Robotics & Embodied AI"
+      ],
+      "tags": [
+        "Foundation Models",
+        "Multimodal",
+        "Safety",
+        "Vision",
+        "Reasoning"
+      ],
+      "excerpt": "Vision-based semi-autonomous prosthetic hands aim to reduce the user's control burden by managing grasp and release while the user guides the arm. However, existing controllers rely on proximity cues or learned motion patterns that may not capture the semantic context of the interaction, leading to wrong decisions misaligned with the user's intent in various tasks of real world. Precise…",
+      "authors": [
+        "Zhaoda Du, Michael Bowman, Xiaoli Zhang"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.02685",
+      "relevance_score": 73.8,
+      "freshness_score": 100.0,
+      "priority_score": 75.9,
+      "priority_label": "Relevant",
+      "rank": 108
+    },
+    {
+      "id": "bb734dbbfd471728401b",
+      "title": "Guide as You Go: Experience-Driven Streaming Guidance for Mathematical Reasoning",
+      "url": "https://arxiv.org/abs/2612.02997",
+      "source": "arXiv - Computation and Language",
+      "source_id": "arxiv_cl",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-03T05:00:00+00:00",
+      "category": "AI Policy & Governance",
+      "categories": [
+        "AI Policy & Governance",
+        "Foundation Models"
+      ],
+      "tags": [
+        "AI Policy & Governance",
+        "LLM",
+        "Reasoning",
+        "Regulation"
+      ],
+      "excerpt": "In multistep mathematical reasoning, each step builds on earlier ones. An early error can carry over to later steps and compound until the reasoning fails. An important question for reliable reasoning is how to use past corrections to recognize steps that are prone to error and decide when to prompt a model to check its work before it proceeds. We introduce E2SG (Experience to Streaming…",
+      "authors": [
+        "Rui Zou"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.02997",
+      "relevance_score": 59.0,
+      "freshness_score": 100.0,
+      "priority_score": 73.0,
+      "priority_label": "Relevant",
+      "rank": 163
+    },
+    {
+      "id": "151083f88d2e23d7d884",
+      "title": "Structure-Centric Event Representation for Event-Mask-Annotation-Free Instance Segmentation",
+      "url": "https://arxiv.org/abs/2612.03261",
+      "source": "arXiv - Artificial Intelligence",
+      "source_id": "arxiv_ai",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-03T05:00:00+00:00",
+      "category": "Trustworthy AI",
+      "categories": [
+        "Trustworthy AI"
+      ],
+      "tags": [
+        "Trustworthy AI",
+        "Safety",
+        "Vision"
+      ],
+      "excerpt": "The sparse and asynchronous nature of event streams makes dense annotation difficult, leading to a persistent shortage of labeled data for supervised event segmentation. Event-Mask-Annotation-Free (EMAF) learning offers a promising alternative, yet existing methods either reconstruct pseudo-images or transfer knowledge directly to event voxels. The former often introduces artifacts and…",
+      "authors": [
+        "Zongze Wu, Chao Qu, Jingyuan Zhang, Baofeng Jia, Xiaoyu Chen, Jing Han"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.03261",
+      "relevance_score": 78.7,
+      "freshness_score": 100.0,
+      "priority_score": 77.6,
+      "priority_label": "Relevant",
+      "rank": 42
+    },
+    {
+      "id": "b1209763666d2108278e",
+      "title": "Accelerating Complex-valued Uncertainty Estimation via Sparsity Exploration and Exploitation",
+      "url": "https://arxiv.org/abs/2612.02622",
+      "source": "arXiv - Machine Learning",
+      "source_id": "arxiv_ml",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-03T05:00:00+00:00",
+      "category": "Medical Imaging",
+      "categories": [
+        "Medical Imaging",
+        "AI Systems & Hardware"
+      ],
+      "tags": [
+        "Medical Imaging",
+        "Hardware"
+      ],
+      "excerpt": "Magnetic resonance fingerprinting (MRF) estimates multiple tissue parameters from complex-valued signals and is increasingly explored for quantitative imaging in oncology and radiotherapy. Complex-valued neural networks (CVNNs) process these signals to predict tissue parameters while preserving the coupling between their real and imaginary parts, but their predictions are deterministic…",
+      "authors": [
+        "Zehuan Zhang, Quan Deng, Wenxi Gao, Hao Mark Chen, Andreas Wetscherek, Ce Guo, Zhiqiang Que, Wayne Luk"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.02622",
+      "relevance_score": 82.0,
+      "freshness_score": 100.0,
+      "priority_score": 76.8,
+      "priority_label": "Relevant",
+      "rank": 51
+    },
+    {
+      "id": "4a2730d66b0fb80168b2",
+      "title": "AscendInfraBench: Benchmarking Coding Agents for Full-Lifecycle LLM Infrastructure Engineering on Ascend NPUs",
+      "url": "https://arxiv.org/abs/2612.03065",
+      "source": "arXiv - Artificial Intelligence",
+      "source_id": "arxiv_ai",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-03T05:00:00+00:00",
+      "category": "Foundation Models",
+      "categories": [
+        "Foundation Models",
+        "AI Agents"
+      ],
+      "tags": [
+        "Foundation Models",
+        "LLM"
+      ],
+      "excerpt": "We introduce a task construction method for evaluating coding agents on full-lifecycle LLM infrastructure engineering. Each task fixes the model workload, required computation, state transitions, and performance objectives while leaving implementation choices open. Using this method, we construct AscendInfraBench: 24 tasks on Ascend NPUs across Pre-Training, Reinforcement Learning (RL)…",
+      "authors": [
+        "Zechao Chen, Sijie Wang, Zheng Bian, Xiang Li, Runping Chen, Dabiao Huang, Zeyong Cai, Jianshe Zhang, Zhe Liu, Jiayu Pan, Yonghan Dong, Yaoyuan Wang"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.03065",
+      "relevance_score": 73.8,
+      "freshness_score": 100.0,
+      "priority_score": 76.2,
+      "priority_label": "Relevant",
+      "rank": 69
+    },
+    {
+      "id": "e578f5a8418b61112a96",
+      "title": "VALIGN: A Corpus-to-Behavior Framework for Predicting Multilingual LLM Value Responses",
+      "url": "https://arxiv.org/abs/2612.03227",
+      "source": "arXiv - Computation and Language",
+      "source_id": "arxiv_cl",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-03T05:00:00+00:00",
+      "category": "Foundation Models",
+      "categories": [
+        "Foundation Models"
+      ],
+      "tags": [
+        "Foundation Models",
+        "LLM"
+      ],
+      "excerpt": "Value benchmarks measure outputs but rarely connect them to pretraining evidence. We introduce VALIGN, a framework that estimates question-conditioned corpus stance through full-corpus lexical counting, reservoir sampling, stance judgment, and multilingual pooling. Pairing six BLOOM checkpoints with ROOTS, we show that measured corpus stance predicts model response distributions beyond…",
+      "authors": [
+        "Ming Zhang, Changhao Jiang, Yifei Cao, Yujiong Shen, Shunhua Zhao, Yuhui Wang, Jiayi Chen, Yueyuan Huang, Zhenghao Xiang, Mingxu Chai, Maxm Pan, Tao Gui, Qi Zhang, Xuanjing Huang"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.03227",
+      "relevance_score": 73.8,
+      "freshness_score": 100.0,
+      "priority_score": 76.2,
+      "priority_label": "Relevant",
+      "rank": 70
+    },
+    {
+      "id": "df556a6b5a26cfc2a881",
+      "title": "RACE: Real-Time Adaptive Camera Calibration via Control Theory",
+      "url": "https://arxiv.org/abs/2612.02807",
+      "source": "arXiv - Robotics",
+      "source_id": "arxiv_robotics",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-03T05:00:00+00:00",
+      "category": "Trustworthy AI",
+      "categories": [
+        "Trustworthy AI"
+      ],
+      "tags": [
+        "Trustworthy AI",
+        "Evaluation",
+        "Robotics",
+        "Vision"
+      ],
+      "excerpt": "Accurate camera intrinsics are fundamental to embodied perception systems, including autonomous robots, AR platforms, localization, 3D reconstruction, visual odometry, and manipulation. However, most systems rely on static offline calibration that assumes fixed camera parameters. In practice, intrinsics can deviate due to thermal effects, mechanical disturbances, zoom or focus changes,…",
+      "authors": [
+        "Hemant Kumar, Kaustubh Joshi, Nikhil Chopra"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.02807",
+      "relevance_score": 78.7,
+      "freshness_score": 100.0,
+      "priority_score": 75.8,
+      "priority_label": "Relevant",
+      "rank": 85
+    },
+    {
+      "id": "d48153e82e05fd5fcfb8",
+      "title": "Design of a Uniform Twisted-String Actuator for Robotic Motion",
+      "url": "https://arxiv.org/abs/2612.02803",
+      "source": "arXiv - Robotics",
+      "source_id": "arxiv_robotics",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-03T05:00:00+00:00",
+      "category": "Robotics & Embodied AI",
+      "categories": [
+        "Robotics & Embodied AI"
+      ],
+      "tags": [
+        "Robotics & Embodied AI",
+        "Robotics"
+      ],
+      "excerpt": "Twisted-string actuators (TSAs) offer considerable potential as compact, lightweight, and compliant actuators for robotic systems. Traditional TSAs are limited by nonlinear transmission, narrow usable stroke, and lifecycle constraints which have restricted their broader adoption in robotics. This work introduces the uniform twisted-string actuator (UTSA), in which the introduction of a…",
+      "authors": [
+        "Nils Roede, Jack Yan, Mark Yim"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.02803",
+      "relevance_score": 65.6,
+      "freshness_score": 100.0,
+      "priority_score": 73.7,
+      "priority_label": "Relevant",
+      "rank": 122
+    },
+    {
+      "id": "a216f1355772c87f5701",
+      "title": "HAViST: Heterogeneous Audio-Visual Spatial-Temporal Distillation",
+      "url": "https://arxiv.org/abs/2612.02732",
+      "source": "arXiv - Computer Vision",
+      "source_id": "arxiv_cv",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-03T05:00:00+00:00",
+      "category": "AI4Education",
+      "categories": [
+        "AI4Education",
+        "Foundation Models"
+      ],
+      "tags": [
+        "AI4Education",
+        "LLM",
+        "Multimodal",
+        "Education",
+        "Vision"
+      ],
+      "excerpt": "Efficient audio-visual perception is essential for real-time multimodal understanding in resource-constrained applications. To this end, audio-visual adaptation offers a lightweight solution, yet they typically learn cross-modal interactions separately for each task. Meanwhile, multimodal large language models (MLLMs) offer rich priors but are costly to deploy. We propose Heterogeneous…",
+      "authors": [
+        "Yifan Li, Zheda Mai, Yu Kong"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.02732",
+      "relevance_score": 72.2,
+      "freshness_score": 100.0,
+      "priority_score": 73.8,
+      "priority_label": "Relevant",
+      "rank": 145
+    },
+    {
+      "id": "f4152a4f6d963e55b45e",
+      "title": "SparseGUI: Accelerating Long-Horizon GUI Agents with Learned Sparse Attention",
+      "url": "https://arxiv.org/abs/2612.02762",
+      "source": "arXiv - Computer Vision",
+      "source_id": "arxiv_cv",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-03T05:00:00+00:00",
+      "category": "AI Systems & Hardware",
+      "categories": [
+        "AI Systems & Hardware"
+      ],
+      "tags": [
+        "AI Systems & Hardware",
+        "Evaluation",
+        "Vision",
+        "Hardware"
+      ],
+      "excerpt": "Graphical user interface (GUI) agents often need precise visual details from screenshots observed many steps earlier. Retaining the full screenshot history preserves this evidence but increases attention costs, while truncating or downsampling history risks losing important visual information. We introduce SparseGUI, a learned query-aware sparse attention framework that accelerates GUI…",
+      "authors": [
+        "Qianran Ma, Xiao Liang, Lu Lu, Lyle Ungar"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.02762",
+      "relevance_score": 59.0,
+      "freshness_score": 100.0,
+      "priority_score": 71.7,
+      "priority_label": "Relevant",
+      "rank": 185
+    },
+    {
+      "id": "451f00e8595dd6cf5bf4",
+      "title": "Beyond Standard Greek: Adapting Whisper for Greek Dialects through Curriculum Multitask Learning",
+      "url": "https://arxiv.org/abs/2612.03953",
+      "source": "arXiv - Computation and Language",
+      "source_id": "arxiv_cl",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-03T05:00:00+00:00",
+      "category": "AI Policy & Governance",
+      "categories": [
+        "AI Policy & Governance"
+      ],
+      "tags": [
+        "AI Policy & Governance"
+      ],
+      "excerpt": "In this work, we investigate training strategies for improved Whisper adaptation for Greek dialects under low-resource constraints. We propose a unified framework that integrates three pillars: data augmentation with an adjacent donor language, multitask learning (joint speech recognition and translation), and a staged curriculum. Our curriculum is implemented as a progressive training…",
+      "authors": [
+        "Antigoni Klimi, Dimitrios Damianos, Stavros Bompolas, Vivian Stamou, Stella Markantonatou, Vassilis Katsouros, Georgios Paraskevopoulos"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.03953",
+      "relevance_score": 59.0,
+      "freshness_score": 100.0,
+      "priority_score": 69.9,
+      "priority_label": "Latest",
+      "rank": 204
+    },
+    {
+      "id": "837c26b9e72b5628d3df",
+      "title": "Beyond Visual Hallucinations: Benchmarking Video Understanding via Knowledge Conflicts",
+      "url": "https://arxiv.org/abs/2612.03202",
+      "source": "arXiv - Computer Vision",
+      "source_id": "arxiv_cv",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-03T05:00:00+00:00",
+      "category": "Trustworthy AI",
+      "categories": [
+        "Trustworthy AI",
+        "Foundation Models"
+      ],
+      "tags": [
+        "Trustworthy AI",
+        "LLM",
+        "Evaluation",
+        "Vision",
+        "Reasoning"
+      ],
+      "excerpt": "Video understanding is a fundamental capability of video large language models (Video-LLMs), yet existing benchmarks largely rely on videos consistent with real-world knowledge, making it difficult to distinguish genuine visual understanding from reliance on memorized knowledge. Recent efforts have explored counterfactual videos to stress-test model generalization, but often introduce…",
+      "authors": [
+        "Haozhe Zhang, Yibo Luo, Mingda Chen"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.03202",
+      "relevance_score": 78.7,
+      "freshness_score": 100.0,
+      "priority_score": 77.6,
+      "priority_label": "Relevant",
+      "rank": 43
+    },
+    {
+      "id": "4704a7289d5686fd0912",
+      "title": "Predicting Sepsis in Low-Resource Environments: A Deployable, Light Mixture of Experts Model",
+      "url": "https://arxiv.org/abs/2612.02472",
+      "source": "arXiv - Machine Learning",
+      "source_id": "arxiv_ml",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-03T05:00:00+00:00",
+      "category": "Medical AI",
+      "categories": [
+        "Medical AI",
+        "Trustworthy AI"
+      ],
+      "tags": [
+        "Medical AI",
+        "Evaluation"
+      ],
+      "excerpt": "Background: Sepsis is a leading cause of mortality inside and outside hospital settings worldwide. Because laboratory panels require specialized equipment and introduce diagnostic delays, there is an urgent need for a deployable machine learning model capable of predicting sepsis within the first 30 minutes of patient arrival using only routine vital signs and triage chief complaints.…",
+      "authors": [
+        "Shayan Bijad, M. Amin Khalilpour, Maryam Lotfi Shahreza, Iyad Sultan"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.02472",
+      "relevance_score": 78.7,
+      "freshness_score": 100.0,
+      "priority_score": 77.6,
+      "priority_label": "Relevant",
+      "rank": 44
+    },
+    {
+      "id": "4eabe9a0b42e50d48b21",
+      "title": "LoRetta: A Foundation Model and Extensive Dataset for Global-Scale Remote Sensing Dense Image Matching",
+      "url": "https://arxiv.org/abs/2608.04106",
+      "source": "arXiv - Image and Video Processing",
+      "source_id": "arxiv_imaging",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-03T05:00:00+00:00",
+      "category": "Foundation Models",
+      "categories": [
+        "Foundation Models",
+        "Computer Vision"
+      ],
+      "tags": [
+        "Foundation Models",
+        "Evaluation",
+        "Vision"
+      ],
+      "excerpt": "arXiv:2608.04106v2 Announce Type: replace-cross Abstract: Dense image matching establishes pixel-wise correspondences and underpins broad applications in computer vision and photogrammetry. However, extending dense matching to global-scale remote sensing remains challenging because image pairs may differ in acquisition time, season, viewpoint, spatial resolution, and land-cover state.…",
+      "authors": [
+        "Siwei Yu, Han Guo, Zhenwei Shi, Zhengxia Zou"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2608.04106",
+      "relevance_score": 73.8,
+      "freshness_score": 100.0,
+      "priority_score": 77.2,
+      "priority_label": "Relevant",
+      "rank": 48
+    },
+    {
+      "id": "cd88ceb87d62c6d6c3be",
+      "title": "VoxLQ: Longitudinal Brain MRI Interpolation with Actual Follow-Up Intervals and Native 3D Quadratic Deformation",
+      "url": "https://arxiv.org/abs/2612.02957",
+      "source": "arXiv - Computer Vision",
+      "source_id": "arxiv_cv",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-03T05:00:00+00:00",
+      "category": "Medical Imaging",
+      "categories": [
+        "Medical Imaging"
+      ],
+      "tags": [
+        "Medical Imaging",
+        "Evaluation",
+        "Imaging",
+        "Vision"
+      ],
+      "excerpt": "Missing scans in longitudinal MRI follow-up studies of Alzheimer's disease disrupt the continuous observation of subject-specific brain structural evolution. Accurately reconstructing these scans poses two key mismatches. At the temporal level, conventional frame interpolation assumes uniformly spaced observations, whereas longitudinal MRI is acquired at irregular follow-up intervals,…",
+      "authors": [
+        "Xuyang Zheng, Yuchao Xia, Xiaoyong Zhang, Guosong Zhu, Yi Ding"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.02957",
+      "relevance_score": 82.0,
+      "freshness_score": 100.0,
+      "priority_score": 76.8,
+      "priority_label": "Relevant",
+      "rank": 52
+    },
+    {
+      "id": "9f40ab2aa620760237ff",
+      "title": "SmartX: an open vision-language foundation model for real-world multi-anatomy X-ray interpretation",
+      "url": "https://arxiv.org/abs/2612.03177",
+      "source": "arXiv - Computer Vision",
+      "source_id": "arxiv_cv",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-03T05:00:00+00:00",
+      "category": "Medical Imaging",
+      "categories": [
+        "Medical Imaging",
+        "Foundation Models"
+      ],
+      "tags": [
+        "Medical Imaging",
+        "Multimodal",
+        "Medical",
+        "Imaging",
+        "Vision"
+      ],
+      "excerpt": "Routine radiographic interpretation spans diverse anatomical regions, yet existing foundation models have largely focused on chest imaging with limited clinical evidence elsewhere. Here we present SmartX, an open vision-language foundation model pretrained on 2.7 million radiographs with paired reports spanning 10 anatomical regions. Across 78 tasks covering classification, detection,…",
+      "authors": [
+        "Zhixuan Chen, Weihong Huang, Moo Hyun Son, Sunan He, Yequan Bie, Haibo Jin, Junlin Hou, Linshan Wu, Yihui Wang, Yuxiang Nie, Shu Yang, Zelin Qiu, Bin Li, Linglong Chen, Qiang Ye, Rui Zhang, Xiao Liang, Yanyan Zhu, Zheng Bi, Zhiruo Zhang, Haimei Chen, Kanrong Yang, Nianlan Cheng, Wenjian Tang, Yixiu Pei, Chenlei Zhang, Chun Lei, Fang Yu, Feifei Zhou, Huafang Guan, Jianlong Ouyang, Jie Xu, Ting He, Yinsheng Wu, Keith Wan-Hang Chiu, Neeraj Ramesh Mahboobani, Varut Vardhanabhuti, Lin Wu, Yinghua Zhao, Hao Chen"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.03177",
+      "relevance_score": 82.0,
+      "freshness_score": 100.0,
+      "priority_score": 76.8,
+      "priority_label": "Relevant",
+      "rank": 53
+    },
+    {
+      "id": "29683c686063b013ff31",
+      "title": "Finite Element Modeling of Gliomas from Multimodal MRI for Biomechanical Analysis",
+      "url": "https://arxiv.org/abs/2612.04068",
+      "source": "arXiv - Image and Video Processing",
+      "source_id": "arxiv_imaging",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-03T05:00:00+00:00",
+      "category": "Medical Imaging",
+      "categories": [
+        "Medical Imaging"
+      ],
+      "tags": [
+        "Medical Imaging",
+        "Multimodal",
+        "Imaging",
+        "Vision"
+      ],
+      "excerpt": "Patient-specific biomechanical modeling is becoming more important in neurosurgical oncology. Gliomas disrupt brain mechanics, causing deformation, mass effect, and infiltration that complicate surgery, therapy planning, and outcome prediction. Capturing these biomechanical changes is essential for individualized characterization. To develop a voxel-consistent MRI-to-FEA pipeline that…",
+      "authors": [
+        "Enamul H. Bhuiyan, Md Mazder Rahman"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.04068",
+      "relevance_score": 82.0,
+      "freshness_score": 100.0,
+      "priority_score": 76.8,
+      "priority_label": "Relevant",
+      "rank": 54
+    },
+    {
+      "id": "f0d64a86e31dfcc9bbef",
+      "title": "ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents",
+      "url": "https://arxiv.org/abs/2612.03336",
+      "source": "arXiv - Computation and Language",
+      "source_id": "arxiv_cl",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-03T05:00:00+00:00",
+      "category": "AI Agents",
+      "categories": [
+        "AI Agents"
+      ],
+      "tags": [
+        "AI Agents",
+        "Evaluation",
+        "Open Source"
+      ],
+      "excerpt": "Coding agents are moving from issue-level fixes to long-horizon development, but training environments with real-project complexity, clear goals, runnable workspaces, and reliable evaluation remain scarce. We introduce ProgramGen, a scalable and efficient pipeline that turns real repositories into such environments, where coding agents learn forward and reverse engineering. In forward…",
+      "authors": [
+        "Conghao Xiong, Chaofan Tao, Jierun Chen, Yuxin Jiang, Ruoyu Wang, Sidi Yang, Xiao-Hui Li, Lifeng Shang, Hao Chen, Joseph J. Y. Sung, Haoli Bai, Irwin King"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.03336",
+      "relevance_score": 73.8,
+      "freshness_score": 100.0,
+      "priority_score": 76.2,
+      "priority_label": "Relevant",
+      "rank": 71
+    },
+    {
+      "id": "22bd19151d8c65cff6c4",
+      "title": "ReAgent: Closed-Loop Self-Healing for Open-Weight Tool-Calling Agents, from Structural Hallucinations to Decision Errors",
+      "url": "https://arxiv.org/abs/2612.02795",
+      "source": "arXiv - Machine Learning",
+      "source_id": "arxiv_ml",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-03T05:00:00+00:00",
+      "category": "Trustworthy AI",
+      "categories": [
+        "Trustworthy AI",
+        "AI4Education"
+      ],
+      "tags": [
+        "Trustworthy AI",
+        "Evaluation",
+        "Education"
+      ],
+      "excerpt": "When language-model agents can modify databases, hallucinations manifest as erroneous actions. Untuned, Aya Expanse 32B solves 14.5% of {\\tau} 2-bench's customer-service test tasks, and 95% of its conversations invoke an unavailable tool, fabricate an argument or repeat a failed call. We present ReAgent, a closed loop in which a rule-based classifier localises failures, an open-weight…",
+      "authors": [
+        "Charlie Galvin, Katie Kitchen, Chiara Picardi"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.02795",
+      "relevance_score": 78.7,
+      "freshness_score": 100.0,
+      "priority_score": 75.8,
+      "priority_label": "Relevant",
+      "rank": 86
+    },
+    {
+      "id": "4440f7e674837773ebad",
+      "title": "Mid-JEPA: Learning Representations and Control through Multiscale Goal Decomposition",
+      "url": "https://arxiv.org/abs/2612.03235",
+      "source": "arXiv - Machine Learning",
+      "source_id": "arxiv_ml",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-03T05:00:00+00:00",
+      "category": "Robotics & Embodied AI",
+      "categories": [
+        "Robotics & Embodied AI"
+      ],
+      "tags": [
+        "Robotics & Embodied AI",
+        "Robotics",
+        "Vision"
+      ],
+      "excerpt": "Visual goal-conditioned control is a fundamental problem in embodied intelligence, bridging visual perception and goal-directed control. Prior work has used planning and goal decomposition to improve control, and dynamics modeling to learn visual representations; we explore whether goal decomposition and dynamics modeling can jointly shape representations for control. We introduce the…",
+      "authors": [
+        "Jiazhe Hu, Donghai Hong, Jingqi Wang, Chenlong Song, Yaodong Yang, Juntao Dai, Jiaming Ji, Boyuan Chen"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.03235",
+      "relevance_score": 65.6,
+      "freshness_score": 100.0,
+      "priority_score": 73.7,
+      "priority_label": "Relevant",
+      "rank": 123
+    },
+    {
+      "id": "4e7bc16514159698fde4",
+      "title": "Situated Learning: Grounding Actions in Task Context",
+      "url": "https://arxiv.org/abs/2612.03264",
+      "source": "arXiv - Robotics",
+      "source_id": "arxiv_robotics",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-03T05:00:00+00:00",
+      "category": "Robotics & Embodied AI",
+      "categories": [
+        "Robotics & Embodied AI"
+      ],
+      "tags": [
+        "Robotics & Embodied AI",
+        "Multimodal"
+      ],
+      "excerpt": "Robot demonstrations encode actions together with the local goals, contact relations, and physical conditions that connect successive operations. Recovering this structure from continuous, multi-view recordings is difficult because decisive evidence is brief and demonstrations may follow different task paths. We introduce Situated Learning, a demonstration-driven framework that learns…",
+      "authors": [
+        "Guochen Xu, Xuyuan Li, Yushen Huang, Sixuan Zhao, Qingqian Tu, Hongyu Li, Yangyi Zhang, Liang Liu, Yang Yang"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.03264",
+      "relevance_score": 65.6,
+      "freshness_score": 100.0,
+      "priority_score": 73.7,
+      "priority_label": "Relevant",
+      "rank": 124
+    },
+    {
+      "id": "536eaa8d9739e8036965",
+      "title": "Vistral: Streaming Egocentric Video Generation Grounded in Exocentric 3D",
+      "url": "https://arxiv.org/abs/2612.03175",
+      "source": "arXiv - Computer Vision",
+      "source_id": "arxiv_cv",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-03T05:00:00+00:00",
+      "category": "Computer Vision",
+      "categories": [
+        "Computer Vision",
+        "Trustworthy AI"
+      ],
+      "tags": [
+        "Computer Vision",
+        "Vision",
+        "Hardware"
+      ],
+      "excerpt": "Video generation models often synthesize visually plausible yet scene-inconsistent content, hallucinating unobserved regions from learned priors. Over long autoregressive roll-outs, these hallucinations compound and cause the generated video to drift away from the actual environment. A simultaneous third-person exocentric video provides an independent observation of the physical scene…",
+      "authors": [
+        "Yunyi Chen, Yang Gao, Wuyang Li, Yu-Cheng Chou, Xingrui Wang, Jiahao Wang, Jinghao Zheng, Shengze Jiang, Alexandre Alahi"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.03175",
+      "relevance_score": 65.6,
+      "freshness_score": 100.0,
+      "priority_score": 71.9,
+      "priority_label": "Relevant",
+      "rank": 156
+    },
+    {
+      "id": "e3b1eb4699f686c4f74f",
+      "title": "AdaOPD: Mitigating Language-Style Gap in On-Policy Distillation for Medical VLM Post-Training",
+      "url": "https://arxiv.org/abs/2612.02892",
+      "source": "arXiv - Computer Vision",
+      "source_id": "arxiv_cv",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-03T05:00:00+00:00",
+      "category": "Medical Imaging",
+      "categories": [
+        "Medical Imaging",
+        "Foundation Models"
+      ],
+      "tags": [
+        "Medical Imaging",
+        "Multimodal",
+        "Medical",
+        "Imaging",
+        "Education",
+        "Vision"
+      ],
+      "excerpt": "Distilling specialist medical vision-language models (VLMs) can transfer radiology report generation and visual question answering (VQA) to a single compact model. On-policy distillation (OPD) gives the student token-level feedback on its own responses. For a specialist teacher, this feedback mixes the effect of visual evidence with a mismatch in the writing style between the student…",
+      "authors": [
+        "Cheng Wan, Chenjun Li, Haomiao Chen, Rachit Saluja, Fengbei Liu, Johannes C. Paetzold, Qingyu Zhao"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.02892",
+      "relevance_score": 82.0,
+      "freshness_score": 100.0,
+      "priority_score": 76.8,
+      "priority_label": "Relevant",
+      "rank": 55
+    },
+    {
+      "id": "d9cebf9db48f5b72ca85",
+      "title": "Active Sampling for MRI-based Sequential Decision Making",
+      "url": "https://arxiv.org/abs/2505.04586",
+      "source": "arXiv - Image and Video Processing",
+      "source_id": "arxiv_imaging",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-03T05:00:00+00:00",
+      "category": "Medical Imaging",
+      "categories": [
+        "Medical Imaging"
+      ],
+      "tags": [
+        "Medical Imaging",
+        "Evaluation",
+        "Imaging"
+      ],
+      "excerpt": "Despite the superior diagnostic capability of Magnetic Resonance Imaging (MRI), its use as a Point-of-Care (PoC) device remains limited by high cost and complexity. To enable such a future by reducing the magnetic field strength, one key approach will be to improve sampling strategies. Previous work has shown that it is possible to make diagnostic decisions directly from k-space with…",
+      "authors": [
+        "Yuning Du, Jingshuai Liu, Rohan Dharmakumar, Sotirios A. Tsaftaris"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2505.04586",
+      "relevance_score": 82.0,
+      "freshness_score": 100.0,
+      "priority_score": 76.8,
+      "priority_label": "Relevant",
+      "rank": 56
+    },
+    {
+      "id": "0b1a1dcc071ba2706be8",
+      "title": "Agent Control as Code: A Declarative Specification for Cross-Plane Agent Governance",
+      "url": "https://arxiv.org/abs/2612.03493",
+      "source": "arXiv - Artificial Intelligence",
+      "source_id": "arxiv_ai",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-03T05:00:00+00:00",
+      "category": "Foundation Models",
+      "categories": [
+        "Foundation Models",
+        "Trustworthy AI"
+      ],
+      "tags": [
+        "Foundation Models",
+        "LLM",
+        "Safety",
+        "Evaluation",
+        "Reasoning"
+      ],
+      "excerpt": "Autonomous AI systems often scatter operational rules across reasoning harnesses, authorization gateways, coordination services, and execution targets. This normative fragmentation breaks cross-plane alignment, causing authority drift (admitting unauthorized actions) or discretion loss (blocking delegated ones). We introduce Agent Control as Code (ACaC), an implementation-independent…",
+      "authors": [
+        "Jun He, Deying Yu"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.03493",
+      "relevance_score": 73.8,
+      "freshness_score": 100.0,
+      "priority_score": 76.2,
+      "priority_label": "Relevant",
+      "rank": 72
+    },
+    {
+      "id": "342f1e195eca7990823d",
+      "title": "Certify the decision, not the outcome: Bayesian experimental design on search graphs",
+      "url": "https://arxiv.org/abs/2612.02877",
+      "source": "arXiv - Machine Learning",
+      "source_id": "arxiv_ml",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-03T05:00:00+00:00",
+      "category": "AI Agents",
+      "categories": [
+        "AI Agents"
+      ],
+      "tags": [
+        "AI Agents",
+        "Agents",
+        "Science"
+      ],
+      "excerpt": "An initial action can be optimal without its best continuation being known. Conventional Monte Carlo tree search duplicates shared continuations when unfolding graphs into trees, while naive transposition handling can compromise convergence guarantees. Bayesian optimization typically targets optimal outcomes rather than the commitments that preserve access to them. We introduce Joint…",
+      "authors": [
+        "Aurelien Pelissier"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.02877",
+      "relevance_score": 73.8,
+      "freshness_score": 100.0,
+      "priority_score": 76.2,
+      "priority_label": "Relevant",
+      "rank": 73
+    },
+    {
+      "id": "274b9f1665c3ec53b299",
+      "title": "CONMAN: Steering LLM Agent Actions via Contrastive World Model Manipulation",
+      "url": "https://arxiv.org/abs/2612.03051",
+      "source": "arXiv - Machine Learning",
+      "source_id": "arxiv_ml",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-03T05:00:00+00:00",
+      "category": "Foundation Models",
+      "categories": [
+        "Foundation Models",
+        "Robotics & Embodied AI"
+      ],
+      "tags": [
+        "Foundation Models",
+        "LLM",
+        "Evaluation"
+      ],
+      "excerpt": "Large language model (LLM) agents can enhance action planning by leveraging a world model (WM) to predict the resulting next state for each candidate action, which is then scored by an evaluator to guide action selection. However, this emerging paradigm introduces a new attack surface when WM training is outsourced to potentially adversarial third parties due to limited computational…",
+      "authors": [
+        "Haoyu He, Fengqing Jiang, Radha Poovendran, Zhen Xiang"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.03051",
+      "relevance_score": 73.8,
+      "freshness_score": 100.0,
+      "priority_score": 76.2,
+      "priority_label": "Relevant",
+      "rank": 74
+    },
+    {
+      "id": "78b65663bba64fd971c0",
+      "title": "Variable-size Discovery and Representation of Atomic Propositions",
+      "url": "https://arxiv.org/abs/2612.04123",
+      "source": "arXiv - Computation and Language",
+      "source_id": "arxiv_cl",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-03T05:00:00+00:00",
+      "category": "Computer Vision",
+      "categories": [
+        "Computer Vision"
+      ],
+      "tags": [
+        "Computer Vision",
+        "Evaluation",
+        "Vision"
+      ],
+      "excerpt": "Sentence embeddings represent meaning as a single fixed-size vector, regardless of the complexity of the input sentence. This design compresses all propositional structure into a single point, losing part of the internal structure of the sentence in the process. To address this, we introduce Atomic Proposition Embeddings (APE) to dynamically discover and encode atomic propositions in…",
+      "authors": [
+        "Francesco Ortame, Roberto Navigli"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.04123",
+      "relevance_score": 65.6,
+      "freshness_score": 100.0,
+      "priority_score": 73.7,
+      "priority_label": "Relevant",
+      "rank": 121
+    },
+    {
+      "id": "97ea81c243f71b3c9f15",
+      "title": "Simulate, Render, Measure: A Video Generation Agent That Measures Its Own Physics",
+      "url": "https://arxiv.org/abs/2612.03471",
+      "source": "arXiv - Artificial Intelligence",
+      "source_id": "arxiv_ai",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-03T05:00:00+00:00",
+      "category": "Computer Vision",
+      "categories": [
+        "Computer Vision",
+        "Foundation Models",
+        "Trustworthy AI"
+      ],
+      "tags": [
+        "Computer Vision",
+        "LLM",
+        "Multimodal",
+        "Vision"
+      ],
+      "excerpt": "Video generators can render a convincing bouncing ball, but its motion rarely follows the prompt. Recent agents simulate the motion first and have a generator render it, but none checks the delivered video against its simulation, and the generator can drift from it. We introduce PhysVideo, an agent that also measures acceleration, period and rebound ratio in each generated video and…",
+      "authors": [
+        "Xin Li, Yuchen Xie, Hao Jiang, Wei Chow, Jia-Wang Bian, Chau Yuen"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.03471",
+      "relevance_score": 65.6,
+      "freshness_score": 100.0,
+      "priority_score": 73.7,
+      "priority_label": "Relevant",
+      "rank": 134
+    },
+    {
+      "id": "62b6091503b3d0f2a0a5",
+      "title": "Beyond Binary Benchmarks: Telemetry-Grounded Evaluation of On-Device Computer-Using Agents",
+      "url": "https://arxiv.org/abs/2612.02758",
+      "source": "arXiv - Artificial Intelligence",
+      "source_id": "arxiv_ai",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-03T05:00:00+00:00",
+      "category": "AI Systems & Hardware",
+      "categories": [
+        "AI Systems & Hardware",
+        "Foundation Models"
+      ],
+      "tags": [
+        "AI Systems & Hardware",
+        "Evaluation",
+        "Hardware"
+      ],
+      "excerpt": "Small Language Models (SLMs) are a natural component for on-device Computer-Using Agents (CUAs), keeping data local, working offline, and avoiding per-token cloud costs. Standard pass/fail benchmarks, measured on datacenter GPUs, say little about whether such agents can actually run on client hardware. We characterize the UI-TARS CUA family on OSWorld across two hardware tiers, from…",
+      "authors": [
+        "Samreen Anjum, Muhammad Saad, Ibrahim AbuAlhaol, Gwenael Poitau"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.02758",
+      "relevance_score": 59.0,
+      "freshness_score": 100.0,
+      "priority_score": 69.9,
+      "priority_label": "Latest",
+      "rank": 176
+    },
+    {
+      "id": "ac986918aabd97b31e71",
+      "title": "Chest X-ray Triage with Attention-Augmented DenseNet-121: Separating Ranking Gains from Operating-Point Shifts",
+      "url": "https://arxiv.org/abs/2612.02748",
+      "source": "arXiv - Computer Vision",
+      "source_id": "arxiv_cv",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-03T05:00:00+00:00",
+      "category": "Medical Imaging",
+      "categories": [
+        "Medical Imaging"
+      ],
+      "tags": [
+        "Medical Imaging",
+        "Imaging"
+      ],
+      "excerpt": "Automated triage of chest radiographs must flag studies that need review without missing abnormal ones, a setting in which public labels are imbalanced and partly uncertain. We study a binary normal-versus-suspicious formulation on CheXpert and evaluate a DenseNet-121 backbone with convolutional block attention modules after each dense block, combined with contrast-limited adaptive…",
+      "authors": [
+        "Alikhan Nurkamal, Sultan Alshehhi, Bdour Babillie, Alaa Mostafa"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.02748",
+      "relevance_score": 82.0,
+      "freshness_score": 100.0,
+      "priority_score": 76.8,
+      "priority_label": "Relevant",
+      "rank": 57
+    },
+    {
+      "id": "012f6783fc93a5c5fe54",
+      "title": "High-Resolution and High-Precision CT Reconstruction Using Quantum Annealing under a Limited Qubit Budget",
+      "url": "https://arxiv.org/abs/2612.03117",
+      "source": "arXiv - Image and Video Processing",
+      "source_id": "arxiv_imaging",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-03T05:00:00+00:00",
+      "category": "Medical Imaging",
+      "categories": [
+        "Medical Imaging"
+      ],
+      "tags": [
+        "Medical Imaging",
+        "Imaging",
+        "Vision"
+      ],
+      "excerpt": "The use of Ising hardware, such as quantum annealers and coherent Ising machines, represents an emerging paradigm for computed tomography (CT) reconstruction. However, these devices are currently limited to solving quadratic unconstrained binary optimization (QUBO) problems of restricted size. Existing methods encode the intensity of each pixel with multiple qubits, so the required…",
+      "authors": [
+        "Ao Wang, Yikuang Yuluo, Yujie Liu, Shuangyang Zhong, Shaoyu Wang, Haijun Yu, Yixing Huang"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.03117",
+      "relevance_score": 82.0,
+      "freshness_score": 100.0,
+      "priority_score": 76.8,
+      "priority_label": "Relevant",
+      "rank": 58
+    },
+    {
+      "id": "7b875f282043907bd7a1",
+      "title": "Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.02557",
+      "source": "arXiv - Robotics",
+      "source_id": "arxiv_robotics",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-03T05:00:00+00:00",
+      "category": "Foundation Models",
+      "categories": [
+        "Foundation Models",
+        "Robotics & Embodied AI",
+        "Trustworthy AI"
+      ],
+      "tags": [
+        "Foundation Models",
+        "LLM",
+        "Vision"
+      ],
+      "excerpt": "We introduce Neso, a family of open-weight robot-use agent (RUA) with 4B and 27B variants for closed-loop robot manipulation. Both models issue end-effector commands directly from task instructions, visual observa- tions, and robot state. We train Neso-27B through simulated interaction on LIBERO-Spatial tasks, without expert demonstrations or external action policies. To facilitate…",
+      "authors": [
+        "Kehan Li, Kun Xiang, Zesen Cheng, Pengchong Qiao, Minghao Zhu, Bohan Hou, Xin Li, Minghua Zeng, Siteng Huang, Yaxi Zhao, Xu Wang, Siheng Li, Chengju Liu, Jianfei Yang, Deli Zhao, Mingxiu Chen"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.02557",
+      "relevance_score": 73.8,
+      "freshness_score": 100.0,
+      "priority_score": 76.2,
+      "priority_label": "Relevant",
+      "rank": 75
+    },
+    {
+      "id": "de19df17cd583f232150",
+      "title": "Generalized Dirichlet Flow Matching. A Generative Model for Discrete Data Applied to Biology and Chemistry",
+      "url": "https://arxiv.org/abs/2612.03943",
+      "source": "arXiv - Artificial Intelligence",
+      "source_id": "arxiv_ai",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-03T05:00:00+00:00",
+      "category": "AI for Science",
+      "categories": [
+        "AI for Science",
+        "Foundation Models"
+      ],
+      "tags": [
+        "AI for Science",
+        "Science"
+      ],
+      "excerpt": "Dirichlet Flow Matching generates discrete data through integrating a vector field on the probability simplex. At finite step size, this incurs two approximations: an Euler discretization of the conditional flow and averaging conditional vector fields over the posterior. We show that neither is necessary. The exact conditional flow reduces to a Beta quantile map, which is faster to…",
+      "authors": [
+        "Yoann Boget, Alexandros Kalousis"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.03943",
+      "relevance_score": 70.5,
+      "freshness_score": 100.0,
+      "priority_score": 73.3,
+      "priority_label": "Relevant",
+      "rank": 133
+    },
+    {
+      "id": "91d7bd19d5756617904f",
+      "title": "What Limits Thermal Infrared Object Detection? A Controlled Study across Five Benchmarks",
+      "url": "https://arxiv.org/abs/2612.03070",
+      "source": "arXiv - Computer Vision",
+      "source_id": "arxiv_cv",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-03T05:00:00+00:00",
+      "category": "Computer Vision",
+      "categories": [
+        "Computer Vision"
+      ],
+      "tags": [
+        "Computer Vision",
+        "Evaluation"
+      ],
+      "excerpt": "Detection methods for thermal infrared images in driver assistance and roadside monitoring are usually compared by an overall score from one training run. Such a score shows neither whether the margin between two methods exceeds the training variance nor which objects remain undetected. We examine both questions in a controlled study on five benchmarks. We train four detectors with…",
+      "authors": [
+        "Guoqing Zhu, Chao Tian, Chao Yang, Honghu Pan, Qiang Wang, Zhenyu He"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.03070",
+      "relevance_score": 65.6,
+      "freshness_score": 100.0,
+      "priority_score": 71.9,
+      "priority_label": "Relevant",
+      "rank": 157
+    },
+    {
+      "id": "2e6e19a93634baa8dfc4",
+      "title": "Quadrotor External-Wrench Estimation via Physically Structured Residual Learning",
+      "url": "https://arxiv.org/abs/2612.03394",
+      "source": "arXiv - Robotics",
+      "source_id": "arxiv_robotics",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-03T05:00:00+00:00",
+      "category": "Trustworthy AI",
+      "categories": [
+        "Trustworthy AI",
+        "AI for Science"
+      ],
+      "tags": [
+        "Trustworthy AI",
+        "Evaluation"
+      ],
+      "excerpt": "Sensorless six-axis external-wrench estimation enables quadrotors to sense physical interactions without dedicated force-torque sensors, providing a signal for collision detection and disturbance rejection. Actuator mismatch and aerodynamic model errors can mimic external loads, and unconstrained learned residuals can absorb genuine loads. We introduce WARP (Wrench Attribution via…",
+      "authors": [
+        "Xuanang Lei, Yufei Jin, Shuyang Shi, Fangcheng Zhu, Yunfan Ren"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.03394",
+      "relevance_score": 78.7,
+      "freshness_score": 100.0,
+      "priority_score": 77.6,
+      "priority_label": "Relevant",
+      "rank": 102
+    },
+    {
+      "id": "70f9cdb9686e8ef887e0",
+      "title": "ActiveMoMa: Distilling Verified Active Recovery for Efficient Agentic Mobile Manipulation",
+      "url": "https://arxiv.org/abs/2612.03729",
+      "source": "arXiv - Robotics",
+      "source_id": "arxiv_robotics",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-03T05:00:00+00:00",
+      "category": "AI Agents",
+      "categories": [
+        "AI Agents",
+        "Robotics & Embodied AI"
+      ],
+      "tags": [
+        "AI Agents",
+        "Multimodal",
+        "Agents",
+        "Evaluation",
+        "Education"
+      ],
+      "excerpt": "Vision-language agents for mobile manipulation are increasingly distilled from frontier models into compact students for local deployment, yet prevailing training treats the teacher's reply to a failed skill as ground truth rather than as an untested answer. Executing candidate retries from saved simulator states reveals two obstacles: most failures of a distilled student admit no…",
+      "authors": [
+        "Lin Qian, Yuehao Huang, Xinhai Li, Xiaotao Zhang, Xuanrui Cui, Hujun Yin, Chenjia Bai, Xuelong Li"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.03729",
+      "relevance_score": 73.8,
+      "freshness_score": 100.0,
+      "priority_score": 74.3,
+      "priority_label": "Relevant",
+      "rank": 109
+    },
+    {
+      "id": "72346ef96492dd823da9",
+      "title": "ReSOAR: Towards Responsive and Self-organizing Agentic Robot Systems",
+      "url": "https://arxiv.org/abs/2612.02952",
+      "source": "arXiv - Robotics",
+      "source_id": "arxiv_robotics",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-03T05:00:00+00:00",
+      "category": "AI Agents",
+      "categories": [
+        "AI Agents",
+        "Robotics & Embodied AI"
+      ],
+      "tags": [
+        "AI Agents",
+        "LLM",
+        "Multimodal",
+        "Agents",
+        "Robotics"
+      ],
+      "excerpt": "Agentic robot systems, in which multimodal large language models (MLLMs) plan and act through tools, can follow open-ended instructions. When controlling a physical robot that works alongside people, however, they are slow to react and hard to extend: a capable model needs seconds per decision, so a robot told to stop keeps walking until the model finishes its turn, and every new…",
+      "authors": [
+        "Jan Stiefel, Arthur Alleaume, Jonathan Allen, Qi Wu, Brendan Tidd, Jiajun Liu"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.02952",
+      "relevance_score": 73.8,
+      "freshness_score": 100.0,
+      "priority_score": 74.3,
+      "priority_label": "Relevant",
+      "rank": 110
+    },
+    {
+      "id": "16936a1ae43a0df56354",
+      "title": "Fine-Tuning Large Models on Smaller GPUs: Does Streaming the Model One Layer at a Time (Layer-Streamed QLoRA) Match Standard QLoRA?",
+      "url": "https://arxiv.org/abs/2612.03585",
+      "source": "arXiv - Machine Learning",
+      "source_id": "arxiv_ml",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-03T05:00:00+00:00",
+      "category": "AI Policy & Governance",
+      "categories": [
+        "AI Policy & Governance",
+        "Foundation Models",
+        "AI Systems & Hardware"
+      ],
+      "tags": [
+        "AI Policy & Governance",
+        "LLM",
+        "Evaluation",
+        "Hardware"
+      ],
+      "excerpt": "Fine-tuning adapts pretrained large language models (LLMs) to specific tasks and domains, but full-parameter fine-tuning requires substantial GPU memory and computational resources. Low-Rank Adaptation (LoRA) addresses this limitation by freezing pretrained weights and learning lightweight low-rank matrices. QLoRA further reduces memory requirements by quantizing the frozen model…",
+      "authors": [
+        "Ashwini Mandal, Kashish Bataju, Projan Shakya, Supriya Adhikari, Shreya Shrestha, Kristina Ghimire, Vaghawan Ojha"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.03585",
+      "relevance_score": 59.0,
+      "freshness_score": 100.0,
+      "priority_score": 69.9,
+      "priority_label": "Latest",
+      "rank": 205
+    },
+    {
+      "id": "7698c7bfa1344c7f72ce",
+      "title": "LLMs Probe, Experts Decide: Disagreement-Guided Taxonomy Refinement",
+      "url": "https://arxiv.org/abs/2612.02935",
+      "source": "arXiv - Computation and Language",
+      "source_id": "arxiv_cl",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-03T05:00:00+00:00",
+      "category": "Foundation Models",
+      "categories": [
+        "Foundation Models"
+      ],
+      "tags": [
+        "Foundation Models",
+        "LLM"
+      ],
+      "excerpt": "Annotator disagreement is usually treated as noise, even though its recurrence can signal defects in the annotation taxonomy itself. Finding and repairing such defects is labor-intensive, because each revision cycle traditionally requires a new round of human annotation. The present study introduces Disagreement-Guided Taxonomy Refinement (DGTR), an expert-led method that treats…",
+      "authors": [
+        "Mengyang Qiu, Yang Gu, Jungyeul Park"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.02935",
+      "relevance_score": 73.8,
+      "freshness_score": 100.0,
+      "priority_score": 76.2,
+      "priority_label": "Relevant",
+      "rank": 76
+    },
+    {
+      "id": "24f5ad999aa68a9f7477",
+      "title": "ReproBoundary: How Reliably Can Coding Agents Reproduce AI Research Papers?",
+      "url": "https://arxiv.org/abs/2612.03381",
+      "source": "arXiv - Artificial Intelligence",
+      "source_id": "arxiv_ai",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-03T05:00:00+00:00",
+      "category": "AI Agents",
+      "categories": [
+        "AI Agents",
+        "Foundation Models"
+      ],
+      "tags": [
+        "AI Agents",
+        "LLM",
+        "Evaluation"
+      ],
+      "excerpt": "Whether coding agents can reliably reproduce published research remains unclear. Evaluating this ability requires jointly verifying faithful experimental execution and result validity under resource constraints. We introduce ReproBoundary, a benchmark of 47 paper-reproduction tasks from seven AI conferences, constructed through a human-LLM-assisted pipeline that fixes execution…",
+      "authors": [
+        "Suping Sun, Yelin Chen, Fanjin Zhang, Shu Zhao, Jie Tang, Juanzi Li"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.03381",
+      "relevance_score": 73.8,
+      "freshness_score": 100.0,
+      "priority_score": 77.2,
+      "priority_label": "Relevant",
+      "rank": 49
+    },
+    {
+      "id": "5680fe31d92921f8a4f5",
+      "title": "DoctorGym: Beyond Complete-Chart Shortcuts---Benchmarking Clinical Agents from Autonomous Diagnostic Inquiry to Verified Order Execution",
+      "url": "https://arxiv.org/abs/2612.03266",
+      "source": "arXiv - Artificial Intelligence",
+      "source_id": "arxiv_ai",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-03T05:00:00+00:00",
+      "category": "Medical AI",
+      "categories": [
+        "Medical AI"
+      ],
+      "tags": [
+        "Medical AI",
+        "Evaluation",
+        "Medical",
+        "Reasoning"
+      ],
+      "excerpt": "In clinical practice, a physician's primary cognitive work is deciding which tests to order and which evidence to acquire: every diagnostic order encodes a clinical hypothesis. Existing medical benchmarks short-circuit this reasoning by supplying pre-assembled complete charts---implicitly revealing which variables matter and creating the largest gap between benchmark scores and…",
+      "authors": [
+        "Ziqian Wang, Jinli Suo"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.03266",
+      "relevance_score": 78.7,
+      "freshness_score": 100.0,
+      "priority_score": 76.8,
+      "priority_label": "Relevant",
+      "rank": 59
+    },
+    {
+      "id": "5aeba5cfdf528e8370a0",
+      "title": "Interpretable generative graph attention for representation learning and reconstruction of multimodal neuroimaging data",
+      "url": "https://arxiv.org/abs/2612.02691",
+      "source": "arXiv - Machine Learning",
+      "source_id": "arxiv_ml",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-03T05:00:00+00:00",
+      "category": "Medical Imaging",
+      "categories": [
+        "Medical Imaging"
+      ],
+      "tags": [
+        "Medical Imaging",
+        "Multimodal",
+        "Medical"
+      ],
+      "excerpt": "Deep generative architectures offer a means of learning low-dimensional representations for reconstruction and prediction from multimodal neuroimaging data. Here, we study how condition-specific information from structural and functional brain features is represented across a reconstruction architecture and visualized biologically. We develop a multimodal GATv2 framework using…",
+      "authors": [
+        "Meenu Ajith, Ishaan Batta, Vince Calhoun"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.02691",
+      "relevance_score": 82.0,
+      "freshness_score": 100.0,
+      "priority_score": 76.8,
+      "priority_label": "Relevant",
+      "rank": 60
+    },
+    {
+      "id": "6d044c8f01533a601b2d",
+      "title": "A Physics-Grounded World Model of Brain Tissue: Rendering, Inverting and Intervening on Microstructure in MRI",
+      "url": "https://arxiv.org/abs/2612.02861",
+      "source": "arXiv - Computer Vision",
+      "source_id": "arxiv_cv",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-03T05:00:00+00:00",
+      "category": "Medical Imaging",
+      "categories": [
+        "Medical Imaging"
+      ],
+      "tags": [
+        "Medical Imaging",
+        "Imaging",
+        "Vision"
+      ],
+      "excerpt": "An MRI scan can be read as a rendering of tissue microstructure: the signal of a millimeter voxel comes from micrometer-scale sources such as storage iron, myelin sheaths and water. We build a physics-grounded world model of brain tissue that can be rendered, inverted and intervened on. A neural operator, trained on 100K simulated microstructures at 0.2 um, renders multi-echo…",
+      "authors": [
+        "Mert Sisman, Seyyed Ali Hosseini, Manxi Xu, Alexandra G. Roberts, Nesrine Rahmouni, Alexey V. Dimov, Jinwei Zhang, Thanh D. Nguyen, Pascal Spincemaille, Pedro Rosa-Neto, Yi Wang"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.02861",
+      "relevance_score": 82.0,
+      "freshness_score": 100.0,
+      "priority_score": 76.8,
+      "priority_label": "Relevant",
+      "rank": 61
+    },
+    {
+      "id": "381a8287de04d1f52d52",
+      "title": "How, Not What: Attributing Downstream Predictions to Named Concepts in Geospatial Foundation Model Embeddings",
+      "url": "https://arxiv.org/abs/2612.03331",
+      "source": "arXiv - Machine Learning",
+      "source_id": "arxiv_ml",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-03T05:00:00+00:00",
+      "category": "Foundation Models",
+      "categories": [
+        "Foundation Models"
+      ],
+      "tags": [
+        "Foundation Models"
+      ],
+      "excerpt": "Geospatial foundation models (GFMs) are increasingly used as frozen representations for downstream prediction, but their embedding dimensions lack direct physical meaning, making standard feature attribution difficult to interpret. We introduce Geospatial Concept Attribution (GCA), a method for explaining not what GFM embeddings encode, but how trained models use them to make…",
+      "authors": [
+        "Yuya Kawakami, Kwan-Liu Ma"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.03331",
+      "relevance_score": 73.8,
+      "freshness_score": 100.0,
+      "priority_score": 76.2,
+      "priority_label": "Relevant",
+      "rank": 77
+    },
+    {
+      "id": "6187a4a64d8b584c702b",
+      "title": "Learning from Failures via Privileged Self-Distillation in VLAs for Autonomous Driving",
+      "url": "https://arxiv.org/abs/2612.02720",
+      "source": "arXiv - Artificial Intelligence",
+      "source_id": "arxiv_ai",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-03T05:00:00+00:00",
+      "category": "AI4Education",
+      "categories": [
+        "AI4Education",
+        "Foundation Models",
+        "Robotics & Embodied AI"
+      ],
+      "tags": [
+        "AI4Education",
+        "Multimodal",
+        "Evaluation",
+        "Education",
+        "Open Source"
+      ],
+      "excerpt": "Open-source vision-language-action (VLA) models for autonomous driving can make systematic errors on challenging scenarios, and additional supervised training can exacerbate these failures. Privileged self-distillation promises to convert information available at training time into improvements in a deployment-time policy. We introduce CritiqueWheel, a critique-privileged…",
+      "authors": [
+        "Milan Ganai, Brett Barkley, Katie Luo, Dragomir Anguelov, Mingxing Tan, Payam Nikdel, Kaylee Burns"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.02720",
+      "relevance_score": 72.2,
+      "freshness_score": 100.0,
+      "priority_score": 76.3,
+      "priority_label": "Relevant",
+      "rank": 103
+    },
+    {
+      "id": "905d860649a1add834e7",
+      "title": "Your AI agent remembers. Can you trust it?",
+      "url": "https://mila.quebec/en/article/your-ai-agent-remembers-can-you-trust-it",
+      "source": "Mila",
+      "source_id": "mila",
+      "source_class": "Research Institute",
+      "source_tier": 1,
+      "content_type": "Research",
+      "publication_status": "Research",
+      "date": "2026-12-02T14:00:00+00:00",
+      "category": "AI Agents",
+      "categories": [
+        "AI Agents"
+      ],
+      "tags": [
+        "AI Agents",
+        "Agents"
+      ],
+      "excerpt": "Votre agent IA se souvient. Pouvez-vous lui faire confiance? emilie.germain… mer, 12/02/2026 - 09:00",
+      "authors": [
+        "ec",
+        "emilie.germain@mila.quebec"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [
+        "https://cdn.mila.quebec/sites/default/files/styles/og_image/public/article/13984/blog-hero-post01-1200x630-diptych.png.jpg?itok=ywqwYDAB",
+        "https://cdn.mila.quebec/sites/default/files/styles/fixed_width_1200/public/article/13984/blog-hero-post01-1200x630-diptych0.png.webp?itok=VeFw3put",
+        "https://cdn.mila.quebec/sites/default/files/styles/blog_article_teaser_1520_855/public/article/13981/visuel-blog-post-content.png.webp?itok=yRFZYRJz",
+        "https://cdn.mila.quebec/sites/default/files/styles/blog_article_teaser_1520_855/public/article/13888/dsc00353-copie.JPG.webp?itok=ZzcEQduq"
+      ],
+      "relevance_score": 73.8,
+      "freshness_score": 100.0,
+      "priority_score": 81.3,
+      "priority_label": "High relevance",
+      "rank": 23
+    },
+    {
+      "id": "9c24255ea816555a1791",
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time",
+      "source": "TechCrunch - AI",
+      "source_id": "techcrunch_ai",
+      "source_class": "Technology News",
+      "source_tier": 3,
+      "content_type": "News",
+      "publication_status": "News",
+      "date": "2026-12-02T14:00:00+00:00",
+      "category": "Foundation Models",
+      "categories": [
+        "Foundation Models"
+      ],
+      "tags": [
+        "Foundation Models"
+      ],
+      "excerpt": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time.",
+      "authors": [
+        "Julie Bort"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "relevance_score": 73.8,
+      "freshness_score": 100.0,
+      "priority_score": 73.6,
+      "priority_label": "Relevant",
+      "rank": 127
+    },
+    {
+      "id": "37d9db18320a2c0f2b4f",
+      "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+      "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents",
+      "source": "TechCrunch - AI",
+      "source_id": "techcrunch_ai",
+      "source_class": "Technology News",
+      "source_tier": 3,
+      "content_type": "News",
+      "publication_status": "News",
+      "date": "2026-12-02T13:00:00+00:00",
+      "category": "AI Agents",
+      "categories": [
+        "AI Agents"
+      ],
+      "tags": [
+        "AI Agents",
+        "Agents"
+      ],
+      "excerpt": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic, and OpenAI on AI agent research.",
+      "authors": [
+        "Jagmeet Singh"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "relevance_score": 73.8,
+      "freshness_score": 100.0,
+      "priority_score": 73.6,
+      "priority_label": "Relevant",
+      "rank": 128
+    },
+    {
+      "id": "f428fd236726746dfb2f",
+      "title": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
+      "url": "https://mistral.ai/news/keyrings-textorca-watermark",
+      "source": "Mistral AI",
+      "source_id": "mistral",
+      "source_class": "Frontier Lab",
+      "source_tier": 1,
+      "content_type": "Official",
+      "publication_status": "Official",
+      "date": "2026-12-02T10:46:44+00:00",
+      "category": "General AI",
+      "categories": [
+        "General AI"
+      ],
+      "tags": [
+        "General AI"
+      ],
+      "excerpt": "",
+      "authors": [],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "relevance_score": 47.6,
+      "freshness_score": 100.0,
+      "priority_score": 74.1,
+      "priority_label": "Relevant",
+      "rank": 198
+    },
+    {
+      "id": "6ceb81f63199a4b7e8c3",
+      "title": "Content authenticity and detection tools for generative AI transparency",
+      "url": "https://mistral.ai/news/content-authenticity",
+      "source": "Mistral AI",
+      "source_id": "mistral",
+      "source_class": "Frontier Lab",
+      "source_tier": 1,
+      "content_type": "Official",
+      "publication_status": "Official",
+      "date": "2026-12-02T10:43:32+00:00",
+      "category": "Foundation Models",
+      "categories": [
+        "Foundation Models"
+      ],
+      "tags": [
+        "Foundation Models"
+      ],
+      "excerpt": "",
+      "authors": [],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [
+        "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp",
+        "https://mistral.ai/images/footer/gradient.png"
+      ],
+      "relevance_score": 73.8,
+      "freshness_score": 100.0,
+      "priority_score": 82.0,
+      "priority_label": "High relevance",
+      "rank": 19
+    },
+    {
+      "id": "a5a923ed1f0c853d1c14",
+      "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+      "url": "http://bair.berkeley.edu/blog/2026/12/02/fcs2",
+      "source": "Berkeley AI Research",
+      "source_id": "bair",
+      "source_class": "Academic Lab",
+      "source_tier": 1,
+      "content_type": "Research",
+      "publication_status": "Research",
+      "date": "2026-12-02T09:00:00+00:00",
+      "category": "AI Systems & Hardware",
+      "categories": [
+        "AI Systems & Hardware",
+        "Foundation Models",
+        "Robotics & Embodied AI"
+      ],
+      "tags": [
+        "AI Systems & Hardware",
+        "Evaluation",
+        "Education",
+        "Robotics",
+        "Vision",
+        "Privacy",
+        "Hardware"
+      ],
+      "excerpt": "We took 48 published CS papers, deleted each one's key contribution from its own repository, and asked frontier agents to write it back better than the authors did. The best agent pulls it off on 28 of them. The top three are within a point of each other. Paper · Leaderboard · Code · Runs on Hugging Face · Blog correspondence: lihanc@berkeley.edu FrontierCS 2: 48 tasks in 13 domains,…",
+      "authors": [],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [
+        "https://bair.berkeley.edu/static/blog/fcs2/fcs2-card.png",
+        "https://bair.berkeley.edu/static/blog/fcs2/task-mosaic.png",
+        "https://bair.berkeley.edu/static/blog/fcs2/judge.png",
+        "https://bair.berkeley.edu/static/blog/fcs2/pass.png"
+      ],
+      "arxiv_id": "2610.29932",
+      "relevance_score": 59.0,
+      "freshness_score": 100.0,
+      "priority_score": 78.7,
+      "priority_label": "Relevant",
+      "rank": 78
+    },
+    {
+      "id": "5bd1befd09e03063d77c",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "source": "OpenAI",
+      "source_id": "openai_news",
+      "source_class": "Frontier Lab",
+      "source_tier": 1,
+      "content_type": "Official",
+      "publication_status": "Official",
+      "date": "2026-12-02T08:00:00+00:00",
+      "category": "AI Policy & Governance",
+      "categories": [
+        "AI Policy & Governance"
+      ],
+      "tags": [
+        "AI Policy & Governance"
+      ],
+      "excerpt": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "authors": [],
+      "venue": "",
+      "manual": false,
+      "related": [
+        {
+          "source": "Anthropic",
+          "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+          "content_type": "Official"
+        }
+      ],
+      "images": [],
+      "relevance_score": 59.0,
+      "freshness_score": 100.0,
+      "priority_score": 78.9,
+      "priority_label": "Relevant",
+      "rank": 97
+    },
+    {
+      "id": "a514b6fef0541cf31e09",
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "url": "https://allenai.org/blog/molmoweb2",
+      "source": "Allen Institute for AI",
+      "source_id": "allenai",
+      "source_class": "Research Institute",
+      "source_tier": 1,
+      "content_type": "Research",
+      "publication_status": "Research",
+      "date": "2026-12-02T08:00:00+00:00",
+      "category": "AI Agents",
+      "categories": [
+        "AI Agents"
+      ],
+      "tags": [
+        "AI Agents",
+        "Vision"
+      ],
+      "excerpt": "MolmoWeb 2 is a family of open visual web agents trained with reinforcement learning to handle complex browsing tasks, with model weights, training data, and code for developers to build on.",
+      "authors": [],
+      "venue": "",
+      "manual": false,
+      "related": [
+        {
+          "source": "Hugging Face",
+          "url": "https://huggingface.co/blog/allenai/molmoweb2",
+          "content_type": "Engineering"
+        }
+      ],
+      "images": [
+        "https://www.datocms-assets.com/64837/1796195717-molmoweb2-featured.png?w=200"
+      ],
+      "relevance_score": 73.8,
+      "freshness_score": 100.0,
+      "priority_score": 83.1,
+      "priority_label": "High relevance",
+      "rank": 4
+    },
+    {
+      "id": "aebbfcc22f9e39429d85",
+      "title": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
+      "url": "https://mistral.ai/news/glm-5-4",
+      "source": "Mistral AI",
+      "source_id": "mistral",
+      "source_class": "Frontier Lab",
+      "source_tier": 1,
+      "content_type": "Official",
+      "publication_status": "Official",
+      "date": "2026-12-02T05:19:19+00:00",
+      "category": "Foundation Models",
+      "categories": [
+        "Foundation Models"
+      ],
+      "tags": [
+        "Foundation Models",
+        "Vision",
+        "Reasoning"
+      ],
+      "excerpt": "Mistral Cloud now offers GLM-5.4 featuring advanced reasoning, image input support, and a 1M-token context window.",
+      "authors": [],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [
+        "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp"
+      ],
+      "relevance_score": 73.8,
+      "freshness_score": 94.0,
+      "priority_score": 80.7,
+      "priority_label": "High relevance",
+      "rank": 24
+    },
+    {
+      "id": "563a7d7fd6564edce272",
+      "title": "Interpretable attribution of decision-relevant uncertainty in AI",
+      "url": "https://www.nature.com/articles/s42256-026-01340-7",
+      "source": "Nature Machine Intelligence",
+      "source_id": "nature_machine_intelligence",
+      "source_class": "Scientific Journal",
+      "source_tier": 1,
+      "content_type": "Journal",
+      "publication_status": "Journal",
+      "date": "2026-12-02T00:00:00+00:00",
+      "category": "Trustworthy AI",
+      "categories": [
+        "Trustworthy AI",
+        "AI for Science"
+      ],
+      "tags": [
+        "Trustworthy AI",
+        "Safety",
+        "Science"
+      ],
+      "excerpt": "Nature Machine Intelligence, Published online: 02 December 2026; doi:10.1038/s42256-026-01340-7 Nartallo-Kaluarachchi et al. develop a way to break down a learned model’s uncertainty into different components, revealing which ones a model’s decision depends on, and which ones are worth resolving. The approach is tested in AI for chemistry, experimental design and language-model…",
+      "authors": [
+        "Ramón Nartallo-Kaluarachchi",
+        "Shashanka Ubaru",
+        "Małgorzata J. Zimon",
+        "Dongsung Huh",
+        "Robert Manson-Sawko",
+        "Lior Horesh",
+        "Yoshua Bengio"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [
+        "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01340-7/MediaObjects/42256_2026_1340_Fig1_HTML.png",
+        "https://media.springernature.com/w215h120/springer-static/image/art%3A10.1038%2Fs44387-025-00017-7/MediaObjects/44387_2025_17_Fig1_HTML.png",
+        "https://media.springernature.com/w215h120/springer-static/image/art%3A10.1038%2Fs42256-025-00985-0/MediaObjects/42256_2025_985_Fig1_HTML.png",
+        "https://media.springernature.com/w215h120/springer-static/image/art%3A10.1038%2Fs41467-025-64658-7/MediaObjects/41467_2025_64658_Fig1_HTML.png"
+      ],
+      "doi": "10.1038/s42256-026-01340-7",
+      "relevance_score": 78.7,
+      "freshness_score": 94.0,
+      "priority_score": 83.9,
+      "priority_label": "High relevance",
+      "rank": 16
+    },
+    {
+      "id": "29451cfad35c65c6713a",
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "url": "https://openai.com/business/customer-stories/godaddy",
+      "source": "OpenAI",
+      "source_id": "openai_news",
+      "source_class": "Frontier Lab",
+      "source_tier": 1,
+      "content_type": "Official",
+      "publication_status": "Official",
+      "date": "2026-12-02T00:00:00+00:00",
+      "category": "Trustworthy AI",
+      "categories": [
+        "Trustworthy AI"
+      ],
+      "tags": [
+        "Trustworthy AI",
+        "Safety"
+      ],
+      "excerpt": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+      "authors": [],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [
+        "https://images.ctfassets.net/kftzwdyauwt9/49alAjopOl34PzTn0GIOM5/971425960e00216d7f99e56ed24f5c2c/GoDaddy-SEO-1920x1080.png?w=1600&h=900&fit=fill",
+        "https://images.ctfassets.net/kftzwdyauwt9/1P20n8fwC9VPtZMwIo7LvQ/ac2c0e5498ae97ff69542779cf204e7d/sophos-cover-hero.png?w=3840&q=90&fm=webp",
+        "https://images.ctfassets.net/kftzwdyauwt9/5TJMrIH6Uo5jnQFOXAuLWq/4a6804999f5a3b8a55c0f3be39d65441/check-point-precision-cover-large.png?w=3840&q=90&fm=webp",
+        "https://images.ctfassets.net/kftzwdyauwt9/4F9glSk1Ol9EvmYUT66hbC/2a16eb5c0091746b1c8a83264369cd92/cisco-cyber-cover.png?w=3840&q=90&fm=webp"
+      ],
+      "relevance_score": 78.7,
+      "freshness_score": 94.0,
+      "priority_score": 82.2,
+      "priority_label": "High relevance",
+      "rank": 28
+    },
+    {
+      "id": "b0b0d8a03e09294cc39e",
+      "title": "Momentic builds software tests that adapt as products change",
+      "url": "https://openai.com/business/customer-stories/momentic",
+      "source": "OpenAI",
+      "source_id": "openai_news",
+      "source_class": "Frontier Lab",
+      "source_tier": 1,
+      "content_type": "Official",
+      "publication_status": "Official",
+      "date": "2026-12-02T00:00:00+00:00",
+      "category": "Foundation Models",
+      "categories": [
+        "Foundation Models"
+      ],
+      "tags": [
+        "Foundation Models"
+      ],
+      "excerpt": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+      "authors": [],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [
+        "https://images.ctfassets.net/kftzwdyauwt9/3ksS0jxpSfU2GlhRNkymbX/7a6b25716dd2ad69bacd76ec317856ea/momentic-quiet-repeat-seo.png?w=1600&h=900&fit=fill",
+        "https://images.ctfassets.net/kftzwdyauwt9/5Iyi9OkFyMFbaBotaPGNin/831aeaf6475ec50c2143d46768411a5e/momentic-quiet-repeat-card.png?w=3840&q=90&fm=webp",
+        "https://images.ctfassets.net/kftzwdyauwt9/1yIm7O7u7vP6ZuX8QsyUq6/6c81ae00b2befd5510f508da38768762/Desktop-Dark.png?w=3840&q=80&fm=webp",
+        "https://images.ctfassets.net/kftzwdyauwt9/7Lya8rpxLaDU9EIQ2LHjsZ/67c19fcc1e80eb21d3a3fa736780ebc9/Desktop-Light.png?w=3840&q=80&fm=webp"
+      ],
+      "relevance_score": 73.8,
+      "freshness_score": 94.0,
+      "priority_score": 80.7,
+      "priority_label": "High relevance",
+      "rank": 36
+    },
+    {
+      "id": "bb5fc7909fc10d549813",
+      "title": "Self-reported large language model use and hallucination experiences among Korean medicine doctors in a cross-sectional survey.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43126290",
+      "source": "PubMed - Medical AI",
+      "source_id": "pubmed_medical_ai",
+      "source_class": "Biomedical Index",
+      "source_tier": 1,
+      "content_type": "Biomedical",
+      "publication_status": "Journal Article",
+      "date": "2026-12-02T00:00:00+00:00",
+      "category": "Trustworthy AI",
+      "categories": [
+        "Trustworthy AI",
+        "Foundation Models"
+      ],
+      "tags": [
+        "Trustworthy AI",
+        "LLM",
+        "Safety",
+        "Evaluation",
+        "Medical",
+        "Regulation"
+      ],
+      "excerpt": "Large language models (LLMs) are increasingly used in clinical and academic medicine despite their tendency to generate fluent, confident but incorrect or fabricated content (\"hallucination\"). How practitioners of Korean medicine (KM), a licensed traditional-medicine profession with its own knowledge base, experience this problem is unknown. We emailed an online survey to all members of…",
+      "authors": [
+        "Chan-Young Kwon",
+        "Boram Lee",
+        "Hyunho Kim"
+      ],
+      "venue": "Complementary therapies in medicine",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "pmid": "43126290",
+      "doi": "10.1016/j.ctim.2026.103510",
+      "relevance_score": 78.7,
+      "freshness_score": 94.0,
+      "priority_score": 81.8,
+      "priority_label": "High relevance",
+      "rank": 21
+    },
+    {
+      "id": "ee20f4eb7d50f98de294",
+      "title": "Artificial intelligence for the detection of periodontal and alveolar bone loss in dental radiographs: A systematic review and meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43126268",
+      "source": "PubMed - Medical AI",
+      "source_id": "pubmed_medical_ai",
+      "source_class": "Biomedical Index",
+      "source_tier": 1,
+      "content_type": "Biomedical",
+      "publication_status": "Journal Article",
+      "date": "2026-12-02T00:00:00+00:00",
+      "category": "Medical Imaging",
+      "categories": [
+        "Medical Imaging"
+      ],
+      "tags": [
+        "Medical Imaging",
+        "Medical",
+        "Imaging",
+        "Vision"
+      ],
+      "excerpt": "This systematic review and meta-analysis assessed the diagnostic accuracy and measurement performance of artificial intelligence (AI) models for detecting, staging, and segmenting periodontal bone loss (PBL) on dental radiographs. Eligible studies applied AI models to panoramic, periapical, bitewing, or cone-beam computed tomography (CBCT) images to classify, detect, stage, measure, or…",
+      "authors": [
+        "Gianmarco Scarano",
+        "Marco Pandolfi",
+        "Ludovica Giancotti",
+        "Chiara D'Ercoli",
+        "Simone Agostinelli",
+        "Antonella Polimeni",
+        "Umberto Romeo",
+        "Irene Amerini"
+      ],
+      "venue": "Journal of dentistry",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "pmid": "43126268",
+      "doi": "10.1016/j.jdent.2026.107192",
+      "relevance_score": 82.0,
+      "freshness_score": 94.0,
+      "priority_score": 83.8,
+      "priority_label": "High relevance",
+      "rank": 1
+    },
+    {
+      "id": "82952474a698cbeefa00",
+      "title": "Diagnostic performance of machine learning and deep learning models for detection, classification, and assessment of mandibular third molar impaction on panoramic radiographs: a systematic review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43123460",
+      "source": "PubMed - Medical AI",
+      "source_id": "pubmed_medical_ai",
+      "source_class": "Biomedical Index",
+      "source_tier": 1,
+      "content_type": "Biomedical",
+      "publication_status": "Journal Article",
+      "date": "2026-12-02T00:00:00+00:00",
+      "category": "Medical Imaging",
+      "categories": [
+        "Medical Imaging",
+        "Medical AI"
+      ],
+      "tags": [
+        "Medical Imaging",
+        "Medical"
+      ],
+      "excerpt": "To systematically evaluate the diagnostic performance and methodological quality of machine learning (ML) and deep learning (DL) models used to detect, classify, localise, segment, and assess mandibular third molar impaction and their relationship with the mandibular canal on panoramic radiographs. The study was conducted in accordance with PRISMA guidelines. Studies based on panoramic…",
+      "authors": [
+        "Tehreem Zahra",
+        "Abdullah Ijaz",
+        "Aimen Samreen Khan",
+        "Alexander Patera Nugraha",
+        "Johari Yap Abdullah",
+        "Kraisorn Sappayatosok",
+        "Lakshman P Samaranayake",
+        "Zohaib Khurshid"
+      ],
+      "venue": "Oral radiology",
+      "manual": false,
+      "related": [],
+      "images": [
+        "https://media.springernature.com/m685/springer-static/image/art%3A10.1007%2Fs11282-026-00981-z/MediaObjects/11282_2026_981_Fig1_HTML.png",
+        "https://media.springernature.com/w215h120/springer-static/image/art%3A10.1016%2Fj.sdentj.2023.11.025/MediaObjects/44445_2024_3603003_Fig1.png",
+        "https://media.springernature.com/w215h120/springer-static/image/art%3A10.1007%2Fs11282-025-00863-w/MediaObjects/11282_2025_863_Fig1_HTML.jpg",
+        "https://media.springernature.com/w215h120/springer-static/image/art%3A10.1038%2Fs41598-024-82915-5/MediaObjects/41598_2024_82915_Fig1_HTML.png"
+      ],
+      "pmid": "43123460",
+      "doi": "10.1007/s11282-026-00981-z",
+      "relevance_score": 82.0,
+      "freshness_score": 94.0,
+      "priority_score": 83.8,
+      "priority_label": "High relevance",
+      "rank": 2
+    },
+    {
+      "id": "fc3f630f413219dcb66c",
+      "title": "AI-BLANC: Artificial intelligence features and radiomics associated with major pathological response and clinical outcomes in patients with muscle invasive BLAdder cancer based on multiparametric MRI prior to neoadjuvant chemotherapy.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43125851",
+      "source": "PubMed - Medical AI",
+      "source_id": "pubmed_medical_ai",
+      "source_class": "Biomedical Index",
+      "source_tier": 1,
+      "content_type": "Biomedical",
+      "publication_status": "Journal Article",
+      "date": "2026-12-02T00:00:00+00:00",
+      "category": "Medical Imaging",
+      "categories": [
+        "Medical Imaging",
+        "Medical AI"
+      ],
+      "tags": [
+        "Medical Imaging",
+        "Medical",
+        "Imaging"
+      ],
+      "excerpt": "To evaluate traditional and novel statistical modeling methods using radiomics and deep features derived from magnetic resonance imaging (MRI) to predict outcomes in muscle invasive bladder cancer (MIBC) treated with neoadjuvant chemotherapy (NAC). This retrospective, single-center study included 105 patients (38 female; median age, 65 years) with MIBC who underwent MRI followed by NAC…",
+      "authors": [
+        "Samuel Gold",
+        "Amita Shukla-Dave",
+        "Oguz Akin",
+        "Yufei Deng",
+        "Muhammad Awais",
+        "Alfonso Lema-Dopico",
+        "Stephanie Chahwan",
+        "Josip Nincevic"
+      ],
+      "venue": "Urologic oncology",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "pmid": "43125851",
+      "doi": "10.1016/j.urolonc.2026.11.013",
+      "relevance_score": 82.0,
+      "freshness_score": 94.0,
+      "priority_score": 82.8,
+      "priority_label": "High relevance",
+      "rank": 9
+    },
+    {
+      "id": "6c757f1dbbfa40365bd2",
+      "title": "Artificial Intelligence-Assisted Lung Tumor Detection: Systematic Review and Meta-Analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43125592",
+      "source": "PubMed - Medical AI",
+      "source_id": "pubmed_medical_ai",
+      "source_class": "Biomedical Index",
+      "source_tier": 1,
+      "content_type": "Biomedical",
+      "publication_status": "Journal Article",
+      "date": "2026-12-02T00:00:00+00:00",
+      "category": "Medical AI",
+      "categories": [
+        "Medical AI",
+        "Medical Imaging"
+      ],
+      "tags": [
+        "Medical AI",
+        "Medical",
+        "Vision"
+      ],
+      "excerpt": "Lung cancer is the leading cause of cancer-related mortality worldwide. Artificial intelligence (AI) has emerged as a promising tool to improve detection accuracy. This study aims to evaluate the pooled diagnostic performance of AI algorithms for lung tumor detection through systematic review and meta-analysis. Eligibility criteria included diagnostic accuracy studies evaluating AI for…",
+      "authors": [
+        "Yongming Zheng",
+        "SuBo Zhang",
+        "Lei Geng",
+        "Jiajing Li",
+        "Kaimin Shi",
+        "Di Yao",
+        "Qiuzi Li",
+        "Tao Zhang"
+      ],
+      "venue": "Journal of medical Internet research",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "pmid": "43125592",
+      "doi": "10.2196/73860",
+      "relevance_score": 78.7,
+      "freshness_score": 94.0,
+      "priority_score": 82.9,
+      "priority_label": "High relevance",
+      "rank": 11
+    },
+    {
+      "id": "b39306b267ec73ba8a32",
+      "title": "A Machine Learning-Based Clinical Management Support System for Early Differentiation of Short-Stay and Conventional Hospitalization in Acute Heart Failure.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43126395",
+      "source": "PubMed - Medical AI",
+      "source_id": "pubmed_medical_ai",
+      "source_class": "Biomedical Index",
+      "source_tier": 1,
+      "content_type": "Biomedical",
+      "publication_status": "Journal Article",
+      "date": "2026-12-02T00:00:00+00:00",
+      "category": "Medical AI",
+      "categories": [
+        "Medical AI"
+      ],
+      "tags": [
+        "Medical AI",
+        "Evaluation",
+        "Medical"
+      ],
+      "excerpt": "Acute heart failure (AHF) requires complex emergency department (ED) disposition decisions. Although short-stay units (SSU) may improve patient flow and reduce overcrowding, selecting appropriate candidates remains challenging. Existing machine learning (ML) models focus mainly on admission prediction or retrospective length-of-stay (LOS) estimation and are rarely validated or deployed…",
+      "authors": [
+        "Marine Cléa Renard",
+        "Arig Kamalmaz",
+        "Sonia Ruiz",
+        "Alfons Aguirre",
+        "Isabel Cirera",
+        "Cristina Siles",
+        "Francesc López",
+        "Miguel Ángel Mayer"
+      ],
+      "venue": "The American journal of cardiology",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "pmid": "43126395",
+      "doi": "10.1016/j.amjcard.2026.11.044",
+      "relevance_score": 78.7,
+      "freshness_score": 94.0,
+      "priority_score": 81.8,
+      "priority_label": "High relevance",
+      "rank": 20
+    },
+    {
+      "id": "62491f8f7c98c35a68f6",
+      "title": "External validation and cross-source stress testing of deep learning brain MRI classification using a Bangladeshi development dataset.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43123821",
+      "source": "PubMed - Medical AI",
+      "source_id": "pubmed_medical_ai",
+      "source_class": "Biomedical Index",
+      "source_tier": 1,
+      "content_type": "Biomedical",
+      "publication_status": "Journal Article",
+      "date": "2026-12-02T00:00:00+00:00",
+      "category": "Medical Imaging",
+      "categories": [
+        "Medical Imaging"
+      ],
+      "tags": [
+        "Medical Imaging",
+        "Evaluation",
+        "Medical",
+        "Imaging",
+        "Vision"
+      ],
+      "excerpt": "Deep learning models for brain MRI classification often show strong internal performance, but reliability may change substantially across independent imaging sources and acquisition pipelines. Three fixed convolutional neural network models, MobileNetV3-Small, EfficientNet-B0, and ConvNeXt-Tiny, previously developed using the PMRAM Bangladeshi brain MRI resource were evaluated without…",
+      "authors": [
+        "Sourov Das",
+        "Sushmita Kundu",
+        "Simran Patra",
+        "Shubham Om"
+      ],
+      "venue": "PloS one",
+      "manual": false,
+      "related": [],
+      "images": [
+        "https://journals.plos.org/plosone/article/figure/image?id=10.1371%2Fjournal.pone.0359181.g003&size=inline"
+      ],
+      "pmid": "43123821",
+      "doi": "10.1371/journal.pone.0359181",
+      "relevance_score": 82.0,
+      "freshness_score": 94.0,
+      "priority_score": 83.8,
+      "priority_label": "High relevance",
+      "rank": 3
+    },
+    {
+      "id": "75253ed333cecce325cc",
+      "title": "Machine Learning Models for Biological Age Estimation From Routine Blood Biomarkers: Systematic Review and Quality Assessment.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43123756",
+      "source": "PubMed - Medical AI",
+      "source_id": "pubmed_medical_ai",
+      "source_class": "Biomedical Index",
+      "source_tier": 1,
+      "content_type": "Biomedical",
+      "publication_status": "Journal Article",
+      "date": "2026-12-02T00:00:00+00:00",
+      "category": "Trustworthy AI",
+      "categories": [
+        "Trustworthy AI",
+        "Medical AI"
+      ],
+      "tags": [
+        "Trustworthy AI",
+        "Evaluation",
+        "Medical"
+      ],
+      "excerpt": "Biological age (BA), estimated from routine blood tests, is increasingly proposed for preventive medicine. Routine laboratory panels are standardized, ubiquitous, and stored in electronic health records, which makes them the most accessible input for machine learning (ML) and deep learning (DL) aging clocks. This study aimed to review ML and DL models estimating BA from routine blood…",
+      "authors": [
+        "Siddarth Agrawal",
+        "Sebastian Makuch",
+        "Jakub Swadźba"
+      ],
+      "venue": "Journal of medical Internet research",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "pmid": "43123756",
+      "doi": "10.2196/107121",
+      "relevance_score": 78.7,
+      "freshness_score": 94.0,
+      "priority_score": 82.9,
+      "priority_label": "High relevance",
+      "rank": 8
+    },
+    {
+      "id": "d0e107757c511528cfb1",
+      "title": "Evaluating the reliability and appropriateness of large language model chatbots in communicating radiation protection to patients: An exploratory multi-platform benchmarking study against the IAEA RPOP resource.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43125860",
+      "source": "PubMed - Medical AI",
+      "source_id": "pubmed_medical_ai",
+      "source_class": "Biomedical Index",
+      "source_tier": 1,
+      "content_type": "Biomedical",
+      "publication_status": "Journal Article",
+      "date": "2026-12-02T00:00:00+00:00",
+      "category": "Medical Imaging",
+      "categories": [
+        "Medical Imaging",
+        "Foundation Models"
+      ],
+      "tags": [
+        "Medical Imaging",
+        "LLM",
+        "Evaluation",
+        "Medical",
+        "Imaging"
+      ],
+      "excerpt": "People use large language model (LLM) chatbots for health information, but their answers on radiation protection are of uncertain quality. This study aimed to evaluate LLM chatbot responses to patient radiation-protection questions against the International Atomic Energy Agency (IAEA) Radiation Protection of Patients (RPOP) resource and to test whether expert ratings of their quality…",
+      "authors": [
+        "K H Ng",
+        "C H Yeong",
+        "W L Ng",
+        "N A Muhammad",
+        "S K Renha",
+        "N Pongnapang",
+        "M K A Karim"
+      ],
+      "venue": "Radiography (London, England : 1995)",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "pmid": "43125860",
+      "doi": "10.1016/j.radi.2026.103658",
+      "relevance_score": 82.0,
+      "freshness_score": 94.0,
+      "priority_score": 82.8,
+      "priority_label": "High relevance",
+      "rank": 10
+    },
+    {
+      "id": "d82dc8ee091f95d800ac",
+      "title": "Nano-enabled RNA and gene therapeutics for genetic and rare diseases: a data-driven landscape analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43126329",
+      "source": "PubMed - Medical AI",
+      "source_id": "pubmed_medical_ai",
+      "source_class": "Biomedical Index",
+      "source_tier": 1,
+      "content_type": "Biomedical",
+      "publication_status": "Journal Article",
+      "date": "2026-12-02T00:00:00+00:00",
+      "category": "AI for Science",
+      "categories": [
+        "AI for Science",
+        "Medical AI",
+        "AI Policy & Governance"
+      ],
+      "tags": [
+        "AI for Science",
+        "Medical",
+        "Regulation"
+      ],
+      "excerpt": "This study provides a macro-level, data-driven synthesis of the global research landscape at the intersection of nanotechnology, molecular biology, and clinical translation for inherited diseases. We conducted a bibliometric analysis drawing on the Web of Science Core Collection and Scopus. The search combined terms for rare and genetic diseases, nucleic acid therapeutics (RNA, mRNA,…",
+      "authors": [
+        "Bowen Ni",
+        "Yawei Liu",
+        "Xiangru Yan",
+        "Xing Si",
+        "Hongli Zhang",
+        "Minyi He"
+      ],
+      "venue": "Journal of controlled release : official journal of the Controlled Release Society",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "pmid": "43126329",
+      "doi": "10.1016/j.jconrel.2026.115590",
+      "relevance_score": 70.5,
+      "freshness_score": 94.0,
+      "priority_score": 79.4,
+      "priority_label": "Relevant",
+      "rank": 40
+    },
+    {
+      "id": "a0e2895294eadf56a30a",
+      "title": "Validation of an execution-based AI agent for automated adverse drug reaction report review and WHO-UMC causality assessment: a head-to-head comparison with clinical pharmacists and structured bias analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43123255",
+      "source": "PubMed - Medical AI",
+      "source_id": "pubmed_medical_ai",
+      "source_class": "Biomedical Index",
+      "source_tier": 1,
+      "content_type": "Biomedical",
+      "publication_status": "Journal Article",
+      "date": "2026-12-02T00:00:00+00:00",
+      "category": "AI Agents",
+      "categories": [
+        "AI Agents",
+        "Foundation Models",
+        "Medical AI"
+      ],
+      "tags": [
+        "AI Agents",
+        "LLM",
+        "Agents",
+        "Evaluation",
+        "Medical",
+        "Regulation"
+      ],
+      "excerpt": "Standardized evaluation of adverse drug reactions (ADRs) is a core pharmacovigilance function. Conventional manual evaluation is limited by subjectivity, inconsistency, and low efficiency. Execution-type AI agents offer a potential solution but require real-world validation. This study aimed to validate the performance of an execution type AI agent in the automated evaluation of ADR…",
+      "authors": [
+        "Liang Ma",
+        "Jinmei Liang",
+        "Qianyu Li",
+        "Fang Wang",
+        "Jinyu Liu",
+        "Shu Li",
+        "Xiaohui Hao",
+        "Tianlin Wang"
+      ],
+      "venue": "International journal of clinical pharmacy",
+      "manual": false,
+      "related": [],
+      "images": [
+        "https://media.springernature.com/m685/springer-static/image/art%3A10.1007%2Fs11096-026-02242-9/MediaObjects/11096_2026_2242_Fig1_HTML.png",
+        "https://media.springernature.com/w215h120/springer-static/image/art%3A10.1038%2Fs41598-022-10887-5/MediaObjects/41598_2022_10887_Fig1_HTML.png",
+        "https://media.springernature.com/w215h120/springer-static/image/art%3A10.1007%2Fs11096-025-01975-3/MediaObjects/11096_2025_1975_Fig1_HTML.png",
+        "https://media.springernature.com/w215h120/springer-static/image/art%3A10.1007%2Fs11096-023-01669-8/MediaObjects/11096_2023_1669_Fig1_HTML.png"
+      ],
+      "pmid": "43123255",
+      "doi": "10.1007/s11096-026-02242-9",
+      "relevance_score": 73.8,
+      "freshness_score": 94.0,
+      "priority_score": 80.3,
+      "priority_label": "High relevance",
+      "rank": 26
+    },
+    {
+      "id": "1f5b37f44a0c5a891259",
+      "title": "Unproven at the bedside: Clinical validation, automation bias, and accountability in clinical artificial intelligence.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43126787",
+      "source": "PubMed - Medical AI",
+      "source_id": "pubmed_medical_ai",
+      "source_class": "Biomedical Index",
+      "source_tier": 1,
+      "content_type": "Biomedical",
+      "publication_status": "Journal Article",
+      "date": "2026-12-02T00:00:00+00:00",
+      "category": "Medical AI",
+      "categories": [
+        "Medical AI"
+      ],
+      "tags": [
+        "Medical AI",
+        "RAG",
+        "Medical",
+        "Reasoning",
+        "Regulation"
+      ],
+      "excerpt": "Generative artificial intelligence (AI) tools are entering clinical workflows without the prospective clinical outcome validation required of novel pharmaceuticals or medical devices, even as technology vendors and medical publishers execute exclusive licensing agreements to deploy point-of-care summarization platforms. Despite rapid clinician adoption and trusted journal branding,…",
+      "authors": [
+        "Eric S Wargotz"
+      ],
+      "venue": "European journal of internal medicine",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "pmid": "43126787",
+      "doi": "10.1016/j.ejim.2026.107324",
+      "relevance_score": 78.7,
+      "freshness_score": 94.0,
+      "priority_score": 83.0,
+      "priority_label": "High relevance",
+      "rank": 5
+    },
+    {
+      "id": "6a07c9cc8a34dd7e32d2",
+      "title": "Prospective clinical implementation study of MetAssist 1.0 for colorectal lymph node metastasis detection.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43126081",
+      "source": "PubMed - Medical AI",
+      "source_id": "pubmed_medical_ai",
+      "source_class": "Biomedical Index",
+      "source_tier": 1,
+      "content_type": "Biomedical",
+      "publication_status": "Journal Article",
+      "date": "2026-12-02T00:00:00+00:00",
+      "category": "Medical AI",
+      "categories": [
+        "Medical AI",
+        "Medical Imaging"
+      ],
+      "tags": [
+        "Medical AI",
+        "Evaluation",
+        "Medical"
+      ],
+      "excerpt": "Colorectal cancer prognosis and treatment planning depend on accurate lymph node assessment. However, the histopathological evaluation is time-consuming and error-prone, especially with micro-metastases. We assessed prospectively the feasibility and operational performance of integrating MetAssist 1.0, a deep-learning model developed in-house for lymph node metastasis detection in…",
+      "authors": [
+        "Amjad Khan",
+        "Philipp Zens",
+        "Branislav Zagrapan",
+        "Stefan Reinhard",
+        "Aurel Perren",
+        "Javier Garcia-Baroja",
+        "Bastian Dislich",
+        "Inti Zlobec"
+      ],
+      "venue": "EBioMedicine",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "pmid": "43126081",
+      "doi": "10.1016/j.ebiom.2026.106588",
+      "relevance_score": 78.7,
+      "freshness_score": 94.0,
+      "priority_score": 83.0,
+      "priority_label": "High relevance",
+      "rank": 6
+    },
+    {
+      "id": "eb7fdf1c2c4aa86a8c06",
+      "title": "SleepHealth-AI: Interpretable machine learning for exploratory sleep-apnea screening using lifestyle and vitals data.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43123831",
+      "source": "PubMed - Medical AI",
+      "source_id": "pubmed_medical_ai",
+      "source_class": "Biomedical Index",
+      "source_tier": 1,
+      "content_type": "Biomedical",
+      "publication_status": "Journal Article",
+      "date": "2026-12-02T00:00:00+00:00",
+      "category": "Trustworthy AI",
+      "categories": [
+        "Trustworthy AI",
+        "Medical AI"
+      ],
+      "tags": [
+        "Trustworthy AI",
+        "Evaluation",
+        "Medical"
+      ],
+      "excerpt": "The recent years have seen a notable rise in the attention paid to the problem of the morbidity caused by obstructive sleep apnea (OSA) and its comorbidities with cardiovascular, metabolic, and neurocognitive diseases. Despite this, OSA stays severely under-diagnosed, owing to the high cost of the current diagnostic method (polysomnography, or PSG) and its invasiveness. Hence, the…",
+      "authors": [
+        "Ihtisham Ul Haq",
+        "Noorulain Patoli",
+        "Muhammad Attique Khan",
+        "Abid Iqbal",
+        "Latifah Almuqren",
+        "Zepa Yang",
+        "Yunyoung Nam"
+      ],
+      "venue": "PloS one",
+      "manual": false,
+      "related": [],
+      "images": [
+        "https://journals.plos.org/plosone/article/figure/image?id=10.1371%2Fjournal.pone.0362743.g008&size=inline",
+        "https://journals.plos.org/plosone/article/file?type=thumbnail&id=10.1371%2Fjournal.pone.0362743.e001"
+      ],
+      "pmid": "43123831",
+      "doi": "10.1371/journal.pone.0362743",
+      "relevance_score": 78.7,
+      "freshness_score": 94.0,
+      "priority_score": 81.8,
+      "priority_label": "High relevance",
+      "rank": 22
+    },
+    {
+      "id": "0a72c4587e5e4497142d",
+      "title": "From capability to context: representational debt in autonomous biomedical AI agents.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43123917",
+      "source": "PubMed - Medical AI",
+      "source_id": "pubmed_medical_ai",
+      "source_class": "Biomedical Index",
+      "source_tier": 1,
+      "content_type": "Biomedical",
+      "publication_status": "Journal Article",
+      "date": "2026-12-02T00:00:00+00:00",
+      "category": "AI Agents",
+      "categories": [
+        "AI Agents",
+        "Medical AI"
+      ],
+      "tags": [
+        "AI Agents",
+        "Agents",
+        "Evaluation",
+        "Medical"
+      ],
+      "excerpt": "Autonomous biomedical artificial intelligence (AI) agents are increasingly capable of performing complex research tasks, yet conventional capability benchmarks do not establish whether their outputs remain valid across populations and health-system contexts. We introduce representational debt as a framework for examining the consequences of inadequate population, evidence, and…",
+      "authors": [
+        "Effiong Ndarake Effiong",
+        "James Onyuro Oketch",
+        "Jonathan M Dangana"
+      ],
+      "venue": "Journal of the American Medical Informatics Association : JAMIA",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "pmid": "43123917",
+      "doi": "10.1093/jamia/ocag205",
+      "relevance_score": 73.8,
+      "freshness_score": 94.0,
+      "priority_score": 82.2,
+      "priority_label": "High relevance",
+      "rank": 17
+    },
     {
       "id": "e8bc786bcefd719a134d",
       "title": "You can now use Claude by talking to your Apple Watch",
@@ -31,8 +2892,8 @@
       "related": [],
       "images": [],
       "relevance_score": 73.8,
-      "freshness_score": 100.0,
-      "priority_score": 73.6,
+      "freshness_score": 94.0,
+      "priority_score": 72.2,
       "priority_label": "Relevant",
       "rank": 126
     },
@@ -69,8 +2930,8 @@
         "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/mit-shass-ArthurMillerPanel.jpg?itok=qW94DEjJ"
       ],
       "relevance_score": 65.6,
-      "freshness_score": 100.0,
-      "priority_score": 76.1,
+      "freshness_score": 94.0,
+      "priority_score": 74.8,
       "priority_label": "Relevant",
       "rank": 95
     },
@@ -110,8 +2971,8 @@
         "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/mit-csail-vlm-learning.jpg?itok=5w6sPdDl"
       ],
       "relevance_score": 73.8,
-      "freshness_score": 100.0,
-      "priority_score": 78.6,
+      "freshness_score": 94.0,
+      "priority_score": 77.3,
       "priority_label": "Relevant",
       "rank": 27
     },
@@ -143,8 +3004,8 @@
       "related": [],
       "images": [],
       "relevance_score": 78.7,
-      "freshness_score": 100.0,
-      "priority_score": 75.0,
+      "freshness_score": 94.0,
+      "priority_score": 73.7,
       "priority_label": "Relevant",
       "rank": 154
     },
@@ -177,8 +3038,8 @@
       "related": [],
       "images": [],
       "relevance_score": 65.6,
-      "freshness_score": 100.0,
-      "priority_score": 71.8,
+      "freshness_score": 94.0,
+      "priority_score": 70.4,
       "priority_label": "Relevant",
       "rank": 157
     },
@@ -212,8 +3073,8 @@
         "https://developer-blogs.nvidia.com/wp-content/uploads/2026/11/featured_image_1600x900-768x432.jpg"
       ],
       "relevance_score": 73.8,
-      "freshness_score": 100.0,
-      "priority_score": 79.6,
+      "freshness_score": 94.0,
+      "priority_score": 78.3,
       "priority_label": "Relevant",
       "rank": 24
     },
@@ -247,8 +3108,8 @@
         "https://developer-blogs.nvidia.com/wp-content/uploads/2026/11/data-processing-768x432.png"
       ],
       "relevance_score": 73.8,
-      "freshness_score": 100.0,
-      "priority_score": 79.6,
+      "freshness_score": 94.0,
+      "priority_score": 78.3,
       "priority_label": "Relevant",
       "rank": 25
     },
@@ -280,8 +3141,8 @@
       "related": [],
       "images": [],
       "relevance_score": 73.8,
-      "freshness_score": 100.0,
-      "priority_score": 73.6,
+      "freshness_score": 94.0,
+      "priority_score": 72.2,
       "priority_label": "Relevant",
       "rank": 127
     },
@@ -315,8 +3176,8 @@
         "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Her.2e16d0ba.fill-300x300.format-webp.webp"
       ],
       "relevance_score": 78.7,
-      "freshness_score": 100.0,
-      "priority_score": 83.5,
+      "freshness_score": 94.0,
+      "priority_score": 82.2,
       "priority_label": "High relevance",
       "rank": 19
     },
@@ -348,8 +3209,8 @@
         "https://lh3.googleusercontent.com/ekkQ6Btl85pQ3igeIjWSa4QxXw_zZDmP_UCzT1wPNQvevAb7eyrgl2BEeUK31HvN0ElX1H8kiDADcz26CslS_kvoa3t30JLB9fGhxL3eOk5wQ7pV3g=w528-h297-n-nu-rw-lo"
       ],
       "relevance_score": 78.7,
-      "freshness_score": 100.0,
-      "priority_score": 83.5,
+      "freshness_score": 94.0,
+      "priority_score": 82.2,
       "priority_label": "High relevance",
       "rank": 2
     },
@@ -389,8 +3250,8 @@
         "https://wp.technologyreview.com/wp-content/uploads/2026/11/iStock-2261705846.jpg?w=840"
       ],
       "relevance_score": 73.8,
-      "freshness_score": 100.0,
-      "priority_score": 76.1,
+      "freshness_score": 94.0,
+      "priority_score": 74.8,
       "priority_label": "Relevant",
       "rank": 76
     },
@@ -422,8 +3283,8 @@
       "related": [],
       "images": [],
       "relevance_score": 78.7,
-      "freshness_score": 100.0,
-      "priority_score": 75.0,
+      "freshness_score": 94.0,
+      "priority_score": 73.7,
       "priority_label": "Relevant",
       "rank": 138
     },
@@ -458,8 +3319,8 @@
         "https://wp.technologyreview.com/wp-content/uploads/2026/11/Crowdstrike-Social-Card-3.png"
       ],
       "relevance_score": 73.8,
-      "freshness_score": 100.0,
-      "priority_score": 76.1,
+      "freshness_score": 94.0,
+      "priority_score": 74.8,
       "priority_label": "Relevant",
       "rank": 99
     },
@@ -488,8 +3349,8 @@
       "related": [],
       "images": [],
       "relevance_score": 47.6,
-      "freshness_score": 100.0,
-      "priority_score": 74.5,
+      "freshness_score": 94.0,
+      "priority_score": 73.2,
       "priority_label": "Relevant",
       "rank": 188
     },
@@ -520,8 +3381,8 @@
       "related": [],
       "images": [],
       "relevance_score": 59.0,
-      "freshness_score": 100.0,
-      "priority_score": 71.7,
+      "freshness_score": 94.0,
+      "priority_score": 70.3,
       "priority_label": "Relevant",
       "rank": 203
     },
@@ -552,8 +3413,8 @@
         "https://www.datocms-assets.com/64837/1796102047-00_hero_yuvphcg1dbpa.png?w=200"
       ],
       "relevance_score": 47.6,
-      "freshness_score": 100.0,
-      "priority_score": 75.3,
+      "freshness_score": 94.0,
+      "priority_score": 73.9,
       "priority_label": "Relevant",
       "rank": 172
     },
@@ -586,8 +3447,8 @@
       "images": [],
       "arxiv_id": "2611.38252",
       "relevance_score": 78.7,
-      "freshness_score": 100.0,
-      "priority_score": 77.4,
+      "freshness_score": 94.0,
+      "priority_score": 76.0,
       "priority_label": "Relevant",
       "rank": 46
     },
@@ -621,8 +3482,8 @@
       "images": [],
       "arxiv_id": "2611.38196",
       "relevance_score": 82.0,
-      "freshness_score": 100.0,
-      "priority_score": 76.8,
+      "freshness_score": 94.0,
+      "priority_score": 75.5,
       "priority_label": "Relevant",
       "rank": 59
     },
@@ -659,8 +3520,8 @@
       "images": [],
       "arxiv_id": "2611.38641",
       "relevance_score": 78.7,
-      "freshness_score": 100.0,
-      "priority_score": 75.8,
+      "freshness_score": 94.0,
+      "priority_score": 74.5,
       "priority_label": "Relevant",
       "rank": 81
     },
@@ -696,8 +3557,8 @@
       "images": [],
       "arxiv_id": "2611.39603",
       "relevance_score": 78.7,
-      "freshness_score": 100.0,
-      "priority_score": 75.8,
+      "freshness_score": 94.0,
+      "priority_score": 74.5,
       "priority_label": "Relevant",
       "rank": 82
     },
@@ -735,8 +3596,8 @@
       "images": [],
       "arxiv_id": "2611.39194",
       "relevance_score": 73.8,
-      "freshness_score": 100.0,
-      "priority_score": 74.3,
+      "freshness_score": 94.0,
+      "priority_score": 73.0,
       "priority_label": "Relevant",
       "rank": 110
     },
@@ -771,9 +3632,9 @@
       "images": [],
       "arxiv_id": "2611.38572",
       "relevance_score": 59.0,
-      "freshness_score": 100.0,
-      "priority_score": 70.3,
-      "priority_label": "Relevant",
+      "freshness_score": 94.0,
+      "priority_score": 69.0,
+      "priority_label": "Latest",
       "rank": 179
     },
     {
@@ -805,8 +3666,8 @@
       "images": [],
       "arxiv_id": "2611.37969",
       "relevance_score": 78.7,
-      "freshness_score": 100.0,
-      "priority_score": 77.9,
+      "freshness_score": 94.0,
+      "priority_score": 76.6,
       "priority_label": "Relevant",
       "rank": 40
     },
@@ -840,8 +3701,8 @@
       "images": [],
       "arxiv_id": "2611.38395",
       "relevance_score": 78.7,
-      "freshness_score": 100.0,
-      "priority_score": 77.6,
+      "freshness_score": 94.0,
+      "priority_score": 76.3,
       "priority_label": "Relevant",
       "rank": 44
     },
@@ -876,8 +3737,8 @@
       "images": [],
       "arxiv_id": "2611.38800",
       "relevance_score": 73.8,
-      "freshness_score": 100.0,
-      "priority_score": 76.2,
+      "freshness_score": 94.0,
+      "priority_score": 74.8,
       "priority_label": "Relevant",
       "rank": 69
     },
@@ -912,8 +3773,8 @@
       "images": [],
       "arxiv_id": "2611.37973",
       "relevance_score": 73.8,
-      "freshness_score": 100.0,
-      "priority_score": 75.4,
+      "freshness_score": 94.0,
+      "priority_score": 74.1,
       "priority_label": "Relevant",
       "rank": 96
     },
@@ -945,8 +3806,8 @@
       "images": [],
       "arxiv_id": "2611.38505",
       "relevance_score": 59.0,
-      "freshness_score": 100.0,
-      "priority_score": 71.7,
+      "freshness_score": 94.0,
+      "priority_score": 70.4,
       "priority_label": "Relevant",
       "rank": 204
     },
@@ -986,8 +3847,8 @@
       ],
       "arxiv_id": "2611.38499",
       "relevance_score": 78.7,
-      "freshness_score": 100.0,
-      "priority_score": 78.7,
+      "freshness_score": 94.0,
+      "priority_score": 77.3,
       "priority_label": "Relevant",
       "rank": 31
     },
@@ -1023,8 +3884,8 @@
       "images": [],
       "arxiv_id": "2611.39516",
       "relevance_score": 73.8,
-      "freshness_score": 100.0,
-      "priority_score": 77.8,
+      "freshness_score": 94.0,
+      "priority_score": 76.5,
       "priority_label": "Relevant",
       "rank": 41
     },
@@ -1058,8 +3919,8 @@
       "images": [],
       "arxiv_id": "2611.38957",
       "relevance_score": 73.8,
-      "freshness_score": 100.0,
-      "priority_score": 77.2,
+      "freshness_score": 94.0,
+      "priority_score": 75.9,
       "priority_label": "Relevant",
       "rank": 54
     },
@@ -1093,8 +3954,8 @@
       "images": [],
       "arxiv_id": "2611.39659",
       "relevance_score": 73.8,
-      "freshness_score": 100.0,
-      "priority_score": 77.2,
+      "freshness_score": 94.0,
+      "priority_score": 75.9,
       "priority_label": "Relevant",
       "rank": 55
     },
@@ -1128,8 +3989,8 @@
       "images": [],
       "arxiv_id": "2611.38847",
       "relevance_score": 73.8,
-      "freshness_score": 100.0,
-      "priority_score": 78.4,
+      "freshness_score": 94.0,
+      "priority_score": 77.0,
       "priority_label": "Relevant",
       "rank": 60
     },
@@ -1163,8 +4024,8 @@
       "images": [],
       "arxiv_id": "2611.38190",
       "relevance_score": 78.7,
-      "freshness_score": 100.0,
-      "priority_score": 75.8,
+      "freshness_score": 94.0,
+      "priority_score": 74.5,
       "priority_label": "Relevant",
       "rank": 83
     },
@@ -1199,8 +4060,8 @@
       "images": [],
       "arxiv_id": "2611.38523",
       "relevance_score": 73.8,
-      "freshness_score": 100.0,
-      "priority_score": 74.3,
+      "freshness_score": 94.0,
+      "priority_score": 73.0,
       "priority_label": "Relevant",
       "rank": 111
     },
@@ -1235,8 +4096,8 @@
       "images": [],
       "arxiv_id": "2611.39384",
       "relevance_score": 73.8,
-      "freshness_score": 100.0,
-      "priority_score": 74.3,
+      "freshness_score": 94.0,
+      "priority_score": 73.0,
       "priority_label": "Relevant",
       "rank": 112
     },
@@ -1271,8 +4132,8 @@
       "images": [],
       "arxiv_id": "2611.38135",
       "relevance_score": 65.6,
-      "freshness_score": 100.0,
-      "priority_score": 73.2,
+      "freshness_score": 94.0,
+      "priority_score": 71.8,
       "priority_label": "Relevant",
       "rank": 137
     },
@@ -1305,8 +4166,8 @@
       "images": [],
       "arxiv_id": "2611.38211",
       "relevance_score": 65.6,
-      "freshness_score": 100.0,
-      "priority_score": 71.9,
+      "freshness_score": 94.0,
+      "priority_score": 70.5,
       "priority_label": "Relevant",
       "rank": 155
     },
@@ -1340,8 +4201,8 @@
       "images": [],
       "arxiv_id": "2611.38219",
       "relevance_score": 59.0,
-      "freshness_score": 100.0,
-      "priority_score": 73.0,
+      "freshness_score": 94.0,
+      "priority_score": 71.7,
       "priority_label": "Relevant",
       "rank": 180
     },
@@ -1379,8 +4240,8 @@
       ],
       "arxiv_id": "2611.38010",
       "relevance_score": 78.7,
-      "freshness_score": 100.0,
-      "priority_score": 78.7,
+      "freshness_score": 94.0,
+      "priority_score": 77.3,
       "priority_label": "Relevant",
       "rank": 32
     },
@@ -1414,8 +4275,8 @@
       "images": [],
       "arxiv_id": "2611.38353",
       "relevance_score": 82.0,
-      "freshness_score": 100.0,
-      "priority_score": 76.8,
+      "freshness_score": 94.0,
+      "priority_score": 75.5,
       "priority_label": "Relevant",
       "rank": 61
     },
@@ -1450,8 +4311,8 @@
       "images": [],
       "arxiv_id": "2611.38593",
       "relevance_score": 72.2,
-      "freshness_score": 100.0,
-      "priority_score": 74.9,
+      "freshness_score": 94.0,
+      "priority_score": 73.6,
       "priority_label": "Relevant",
       "rank": 101
     },
@@ -1483,8 +4344,8 @@
       "images": [],
       "arxiv_id": "2611.38551",
       "relevance_score": 59.0,
-      "freshness_score": 100.0,
-      "priority_score": 69.9,
+      "freshness_score": 94.0,
+      "priority_score": 68.6,
       "priority_label": "Latest",
       "rank": 199
     },
@@ -1524,8 +4385,8 @@
       ],
       "arxiv_id": "2509.12287",
       "relevance_score": 82.0,
-      "freshness_score": 100.0,
-      "priority_score": 78.6,
+      "freshness_score": 94.0,
+      "priority_score": 77.3,
       "priority_label": "Relevant",
       "rank": 28
     },
@@ -1560,8 +4421,8 @@
       "images": [],
       "arxiv_id": "2611.38027",
       "relevance_score": 82.0,
-      "freshness_score": 100.0,
-      "priority_score": 76.8,
+      "freshness_score": 94.0,
+      "priority_score": 75.5,
       "priority_label": "Relevant",
       "rank": 62
     },
@@ -1595,8 +4456,8 @@
       "images": [],
       "arxiv_id": "2611.38097",
       "relevance_score": 73.8,
-      "freshness_score": 100.0,
-      "priority_score": 77.7,
+      "freshness_score": 94.0,
+      "priority_score": 76.4,
       "priority_label": "Relevant",
       "rank": 66
     },
@@ -1632,8 +4493,8 @@
       "images": [],
       "arxiv_id": "2611.38450",
       "relevance_score": 73.8,
-      "freshness_score": 100.0,
-      "priority_score": 76.2,
+      "freshness_score": 94.0,
+      "priority_score": 74.8,
       "priority_label": "Relevant",
       "rank": 70
     },
@@ -1668,8 +4529,8 @@
       "images": [],
       "arxiv_id": "2611.38009",
       "relevance_score": 65.6,
-      "freshness_score": 100.0,
-      "priority_score": 74.7,
+      "freshness_score": 94.0,
+      "priority_score": 73.4,
       "priority_label": "Relevant",
       "rank": 104
     },
@@ -1703,8 +4564,8 @@
       "images": [],
       "arxiv_id": "2608.00483",
       "relevance_score": 59.0,
-      "freshness_score": 100.0,
-      "priority_score": 69.9,
+      "freshness_score": 94.0,
+      "priority_score": 68.6,
       "priority_label": "Latest",
       "rank": 181
     },
@@ -1741,8 +4602,8 @@
       "images": [],
       "arxiv_id": "2611.38796",
       "relevance_score": 78.7,
-      "freshness_score": 100.0,
-      "priority_score": 78.7,
+      "freshness_score": 94.0,
+      "priority_score": 77.3,
       "priority_label": "Relevant",
       "rank": 45
     },
@@ -1778,8 +4639,8 @@
       "images": [],
       "arxiv_id": "2611.38946",
       "relevance_score": 72.2,
-      "freshness_score": 100.0,
-      "priority_score": 73.8,
+      "freshness_score": 94.0,
+      "priority_score": 72.5,
       "priority_label": "Relevant",
       "rank": 124
     },
@@ -1812,8 +4673,8 @@
       "images": [],
       "arxiv_id": "2611.39003",
       "relevance_score": 59.0,
-      "freshness_score": 100.0,
-      "priority_score": 72.5,
+      "freshness_score": 94.0,
+      "priority_score": 71.2,
       "priority_label": "Relevant",
       "rank": 163
     },
@@ -1847,8 +4708,8 @@
       "images": [],
       "arxiv_id": "2611.38046",
       "relevance_score": 82.0,
-      "freshness_score": 100.0,
-      "priority_score": 76.8,
+      "freshness_score": 94.0,
+      "priority_score": 75.5,
       "priority_label": "Relevant",
       "rank": 63
     },
@@ -1881,8 +4742,8 @@
       "images": [],
       "arxiv_id": "2611.39889",
       "relevance_score": 73.8,
-      "freshness_score": 100.0,
-      "priority_score": 76.2,
+      "freshness_score": 94.0,
+      "priority_score": 74.8,
       "priority_label": "Relevant",
       "rank": 71
     },
@@ -1920,8 +4781,8 @@
       "images": [],
       "arxiv_id": "2611.38430",
       "relevance_score": 65.6,
-      "freshness_score": 100.0,
-      "priority_score": 74.7,
+      "freshness_score": 94.0,
+      "priority_score": 73.4,
       "priority_label": "Relevant",
       "rank": 105
     },
@@ -1957,8 +4818,8 @@
       "images": [],
       "arxiv_id": "2611.38399",
       "relevance_score": 65.6,
-      "freshness_score": 100.0,
-      "priority_score": 73.7,
+      "freshness_score": 94.0,
+      "priority_score": 72.4,
       "priority_label": "Relevant",
       "rank": 132
     },
@@ -1994,8 +4855,8 @@
       "images": [],
       "arxiv_id": "2611.38112",
       "relevance_score": 82.0,
-      "freshness_score": 100.0,
-      "priority_score": 78.1,
+      "freshness_score": 94.0,
+      "priority_score": 76.8,
       "priority_label": "Relevant",
       "rank": 38
     },
@@ -2029,8 +4890,8 @@
       "images": [],
       "arxiv_id": "2611.38972",
       "relevance_score": 73.8,
-      "freshness_score": 100.0,
-      "priority_score": 77.2,
+      "freshness_score": 94.0,
+      "priority_score": 75.9,
       "priority_label": "Relevant",
       "rank": 56
     },
@@ -2064,8 +4925,8 @@
       "images": [],
       "arxiv_id": "2611.38579",
       "relevance_score": 73.8,
-      "freshness_score": 100.0,
-      "priority_score": 76.2,
+      "freshness_score": 94.0,
+      "priority_score": 74.8,
       "priority_label": "Relevant",
       "rank": 72
     },
@@ -2100,8 +4961,8 @@
       "images": [],
       "arxiv_id": "2611.39164",
       "relevance_score": 73.8,
-      "freshness_score": 100.0,
-      "priority_score": 77.2,
+      "freshness_score": 94.0,
+      "priority_score": 75.9,
       "priority_label": "Relevant",
       "rank": 57
     },
@@ -2138,8 +4999,8 @@
       "images": [],
       "arxiv_id": "2611.38016",
       "relevance_score": 82.0,
-      "freshness_score": 100.0,
-      "priority_score": 76.8,
+      "freshness_score": 94.0,
+      "priority_score": 75.5,
       "priority_label": "Relevant",
       "rank": 64
     },
@@ -2175,8 +5036,8 @@
       "images": [],
       "arxiv_id": "2611.38542",
       "relevance_score": 78.7,
-      "freshness_score": 100.0,
-      "priority_score": 75.8,
+      "freshness_score": 94.0,
+      "priority_score": 74.5,
       "priority_label": "Relevant",
       "rank": 84
     },
@@ -2211,8 +5072,8 @@
       "images": [],
       "arxiv_id": "2611.38107",
       "relevance_score": 70.5,
-      "freshness_score": 100.0,
-      "priority_score": 73.3,
+      "freshness_score": 94.0,
+      "priority_score": 72.0,
       "priority_label": "Relevant",
       "rank": 131
     },
@@ -2251,8 +5112,8 @@
       ],
       "arxiv_id": "2606.02634",
       "relevance_score": 82.0,
-      "freshness_score": 100.0,
-      "priority_score": 79.9,
+      "freshness_score": 94.0,
+      "priority_score": 78.6,
       "priority_label": "Relevant",
       "rank": 23
     },
@@ -2285,8 +5146,8 @@
       "images": [],
       "arxiv_id": "2611.37984",
       "relevance_score": 73.8,
-      "freshness_score": 100.0,
-      "priority_score": 76.2,
+      "freshness_score": 94.0,
+      "priority_score": 74.8,
       "priority_label": "Relevant",
       "rank": 73
     },
@@ -2325,8 +5186,8 @@
       "images": [],
       "arxiv_id": "2611.39723",
       "relevance_score": 78.7,
-      "freshness_score": 100.0,
-      "priority_score": 76.8,
+      "freshness_score": 94.0,
+      "priority_score": 75.5,
       "priority_label": "Relevant",
       "rank": 65
     },
@@ -2362,8 +5223,8 @@
       "images": [],
       "arxiv_id": "2611.38066",
       "relevance_score": 65.6,
-      "freshness_score": 100.0,
-      "priority_score": 72.9,
+      "freshness_score": 94.0,
+      "priority_score": 71.6,
       "priority_label": "Relevant",
       "rank": 144
     },
@@ -2399,8 +5260,8 @@
       "images": [],
       "arxiv_id": "2611.38039",
       "relevance_score": 59.0,
-      "freshness_score": 100.0,
-      "priority_score": 69.9,
+      "freshness_score": 94.0,
+      "priority_score": 68.6,
       "priority_label": "Latest",
       "rank": 182
     },

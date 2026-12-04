@@ -1,9 +1,155 @@
 {
   "schema_version": 2,
   "month": "2026-12",
-  "updated_at": "2026-12-04T08:04:04.272353+00:00",
-  "item_count": 237,
+  "updated_at": "2026-12-04T21:00:43.878071+00:00",
+  "item_count": 267,
   "items": [
+    {
+      "id": "173dc41b4f6961ff07dd",
+      "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+      "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models",
+      "source": "NVIDIA Developer Blog",
+      "source_id": "nvidia_developer",
+      "source_class": "Engineering Lab",
+      "source_tier": 1,
+      "content_type": "Engineering",
+      "publication_status": "Engineering",
+      "date": "2026-12-04T17:49:23+00:00",
+      "category": "AI Systems & Hardware",
+      "categories": [
+        "AI Systems & Hardware"
+      ],
+      "tags": [
+        "AI Systems & Hardware",
+        "Hardware"
+      ],
+      "excerpt": "When a new open model is released, inference teams need to get it into production quickly and efficiently. That means selecting a compatible checkpoint,... When a new open model is released, inference teams need to get it into production quickly and efficiently. That means selecting a compatible checkpoint, precision, and inference engine, then tuning the key-value (KV) cache, batch…",
+      "authors": [
+        "Rajath Narasimha"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [
+        "https://developer-blogs.nvidia.com/wp-content/uploads/2024/11/nim-microservices-fine-tuning-featured-768x432.jpg"
+      ],
+      "relevance_score": 59.0,
+      "freshness_score": 100.0,
+      "priority_score": 75.2,
+      "priority_label": "Relevant",
+      "rank": 104
+    },
+    {
+      "id": "d468bc9f4b51526f7b6b",
+      "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
+      "url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization",
+      "source": "NVIDIA Developer Blog",
+      "source_id": "nvidia_developer",
+      "source_class": "Engineering Lab",
+      "source_tier": 1,
+      "content_type": "Engineering",
+      "publication_status": "Engineering",
+      "date": "2026-12-04T16:00:00+00:00",
+      "category": "AI Systems & Hardware",
+      "categories": [
+        "AI Systems & Hardware",
+        "Foundation Models"
+      ],
+      "tags": [
+        "AI Systems & Hardware",
+        "LLM",
+        "Hardware"
+      ],
+      "excerpt": "In LLM training, Model FLOPs Utilization (MFU) and Hardware FLOPs Utilization (HFU) are key measures of ML training efficiency. But how do we measure them at... In LLM training, Model FLOPs Utilization (MFU) and Hardware FLOPs Utilization (HFU) are key measures of ML training efficiency. But how do we measure them at scale? This post introduces Tensor Flop Utilization (TFU), a proxy for…",
+      "authors": [
+        "Connor Pedersen"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [
+        "https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/hpc-for-dev-efficiency-tech-blog-sc26-social-1920x1080-5948212-768x432.jpeg"
+      ],
+      "relevance_score": 59.0,
+      "freshness_score": 100.0,
+      "priority_score": 77.0,
+      "priority_label": "Relevant",
+      "rank": 53
+    },
+    {
+      "id": "3f26aeedf307d65bc673",
+      "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
+      "url": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization",
+      "source": "AWS Machine Learning Blog",
+      "source_id": "aws_ml",
+      "source_class": "Engineering Lab",
+      "source_tier": 2,
+      "content_type": "Engineering",
+      "publication_status": "Engineering",
+      "date": "2026-12-04T15:47:36+00:00",
+      "category": "AI Agents",
+      "categories": [
+        "AI Agents",
+        "Foundation Models"
+      ],
+      "tags": [
+        "AI Agents",
+        "Agents",
+        "Open Source",
+        "Regulation"
+      ],
+      "excerpt": "When leadership asks who uses AWS Quick and Kiro , how much, and where agent hours go, you need answers that trace back to records. Administrators also ask for agent hours by team, which supports internal cost allocation by team, and for usage by surface, such as desktop and web. Quick provides usage datasets that hold those records in your account. A guided, open source setup script…",
+      "authors": [
+        "Mohit Banka"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [
+        "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/25/ML-22467-1.png",
+        "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/25/ML-22467-2.png",
+        "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/25/ML-22467-3.png",
+        "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/25/ML-22467-4.png"
+      ],
+      "relevance_score": 73.8,
+      "freshness_score": 100.0,
+      "priority_score": 77.8,
+      "priority_label": "Relevant",
+      "rank": 61
+    },
+    {
+      "id": "01048bd8d003bebf80b5",
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute",
+      "source": "TechCrunch - AI",
+      "source_id": "techcrunch_ai",
+      "source_class": "Technology News",
+      "source_tier": 3,
+      "content_type": "News",
+      "publication_status": "News",
+      "date": "2026-12-04T13:00:00+00:00",
+      "category": "AI Agents",
+      "categories": [
+        "AI Agents"
+      ],
+      "tags": [
+        "AI Agents",
+        "Agents"
+      ],
+      "excerpt": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+      "authors": [
+        "Aditya Mehta"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "relevance_score": 73.8,
+      "freshness_score": 100.0,
+      "priority_score": 73.6,
+      "priority_label": "Relevant",
+      "rank": 145
+    },
     {
       "id": "68c24155cead79bdd782",
       "title": "SparseCheck: Sublinear Verification and Targeted Repair for Long Language-Model Reasoning Traces",
@@ -578,6 +724,41 @@
       "rank": 187
     },
     {
+      "id": "ed1517d46d8cd85e86d5",
+      "title": "CSA: Training-Free Test-Time Adaptation via Correlation Space Transformation",
+      "url": "https://arxiv.org/abs/2612.04958",
+      "source": "arXiv - Computer Vision",
+      "source_id": "arxiv_cv",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-04T05:00:00+00:00",
+      "category": "Trustworthy AI",
+      "categories": [
+        "Trustworthy AI"
+      ],
+      "tags": [
+        "Trustworthy AI",
+        "Safety",
+        "Vision"
+      ],
+      "excerpt": "This paper aims to address the class-level cross-modal misalignment that limits existing training-free test-time adaptation methods. Existing methods mainly focus on single-modal correction, leaving the class-level correspondence between the two modalities unadapted under distribution shifts. We observe that a residual cross modal gap persists between visual and textual representations…",
+      "authors": [
+        "Chenhao Ding, Jizhou Han, Xin Jin, SongLin Dong, Qiang Wang, Jianchao Zhao, Jiashuo Li, Lixin Xiu"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.04958",
+      "relevance_score": 78.7,
+      "freshness_score": 100.0,
+      "priority_score": 75.8,
+      "priority_label": "Relevant",
+      "rank": 86
+    },
+    {
       "id": "ead0b40ec8d05fe787f3",
       "title": "SonoMeasure: Beyond Visual Recognition Toward Quantitative Ultrasound Understanding",
       "url": "https://arxiv.org/abs/2612.04991",
@@ -1088,6 +1269,42 @@
       "rank": 115
     },
     {
+      "id": "f2b42b36cc854262221c",
+      "title": "PhotonJEPA: Self-Supervised Learning in Low Light with Single-Photon Cameras",
+      "url": "https://arxiv.org/abs/2612.04983",
+      "source": "arXiv - Computer Vision",
+      "source_id": "arxiv_cv",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-04T05:00:00+00:00",
+      "category": "AI4Education",
+      "categories": [
+        "AI4Education",
+        "Foundation Models"
+      ],
+      "tags": [
+        "AI4Education",
+        "Education",
+        "Vision"
+      ],
+      "excerpt": "Single-photon cameras record binary photon detections rather than image intensities. In extremely low light, individual frames contain little recognizable structure. Existing methods typically reconstruct intensity images before applying vision models, but reconstruction becomes unreliable when photons are scarce and objects move. We instead ask: can a video foundation model learn to…",
+      "authors": [
+        "Tzofi Klinghoffer, Siddharth Somasundaram, Paul Pu Liang, Ramesh Raskar"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.04983",
+      "relevance_score": 72.2,
+      "freshness_score": 100.0,
+      "priority_score": 73.8,
+      "priority_label": "Relevant",
+      "rank": 148
+    },
+    {
       "id": "5a69a01270c955da0d91",
       "title": "MuddleBench: Benchmarking LLM Agents Across Surface Ambiguity and Information Completeness",
       "url": "https://arxiv.org/abs/2612.05041",
@@ -1225,6 +1442,44 @@
       "priority_score": 75.8,
       "priority_label": "Relevant",
       "rank": 94
+    },
+    {
+      "id": "a40916c2a4f83f493165",
+      "title": "G2GTS: Role-Aware Multimodal Time-Series Forecasting via Sequential Factual Grounding and Predictive Guidance",
+      "url": "https://arxiv.org/abs/2612.05442",
+      "source": "arXiv - Artificial Intelligence",
+      "source_id": "arxiv_ai",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-04T05:00:00+00:00",
+      "category": "AI Policy & Governance",
+      "categories": [
+        "AI Policy & Governance",
+        "Trustworthy AI"
+      ],
+      "tags": [
+        "AI Policy & Governance",
+        "Multimodal",
+        "Safety",
+        "Evaluation",
+        "Regulation"
+      ],
+      "excerpt": "Recent multimodal approaches have incorporated textual information into time-series forecasting. However, most existing methods either use text as prompts or simply fuse it with time-series representations, implicitly assuming that all textual information is equally informative. We hypothesize that the usefulness of textual information depends on its semantic role and that different…",
+      "authors": [
+        "Yumi Lee, Seungyeon Rhee, Gyuri Byun, Jang-Hwan Choi"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.05442",
+      "relevance_score": 59.0,
+      "freshness_score": 100.0,
+      "priority_score": 71.2,
+      "priority_label": "Relevant",
+      "rank": 186
     },
     {
       "id": "cd12040dff99ad46455c",
@@ -1441,6 +1696,144 @@
       "rank": 40
     },
     {
+      "id": "4973deab6a2a5e69557b",
+      "title": "Symbolic Knowledge Distillation for Auditable Credit Scoring at GXS Bank",
+      "url": "https://arxiv.org/abs/2612.05081",
+      "source": "arXiv - Machine Learning",
+      "source_id": "arxiv_ml",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-04T05:00:00+00:00",
+      "category": "Trustworthy AI",
+      "categories": [
+        "Trustworthy AI"
+      ],
+      "tags": [
+        "Trustworthy AI"
+      ],
+      "excerpt": "Financial institutions face a trade-off between predictive performance and transparency in credit scoring. Black-box models can learn complex patterns from diverse underwriting data, but banks also need scoring logic that can be inspected, reproduced, and integrated into existing decision systems. Working with GXS Bank, a Singapore digital bank, we developed TRACE-SR (TRansparent,…",
+      "authors": [
+        "Yihang Zhang, Arif Nurhidayat, Tianhui Tan, Xifeng Ruan, Haojin Zhai, Geraldine Wong, Ke-Wei Huang"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.05081",
+      "relevance_score": 78.7,
+      "freshness_score": 100.0,
+      "priority_score": 75.8,
+      "priority_label": "Relevant",
+      "rank": 88
+    },
+    {
+      "id": "df366941889f5e2a4c64",
+      "title": "A Simple Weighted Regression for Private Linear Contextual Bandits",
+      "url": "https://arxiv.org/abs/2612.04644",
+      "source": "arXiv - Machine Learning",
+      "source_id": "arxiv_ml",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-04T05:00:00+00:00",
+      "category": "Trustworthy AI",
+      "categories": [
+        "Trustworthy AI"
+      ],
+      "tags": [
+        "Trustworthy AI",
+        "Privacy"
+      ],
+      "excerpt": "We study linear contextual bandits with adversarial contexts under joint differential privacy (JDP), where both contexts and rewards are sensitive. We develop a simple weighted variant of LinUCB that achieves high-probability regret $\\widetilde O(d\\sqrt{T}+d^{5/2}\\sqrt{\\log(2/\\delta)}/\\varepsilon)$ under $(\\varepsilon,\\delta)$-JDP, where $d$ is the feature dimension and $T$ is the…",
+      "authors": [
+        "Xingyu Zhou"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.04644",
+      "relevance_score": 78.7,
+      "freshness_score": 100.0,
+      "priority_score": 75.8,
+      "priority_label": "Relevant",
+      "rank": 96
+    },
+    {
+      "id": "b86aa4a85de536843b5e",
+      "title": "DistillCast: On-Policy Preference Optimization via Self-Distillation for Precipitation Nowcasting",
+      "url": "https://arxiv.org/abs/2612.05292",
+      "source": "arXiv - Artificial Intelligence",
+      "source_id": "arxiv_ai",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-04T05:00:00+00:00",
+      "category": "AI4Education",
+      "categories": [
+        "AI4Education",
+        "Medical AI"
+      ],
+      "tags": [
+        "AI4Education",
+        "Education"
+      ],
+      "excerpt": "Probabilistic precipitation nowcasting mitigates over-smoothing by modeling rainfall distributions, but still struggles to accurately predict the location and intensity of extreme precipitation, which motivates preference optimization to explicitly align forecasts with skill-based objectives. However, existing methods remain closed and off-policy: they cannot move beyond behaviors…",
+      "authors": [
+        "Kaiyi Xu, Junchao Gong, Wenxiao Zhao, Haobo Li, Fenghua Ling, Ben Fei"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.05292",
+      "relevance_score": 72.2,
+      "freshness_score": 100.0,
+      "priority_score": 73.8,
+      "priority_label": "Relevant",
+      "rank": 149
+    },
+    {
+      "id": "4e8072b70386569a78c1",
+      "title": "Hybrid-Recast: Converting Qwen3 to a GQA-Mamba2 Hybrid",
+      "url": "https://arxiv.org/abs/2612.04818",
+      "source": "arXiv - Computation and Language",
+      "source_id": "arxiv_cl",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-04T05:00:00+00:00",
+      "category": "AI4Education",
+      "categories": [
+        "AI4Education",
+        "Foundation Models"
+      ],
+      "tags": [
+        "AI4Education",
+        "Evaluation",
+        "Education"
+      ],
+      "excerpt": "Hybrid-Recast converts a pretrained Transformer into a hybrid attention and state-space model. Starting from Qwen3-8B, we replace grouped-query attention (GQA) with Mamba2 in 17 of its 36 decoder layers and retain GQA in the other 19. We transfer pretrained weights and train the resulting Qwen3-Hybrid-Mamba2-8B model in four stages to recover performance after conversion. The four…",
+      "authors": [
+        "Chaoquan Lin, Peixiang Tan, Yihua Yu, Meiqing Zhang"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.04818",
+      "relevance_score": 72.2,
+      "freshness_score": 100.0,
+      "priority_score": 73.8,
+      "priority_label": "Relevant",
+      "rank": 150
+    },
+    {
       "id": "740fd1fe695fe81c87b4",
       "title": "Is an AI Agent a Medical Reader? A Controlled Human-Agent Annotation Study for Medical Image Segmentation",
       "url": "https://arxiv.org/abs/2612.04626",
@@ -1626,6 +2019,40 @@
       "rank": 108
     },
     {
+      "id": "faa49525a67e3365381c",
+      "title": "Data Diversity Matters: How Varied Data Mixtures Lead to Robust Pretrained Language Models for Luxembourgish",
+      "url": "https://arxiv.org/abs/2612.04461",
+      "source": "arXiv - Computation and Language",
+      "source_id": "arxiv_cl",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-04T05:00:00+00:00",
+      "category": "Trustworthy AI",
+      "categories": [
+        "Trustworthy AI"
+      ],
+      "tags": [
+        "Trustworthy AI",
+        "Safety"
+      ],
+      "excerpt": "In Natural Language Processing, linguistic variation is frequently treated as noise to be normalised rather than an inherent characteristic of language. This risks collapsing diversity rather than representing it. To instead intentionally include variation in model pretraining, we explore standard-variety alignment within a single language. Using Luxembourgish as a case study, we…",
+      "authors": [
+        "Anne-Marie Lutgen, Felicia K\\\"orner, Alistair Plum, Christoph Purschke, Barbara Plank"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.04461",
+      "relevance_score": 78.7,
+      "freshness_score": 100.0,
+      "priority_score": 75.8,
+      "priority_label": "Relevant",
+      "rank": 89
+    },
+    {
       "id": "b6f2e2e18bd3e3b79f7a",
       "title": "Bounding Global and Local Compression Error of Signal Parameterizations",
       "url": "https://arxiv.org/abs/2606.00126",
@@ -1769,6 +2196,73 @@
       "rank": 186
     },
     {
+      "id": "850d30e6e47018663065",
+      "title": "In a New Light: Recursive Goal Branching for Scientific Discovery",
+      "url": "https://arxiv.org/abs/2612.05089",
+      "source": "arXiv - Machine Learning",
+      "source_id": "arxiv_ml",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-04T05:00:00+00:00",
+      "category": "AI for Science",
+      "categories": [
+        "AI for Science"
+      ],
+      "tags": [
+        "AI for Science",
+        "Science"
+      ],
+      "excerpt": "Scientific discovery requires agents to move beyond existing knowledge, leveraging exploratory evidence to continuously refine their hypotheses and research strategies. However, current approaches typically operate under a fixed goal, limiting exploration to the questions and evidence anticipated by the original task formulation. In practice, empirical observations often surface…",
+      "authors": [
+        "Zijie Xing, Xingyue Liu, Ivor Tsang, Yanming Shen, Hangwei Qian"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.05089",
+      "relevance_score": 70.5,
+      "freshness_score": 100.0,
+      "priority_score": 73.3,
+      "priority_label": "Relevant",
+      "rank": 138
+    },
+    {
+      "id": "56adcd513e3f0a7e8114",
+      "title": "Similarity Is Not Recurrence: Self-Normalized Occupancy Routing for Continual Offline Navigation",
+      "url": "https://arxiv.org/abs/2612.05201",
+      "source": "arXiv - Artificial Intelligence",
+      "source_id": "arxiv_ai",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-04T05:00:00+00:00",
+      "category": "AI Policy & Governance",
+      "categories": [
+        "AI Policy & Governance"
+      ],
+      "tags": [
+        "AI Policy & Governance"
+      ],
+      "excerpt": "Continual offline reinforcement learning needs to address whether an incoming dataset should reuse protected policy capacity or receive a new allocation, without online interaction or trajectory replay. Behavioral affinity can guide this decision, but a shared similarity scale often conflates transferable behavior with task recurrence. In this paper, we introduce self-normalized…",
+      "authors": [
+        "Chaofan Pan, Jiafen Liu, Xiangyu Jiang, Zhiyong Li, Wei Wei, Xin Yang"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.05201",
+      "relevance_score": 59.0,
+      "freshness_score": 100.0,
+      "priority_score": 72.8,
+      "priority_label": "Relevant",
+      "rank": 187
+    },
+    {
       "id": "e0183aa58cd34e9d0f0c",
       "title": "Subliminal Learning in Vision-Language Models",
       "url": "https://arxiv.org/abs/2611.08538",
@@ -1841,6 +2335,41 @@
       "rank": 87
     },
     {
+      "id": "080f873a68b2120cafae",
+      "title": "US Triage Bench: Models Answer the Question Asked and Miss the One That Matters",
+      "url": "https://arxiv.org/abs/2612.04587",
+      "source": "arXiv - Computation and Language",
+      "source_id": "arxiv_cl",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-04T05:00:00+00:00",
+      "category": "Medical AI",
+      "categories": [
+        "Medical AI"
+      ],
+      "tags": [
+        "Medical AI",
+        "Evaluation",
+        "Medical"
+      ],
+      "excerpt": "In a 2026 KFF poll, 16% of U.S. adults said they had used an AI tool in the past year to help decide whether to see a doctor or seek medical care. The choice they face is whether to call 911, go to the emergency department, visit urgent care, see a doctor in the next few days, or manage at home. Under-triage risks lives, and over-triage costs time and money and crowds emergency…",
+      "authors": [
+        "Mai Shimada, David A. Tanen, Shaun D. Carstairs, Anatoliy Goltser, Dorian Alexander"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.04587",
+      "relevance_score": 78.7,
+      "freshness_score": 100.0,
+      "priority_score": 75.8,
+      "priority_label": "Relevant",
+      "rank": 90
+    },
+    {
       "id": "63882eb3916bfece4299",
       "title": "Task-Oriented Variable-Rate DCVC-RT for Object Detection",
       "url": "https://arxiv.org/abs/2612.04981",
@@ -1908,6 +2437,77 @@
       "priority_score": 71.9,
       "priority_label": "Relevant",
       "rank": 165
+    },
+    {
+      "id": "5a5b1573204d5dcc6519",
+      "title": "Shots Are Not Enough: Mask Coverage and Shot Precision in Adversarial Evaluation of Stochastic Quantum Neural Networks",
+      "url": "https://arxiv.org/abs/2612.04756",
+      "source": "arXiv - Machine Learning",
+      "source_id": "arxiv_ml",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-04T05:00:00+00:00",
+      "category": "Trustworthy AI",
+      "categories": [
+        "Trustworthy AI"
+      ],
+      "tags": [
+        "Trustworthy AI",
+        "Evaluation"
+      ],
+      "excerpt": "Stochastic quantum neural networks (QNNs) couple finite circuit measurements with random gate masks, so adversarial evaluation must resolve both measurement precision and stochastic-support coverage. We study this interaction in a frozen five-seed ideal-circuit evaluation spanning two datasets, two QNN architectures, three budgets ($B\\in\\{128,512,2048\\}$), and three mask--shot…",
+      "authors": [
+        "Pablo Rivas"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.04756",
+      "relevance_score": 78.7,
+      "freshness_score": 100.0,
+      "priority_score": 75.8,
+      "priority_label": "Relevant",
+      "rank": 91
+    },
+    {
+      "id": "c7486f8a442d9978e8a1",
+      "title": "Breaking the Rubric Ceiling: BiLevel Solution-Rubric Co-Evolution for Non-Verifiable Tasks",
+      "url": "https://arxiv.org/abs/2612.05418",
+      "source": "arXiv - Computation and Language",
+      "source_id": "arxiv_cl",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-04T05:00:00+00:00",
+      "category": "Trustworthy AI",
+      "categories": [
+        "Trustworthy AI",
+        "Foundation Models"
+      ],
+      "tags": [
+        "Trustworthy AI",
+        "LLM",
+        "Evaluation",
+        "Medical"
+      ],
+      "excerpt": "LLM-driven evolutionary search has achieved substantial progress on open-ended tasks with computable objectives. For non-verifiable open-ended tasks, however, solution quality cannot be measured directly, motivating the use of natural-language rubrics for evaluation. Defining an adequate rubric before search begins is difficult, as task descriptions may leave important quality…",
+      "authors": [
+        "Jingcheng Liang, Seungyeon Jwa, Zhecheng Sheng, Shuyu Gan, Dongyeop Kang"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.05418",
+      "relevance_score": 78.7,
+      "freshness_score": 100.0,
+      "priority_score": 75.8,
+      "priority_label": "Relevant",
+      "rank": 92
     },
     {
       "id": "d95ce23412e39ec20304",
@@ -2056,6 +2656,546 @@
       "rank": 69
     },
     {
+      "id": "2c2492cd360c887e4b86",
+      "title": "Multimodal large language models converge towards the human-like geometry of abstract emotion",
+      "url": "https://www.nature.com/articles/s42256-026-01338-1",
+      "source": "Nature Machine Intelligence",
+      "source_id": "nature_machine_intelligence",
+      "source_class": "Scientific Journal",
+      "source_tier": 1,
+      "content_type": "Journal",
+      "publication_status": "Journal",
+      "date": "2026-12-04T00:00:00+00:00",
+      "category": "Foundation Models",
+      "categories": [
+        "Foundation Models"
+      ],
+      "tags": [
+        "Foundation Models",
+        "LLM",
+        "Multimodal"
+      ],
+      "excerpt": "Nature Machine Intelligence, Published online: 04 December 2026; doi:10.1038/s42256-026-01338-1 Du, Lu and colleagues show that multimodal AI models can develop representations of emotion concepts, capturing both emotion categories and dimensions while closely aligning with patterns of activity in the human brain.",
+      "authors": [
+        "Changde Du",
+        "Yizhuo Lu",
+        "Zhongyu Huang",
+        "Yi Sun",
+        "Zisen Zhou",
+        "Shaozheng Qin",
+        "Huiguang He"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [
+        "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01338-1/MediaObjects/42256_2026_1338_Fig1_HTML.png",
+        "https://media.springernature.com/m312/springer-static/image/art%3A10.1038%2Fs42256-026-01338-1/MediaObjects/42256_2026_1338_Fig2_HTML.png?as=webp",
+        "https://media.springernature.com/m312/springer-static/image/art%3A10.1038%2Fs42256-026-01338-1/MediaObjects/42256_2026_1338_Fig3_HTML.png",
+        "https://media.springernature.com/m312/springer-static/image/art%3A10.1038%2Fs42256-026-01338-1/MediaObjects/42256_2026_1338_Fig4_HTML.png?as=webp"
+      ],
+      "doi": "10.1038/s42256-026-01338-1",
+      "relevance_score": 73.8,
+      "freshness_score": 100.0,
+      "priority_score": 83.7,
+      "priority_label": "High relevance",
+      "rank": 7
+    },
+    {
+      "id": "3aa2d2c8e860cee97dfe",
+      "title": "Clinical applications of large language models in neonatal and infant health care: a systematic review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43133569",
+      "source": "PubMed - Medical AI",
+      "source_id": "pubmed_medical_ai",
+      "source_class": "Biomedical Index",
+      "source_tier": 1,
+      "content_type": "Biomedical",
+      "publication_status": "Journal Article",
+      "date": "2026-12-04T00:00:00+00:00",
+      "category": "Medical AI",
+      "categories": [
+        "Medical AI",
+        "Foundation Models",
+        "Trustworthy AI"
+      ],
+      "tags": [
+        "Medical AI",
+        "LLM",
+        "Medical",
+        "Education"
+      ],
+      "excerpt": "Large Language Models (LLMs) such as ChatGPT have shown promising applications across various medical specialties, yet their clinical utility in neonatal and infant health care remains underexplored. This systematic review aimed to synthesize current evidence on the clinical applications of LLMs in neonatal and infant health care. A systematic search was conducted across three databases…",
+      "authors": [
+        "Nafiseh Jamal",
+        "Reza Abbasi",
+        "Ehsan Nabovati",
+        "Seyed Amirabbas Sharif",
+        "Reihane Sharif"
+      ],
+      "venue": "Maternal health, neonatology and perinatology",
+      "manual": false,
+      "related": [],
+      "images": [
+        "https://media.springernature.com/m685/springer-static/image/art%3A10.1186%2Fs40748-026-00313-3/MediaObjects/40748_2026_313_Fig1_HTML.png",
+        "https://media.springernature.com/w215h120/springer-static/image/art%3A10.1007%2Fs44361-026-00045-1/MediaObjects/44361_2026_45_Fig1_HTML.png",
+        "https://media.springernature.com/w215h120/springer-static/image/art%3A10.1007%2Fs00431-025-06602-x/MediaObjects/431_2025_6602_Fig1_HTML.png",
+        "https://media.springernature.com/w215h120/springer-static/image/art%3A10.1186%2Fs12911-025-02954-4/MediaObjects/12911_2025_2954_Fig1_HTML.png"
+      ],
+      "pmid": "43133569",
+      "doi": "10.1186/s40748-026-00313-3",
+      "relevance_score": 78.7,
+      "freshness_score": 100.0,
+      "priority_score": 84.2,
+      "priority_label": "High relevance",
+      "rank": 1
+    },
+    {
+      "id": "bd936fcdcd6bd89e60cb",
+      "title": "Integrating imaging with AI analytics to improve cardiovascular risk profiling and guide lipid-lowering therapy intensification.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136214",
+      "source": "PubMed - Medical AI",
+      "source_id": "pubmed_medical_ai",
+      "source_class": "Biomedical Index",
+      "source_tier": 1,
+      "content_type": "Biomedical",
+      "publication_status": "Journal Article",
+      "date": "2026-12-04T00:00:00+00:00",
+      "category": "Medical Imaging",
+      "categories": [
+        "Medical Imaging"
+      ],
+      "tags": [
+        "Medical Imaging",
+        "Medical",
+        "Imaging"
+      ],
+      "excerpt": "Cardiovascular (CV) imaging, increasingly supported by artificial intelligence (AI), enables quantitative characterization of atherosclerotic burden, plaque composition, and coronary inflammatory activity beyond conventional risk assessment. AI-assisted coronary artery calcium (CAC) detection and coronary computed tomography angiography plaque quantification have demonstrated analytical…",
+      "authors": [
+        "Maciej Banach",
+        "Kunal Mahajan",
+        "Anshul Yadav",
+        "Akshyaya Pradhan"
+      ],
+      "venue": "Kardiologia polska",
+      "manual": false,
+      "related": [],
+      "images": [
+        "https://journals.viamedica.pl/plugins/themes/polishCardiology/images/kp_2026_head_790x220.jpg",
+        "https://journals.viamedica.pl/plugins/themes/polishCardiology/images/kp_2026_head_1440x150.jpg",
+        "https://journals.viamedica.pl/plugins/generic/popups/images/icons/close.png",
+        "http://ads.viamedica.pl/www/delivery/avw.php?zoneid=1583&cb=INSERT_RANDOM_NUMBER_HERE&n=aac800fc"
+      ],
+      "pmid": "43136214",
+      "doi": "10.33963/v.phj.116119",
+      "relevance_score": 82.0,
+      "freshness_score": 100.0,
+      "priority_score": 84.1,
+      "priority_label": "High relevance",
+      "rank": 2
+    },
+    {
+      "id": "9e66bcf457ff2629826c",
+      "title": "Automated Lower Limb Alignment Assessment on Standing Full-Leg Radiographs Using a Two-Stage Deep Learning Framework.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43133034",
+      "source": "PubMed - Medical AI",
+      "source_id": "pubmed_medical_ai",
+      "source_class": "Biomedical Index",
+      "source_tier": 1,
+      "content_type": "Biomedical",
+      "publication_status": "Journal Article",
+      "date": "2026-12-04T00:00:00+00:00",
+      "category": "Medical Imaging",
+      "categories": [
+        "Medical Imaging",
+        "Trustworthy AI"
+      ],
+      "tags": [
+        "Medical Imaging",
+        "Safety",
+        "Medical"
+      ],
+      "excerpt": "This study develops and validates a two-stage deep learning framework for fully automated lower limb alignment assessment from full-leg standing radiographs. A total of 1062 full-leg standing anteroposterior radiographs from 1062 unique patients were retrospectively collected from multiple tertiary hospitals (710 normal cases, 352 complex cases including arthroplasty, fracture fixation,…",
+      "authors": [
+        "Guowei Jiang",
+        "Wenjie Liu",
+        "Weichao He",
+        "Shuangfeng Dai",
+        "Wang Du",
+        "Jingchao Zhang",
+        "Yuguang Niu",
+        "Chengxi Yan"
+      ],
+      "venue": "Journal of imaging informatics in medicine",
+      "manual": false,
+      "related": [],
+      "images": [
+        "https://media.springernature.com/m685/springer-static/image/art%3A10.1007%2Fs10278-026-02548-0/MediaObjects/10278_2026_2548_Fig1_HTML.png",
+        "https://media.springernature.com/m312/springer-static/image/art%3A10.1007%2Fs10278-026-02548-0/MediaObjects/10278_2026_2548_Fig2_HTML.png?as=webp",
+        "https://media.springernature.com/m312/springer-static/image/art%3A10.1007%2Fs10278-026-02548-0/MediaObjects/10278_2026_2548_Fig3_HTML.png?as=webp",
+        "https://media.springernature.com/m312/springer-static/image/art%3A10.1007%2Fs10278-026-02548-0/MediaObjects/10278_2026_2548_Fig4_HTML.png?as=webp"
+      ],
+      "pmid": "43133034",
+      "doi": "10.1007/s10278-026-02548-0",
+      "relevance_score": 82.0,
+      "freshness_score": 100.0,
+      "priority_score": 84.1,
+      "priority_label": "High relevance",
+      "rank": 3
+    },
+    {
+      "id": "9c71f1edcc27d651ad8d",
+      "title": "Diagnosis of Hepatocellular Carcinoma in Cirrhotic Liver from Multi-phase DCE-MRI Using CNNs.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43133032",
+      "source": "PubMed - Medical AI",
+      "source_id": "pubmed_medical_ai",
+      "source_class": "Biomedical Index",
+      "source_tier": 1,
+      "content_type": "Biomedical",
+      "publication_status": "Journal Article",
+      "date": "2026-12-04T00:00:00+00:00",
+      "category": "Medical Imaging",
+      "categories": [
+        "Medical Imaging",
+        "Medical AI"
+      ],
+      "tags": [
+        "Medical Imaging",
+        "Evaluation",
+        "Medical",
+        "Imaging",
+        "Vision"
+      ],
+      "excerpt": "Hepatocellular carcinoma (HCC) is the most common primary liver cancer, frequently occurring in cirrhotic livers. Early diagnosis significantly improves outcomes. While dynamic contrast-enhanced MRI (DCE-MRI) is a preferred imaging method, its interpretation is often subjective. Deep learning offers a promising alternative for consistent, automated diagnosis. The objective of this study…",
+      "authors": [
+        "Zahra Sadat Masoumi",
+        "Ali A Safaei",
+        "Faeze Salahshour",
+        "M J Ebadi"
+      ],
+      "venue": "Journal of imaging informatics in medicine",
+      "manual": false,
+      "related": [],
+      "images": [
+        "https://media.springernature.com/m685/springer-static/image/art%3A10.1007%2Fs10278-026-02611-w/MediaObjects/10278_2026_2611_Fig1_HTML.png",
+        "https://media.springernature.com/m312/springer-static/image/art%3A10.1007%2Fs10278-026-02611-w/MediaObjects/10278_2026_2611_Fig2_HTML.png?as=webp",
+        "https://media.springernature.com/m312/springer-static/image/art%3A10.1007%2Fs10278-026-02611-w/MediaObjects/10278_2026_2611_Fig3_HTML.png?as=webp",
+        "https://media.springernature.com/m312/springer-static/image/art%3A10.1007%2Fs10278-026-02611-w/MediaObjects/10278_2026_2611_Fig4_HTML.png?as=webp"
+      ],
+      "pmid": "43133032",
+      "doi": "10.1007/s10278-026-02611-w",
+      "relevance_score": 82.0,
+      "freshness_score": 100.0,
+      "priority_score": 84.1,
+      "priority_label": "High relevance",
+      "rank": 4
+    },
+    {
+      "id": "aca3e0f59b90fb1c8e82",
+      "title": "Proton magnetic resonance spectroscopy in brain tumors: Diagnostic and prognostic biomarkers (Review).",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136044",
+      "source": "PubMed - Medical AI",
+      "source_id": "pubmed_medical_ai",
+      "source_class": "Biomedical Index",
+      "source_tier": 1,
+      "content_type": "Biomedical",
+      "publication_status": "Journal Article",
+      "date": "2026-12-04T00:00:00+00:00",
+      "category": "Medical Imaging",
+      "categories": [
+        "Medical Imaging"
+      ],
+      "tags": [
+        "Medical Imaging",
+        "Evaluation",
+        "Medical",
+        "Imaging"
+      ],
+      "excerpt": "Brain tumors are one of the most common types of solid malignancies, presenting challenges due to their heterogeneity and diverse clinical outcomes. Proton magnetic resonance spectroscopy (1H‑MRS) is a valuable non‑invasive tool for assessing metabolic changes in brain tumors, providing insight that complements traditional imaging techniques such as magnetic resonance imaging (MRI) and…",
+      "authors": [
+        "Zeba Qadri",
+        "Napapon Sailasuta",
+        "A Aria Tzika"
+      ],
+      "venue": "Oncology reports",
+      "manual": false,
+      "related": [],
+      "images": [
+        "https://www.spandidos-publications.com/resources/images/or.jpg",
+        "https://www.spandidos-publications.com/resources/images/banneror.webp",
+        "https://www.spandidos-publications.com/ISSUE_IMAGES/or_57_1.jpg",
+        "https://www.spandidos-publications.com/resources/images/ijmm.webp"
+      ],
+      "pmid": "43136044",
+      "doi": "10.3892/or.2026.9230",
+      "relevance_score": 82.0,
+      "freshness_score": 100.0,
+      "priority_score": 84.1,
+      "priority_label": "High relevance",
+      "rank": 5
+    },
+    {
+      "id": "1e46e9c665320a9b77c9",
+      "title": "Democratising PET: Building affordable, sustainable and equitable PET ecosystems worldwide.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43132934",
+      "source": "PubMed - Medical AI",
+      "source_id": "pubmed_medical_ai",
+      "source_class": "Biomedical Index",
+      "source_tier": 1,
+      "content_type": "Biomedical",
+      "publication_status": "Journal Article",
+      "date": "2026-12-04T00:00:00+00:00",
+      "category": "Medical Imaging",
+      "categories": [
+        "Medical Imaging"
+      ],
+      "tags": [
+        "Medical Imaging",
+        "Medical",
+        "Imaging",
+        "Regulation"
+      ],
+      "excerpt": "Positron emission tomography (PET) has evolved over the past five decades from an experimental imaging technique into an established clinical tool in oncology, neurology and cardiology. Yet access remains profoundly unequal, with PET capacity concentrated in high-income countries and major equity gaps across low- and middle-income regions.A sustainable PET service depends on a complete…",
+      "authors": [
+        "Thomas Beyer",
+        "Paul Lecoq",
+        "Craig S Levin",
+        "Pawel Moskal",
+        "Qiyu Peng",
+        "John Prior",
+        "Andrew M Scott",
+        "Ewa Ł Stępień"
+      ],
+      "venue": "European journal of nuclear medicine and molecular imaging",
+      "manual": false,
+      "related": [],
+      "images": [
+        "https://media.springernature.com/m685/springer-static/image/art%3A10.1007%2Fs00259-026-08323-1/MediaObjects/259_2026_8323_Fig1_HTML.png",
+        "https://media.springernature.com/lw685/springer-static/image/art%3A10.1007%2Fs00259-026-08323-1/MediaObjects/259_2026_8323_Fig2_HTML.png?as=webp"
+      ],
+      "pmid": "43132934",
+      "doi": "10.1007/s00259-026-08323-1",
+      "relevance_score": 82.0,
+      "freshness_score": 100.0,
+      "priority_score": 84.1,
+      "priority_label": "High relevance",
+      "rank": 6
+    },
+    {
+      "id": "c522f3b172697fa96340",
+      "title": "Machine learning-based diagnosis of benign paroxysmal positional vertigo using objective eye-movements.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136221",
+      "source": "PubMed - Medical AI",
+      "source_id": "pubmed_medical_ai",
+      "source_class": "Biomedical Index",
+      "source_tier": 1,
+      "content_type": "Biomedical",
+      "publication_status": "Journal Article",
+      "date": "2026-12-04T00:00:00+00:00",
+      "category": "Medical AI",
+      "categories": [
+        "Medical AI"
+      ],
+      "tags": [
+        "Medical AI",
+        "Medical",
+        "Vision"
+      ],
+      "excerpt": "Benign Paroxysmal Positional Vertigo (BPPV) is the most common peripheral vestibular disorder, with significant impact on quality of life and healthcare resources. Accurate diagnosis relies on interpreting nystagmus patterns during positional testing, a task requiring clinical expertise or advanced equipment, both often unavailable in frontline care. Evaluate the performance of binary…",
+      "authors": [
+        "Louie Rino Rogalla",
+        "Asher Lou Isenberg",
+        "Mads Klokker",
+        "Måns Magnusson"
+      ],
+      "venue": "Acta oto-laryngologica",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "pmid": "43136221",
+      "doi": "10.1080/00016489.2026.2751341",
+      "relevance_score": 78.7,
+      "freshness_score": 100.0,
+      "priority_score": 83.1,
+      "priority_label": "High relevance",
+      "rank": 10
+    },
+    {
+      "id": "0c834e5b27dac2491c14",
+      "title": "Can large language models assess adverse drug reaction causality in individual case safety reports? A critical narrative review with conventional machine-learning comparators.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43137065",
+      "source": "PubMed - Medical AI",
+      "source_id": "pubmed_medical_ai",
+      "source_class": "Biomedical Index",
+      "source_tier": 1,
+      "content_type": "Biomedical",
+      "publication_status": "Journal Article",
+      "date": "2026-12-04T00:00:00+00:00",
+      "category": "Trustworthy AI",
+      "categories": [
+        "Trustworthy AI",
+        "Foundation Models"
+      ],
+      "tags": [
+        "Trustworthy AI",
+        "LLM",
+        "Evaluation",
+        "Medical"
+      ],
+      "excerpt": "Case-level assessment of adverse drug reaction (ADR) causality from individual case safety reports (ICSRs) is central to pharmacovigilance, but established methods are labor-intensive and show limited inter-rater reliability. Large language models (LLMs) can process unstructured case narratives and have therefore been proposed to standardize and accelerate this assessment; however,…",
+      "authors": [
+        "Ahmad Z Al Meslamani",
+        "Anan S Jarab",
+        "Khadeijah Ahmed Al Marshoodi"
+      ],
+      "venue": "Expert opinion on drug safety",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "pmid": "43137065",
+      "doi": "10.1080/14740338.2026.2775248",
+      "relevance_score": 78.7,
+      "freshness_score": 100.0,
+      "priority_score": 83.1,
+      "priority_label": "High relevance",
+      "rank": 12
+    },
+    {
+      "id": "912130c2278656e734d4",
+      "title": "Occupational Therapy Practitioners' Perspectives on General-Purpose Generative AI for Clinical Documentation: A Qualitative Study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43135991",
+      "source": "PubMed - Medical AI",
+      "source_id": "pubmed_medical_ai",
+      "source_class": "Biomedical Index",
+      "source_tier": 1,
+      "content_type": "Biomedical",
+      "publication_status": "Journal Article",
+      "date": "2026-12-04T00:00:00+00:00",
+      "category": "Foundation Models",
+      "categories": [
+        "Foundation Models",
+        "Medical AI",
+        "Trustworthy AI"
+      ],
+      "tags": [
+        "Foundation Models",
+        "Medical",
+        "Education",
+        "Regulation"
+      ],
+      "excerpt": "Occupational therapy practitioners spend considerable time on clinical documentation, yet little is known about their perspectives on using artificial intelligence (AI) to support documentation. This qualitative study explored these perspectives through semi-structured interviews and descriptive surveys among nine occupational therapists and one occupational therapy assistant. Most…",
+      "authors": [
+        "Jaewon Kang",
+        "Hyunseo An",
+        "Charlie Olson",
+        "Claire Fitzgerald"
+      ],
+      "venue": "OTJR : occupation, participation and health",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "pmid": "43135991",
+      "doi": "10.1177/15394492261511596",
+      "relevance_score": 73.8,
+      "freshness_score": 100.0,
+      "priority_score": 81.7,
+      "priority_label": "High relevance",
+      "rank": 20
+    },
+    {
+      "id": "ac0033f26f3027126e86",
+      "title": "A Feasibility Study Evaluating Agentic Artificial Intelligence for Clinical Laboratory Analytics Tasks.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43133822",
+      "source": "PubMed - Medical AI",
+      "source_id": "pubmed_medical_ai",
+      "source_class": "Biomedical Index",
+      "source_tier": 1,
+      "content_type": "Biomedical",
+      "publication_status": "Journal Article",
+      "date": "2026-12-04T00:00:00+00:00",
+      "category": "AI Agents",
+      "categories": [
+        "AI Agents",
+        "Foundation Models",
+        "Medical AI"
+      ],
+      "tags": [
+        "AI Agents",
+        "LLM",
+        "Agents",
+        "Evaluation",
+        "Medical"
+      ],
+      "excerpt": "Clinical laboratories depend on data analytics work that requires scarce, highly skilled analysts. Large language models used in isolation cannot perform deterministic computation or guarantee reproducible output. Agentic architectures couple a large language model to executable tools and a planning loop, possibly allowing them to complete analytics tasks. An agentic artificial…",
+      "authors": [
+        "Nicholas C Spies",
+        "Paul English",
+        "Garrison H Sant",
+        "Brendan O'Fallon",
+        "David P Ng"
+      ],
+      "venue": "The journal of applied laboratory medicine",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "pmid": "43133822",
+      "doi": "10.1093/jalm/jfag192",
+      "relevance_score": 73.8,
+      "freshness_score": 100.0,
+      "priority_score": 81.7,
+      "priority_label": "High relevance",
+      "rank": 21
+    },
+    {
+      "id": "b19189d20ac8d99e0b34",
+      "title": "Radiomics-based noninvasive prediction and prognostic evaluation of EPHA3 expression in glioblastoma.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43132867",
+      "source": "PubMed - Medical AI",
+      "source_id": "pubmed_medical_ai",
+      "source_class": "Biomedical Index",
+      "source_tier": 1,
+      "content_type": "Biomedical",
+      "publication_status": "Journal Article",
+      "date": "2026-12-04T00:00:00+00:00",
+      "category": "Medical AI",
+      "categories": [
+        "Medical AI",
+        "Medical Imaging",
+        "Trustworthy AI"
+      ],
+      "tags": [
+        "Medical AI",
+        "Evaluation",
+        "Medical",
+        "Imaging"
+      ],
+      "excerpt": "Ephrin type-A receptor 3 (EPHA3) is biologically implicated in glioblastoma (GBM) aggressiveness and stemness maintenance; however, its clinical prognostic relevance and radiogenomic predictability remain unclear. This study aimed to systematically evaluate the prognostic value of EPHA3 expression in GBM and to determine whether EPHA3 expression can be reliably inferred from…",
+      "authors": [
+        "Chuanbo Yang",
+        "Nan Mei",
+        "Bo Yin",
+        "Yiping Lu",
+        "Zhisong Zheng",
+        "Qing Hua Zeng",
+        "Yun Liu"
+      ],
+      "venue": "Neuroradiology",
+      "manual": false,
+      "related": [],
+      "images": [
+        "https://media.springernature.com/m685/springer-static/image/art%3A10.1007%2Fs00234-026-04286-0/MediaObjects/234_2026_4286_Fig1_HTML.png",
+        "https://media.springernature.com/m312/springer-static/image/art%3A10.1007%2Fs00234-026-04286-0/MediaObjects/234_2026_4286_Fig2_HTML.png?as=webp",
+        "https://media.springernature.com/m312/springer-static/image/art%3A10.1007%2Fs00234-026-04286-0/MediaObjects/234_2026_4286_Fig3_HTML.png?as=webp",
+        "https://media.springernature.com/m312/springer-static/image/art%3A10.1007%2Fs00234-026-04286-0/MediaObjects/234_2026_4286_Fig4_HTML.png?as=webp"
+      ],
+      "pmid": "43132867",
+      "doi": "10.1007/s00234-026-04286-0",
+      "relevance_score": 78.7,
+      "freshness_score": 100.0,
+      "priority_score": 83.1,
+      "priority_label": "High relevance",
+      "rank": 11
+    },
+    {
       "id": "5eca8860eaebf67e9975",
       "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
       "url": "https://huggingface.co/blog/qwen4",
@@ -2187,8 +3327,8 @@
         "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp"
       ],
       "relevance_score": 73.8,
-      "freshness_score": 100.0,
-      "priority_score": 83.8,
+      "freshness_score": 94.0,
+      "priority_score": 82.5,
       "priority_label": "High relevance",
       "rank": 2
     },
@@ -2220,8 +3360,8 @@
       "related": [],
       "images": [],
       "relevance_score": 59.0,
-      "freshness_score": 100.0,
-      "priority_score": 75.2,
+      "freshness_score": 94.0,
+      "priority_score": 73.9,
       "priority_label": "Relevant",
       "rank": 103
     },
@@ -2255,8 +3395,8 @@
         "https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/nvidia-mokka-dsx-air-768x432.png"
       ],
       "relevance_score": 59.0,
-      "freshness_score": 100.0,
-      "priority_score": 75.2,
+      "freshness_score": 94.0,
+      "priority_score": 73.9,
       "priority_label": "Relevant",
       "rank": 117
     },
@@ -2287,8 +3427,8 @@
         "https://storage.googleapis.com/gweb-research2023-media/original_images/MedGemma2Figure1-OverviewCapabilities.png"
       ],
       "relevance_score": 73.8,
-      "freshness_score": 100.0,
-      "priority_score": 83.1,
+      "freshness_score": 94.0,
+      "priority_score": 81.8,
       "priority_label": "High relevance",
       "rank": 25
     },
@@ -2320,8 +3460,8 @@
       "related": [],
       "images": [],
       "relevance_score": 73.8,
-      "freshness_score": 100.0,
-      "priority_score": 73.6,
+      "freshness_score": 94.0,
+      "priority_score": 72.2,
       "priority_label": "Relevant",
       "rank": 140
     },
@@ -2354,8 +3494,8 @@
       "related": [],
       "images": [],
       "relevance_score": 65.6,
-      "freshness_score": 100.0,
-      "priority_score": 79.0,
+      "freshness_score": 94.0,
+      "priority_score": 77.7,
       "priority_label": "Relevant",
       "rank": 37
     },
@@ -2388,8 +3528,8 @@
         "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.max-600x600.format-webp.webp"
       ],
       "relevance_score": 73.8,
-      "freshness_score": 100.0,
-      "priority_score": 82.0,
+      "freshness_score": 94.0,
+      "priority_score": 80.7,
       "priority_label": "High relevance",
       "rank": 18
     },
@@ -2424,8 +3564,8 @@
         "https://wp.technologyreview.com/wp-content/uploads/2026/11/Mastercard-Social-Card-2026-7.png"
       ],
       "relevance_score": 59.0,
-      "freshness_score": 100.0,
-      "priority_score": 71.7,
+      "freshness_score": 94.0,
+      "priority_score": 70.3,
       "priority_label": "Relevant",
       "rank": 179
     },
@@ -2460,8 +3600,8 @@
         "https://wp.technologyreview.com/wp-content/uploads/2026/11/iStock-2242086687_c42369.jpg"
       ],
       "relevance_score": 73.8,
-      "freshness_score": 100.0,
-      "priority_score": 76.1,
+      "freshness_score": 94.0,
+      "priority_score": 74.8,
       "priority_label": "Relevant",
       "rank": 111
     },
@@ -2494,8 +3634,8 @@
         "https://mistral.ai/_astro/pasted-image-52_ZDr2eT.webp?dpl=6b11808e52a81071aa6b35aa"
       ],
       "relevance_score": 73.8,
-      "freshness_score": 100.0,
-      "priority_score": 83.8,
+      "freshness_score": 94.0,
+      "priority_score": 82.5,
       "priority_label": "High relevance",
       "rank": 3
     },
@@ -2530,8 +3670,8 @@
         "https://images.ctfassets.net/kftzwdyauwt9/4tUyv2qf5Z9lNMhkZyTZG6/b4934e9a9109f6bfdb17694bc8e9f6a4/simulating-internal-codex-deployment-traffic-mobile-dark.png?w=3840&q=70&fm=webp"
       ],
       "relevance_score": 78.7,
-      "freshness_score": 100.0,
-      "priority_score": 83.5,
+      "freshness_score": 94.0,
+      "priority_score": 82.2,
       "priority_label": "High relevance",
       "rank": 8
     },
@@ -6131,9 +7271,9 @@
       "related": [],
       "images": [],
       "relevance_score": 65.6,
-      "freshness_score": 94.0,
-      "priority_score": 70.4,
-      "priority_label": "Relevant",
+      "freshness_score": 86.0,
+      "priority_score": 68.7,
+      "priority_label": "Latest",
       "rank": 157
     },
     {
@@ -6166,10 +7306,45 @@
         "https://developer-blogs.nvidia.com/wp-content/uploads/2026/11/featured_image_1600x900-768x432.jpg"
       ],
       "relevance_score": 73.8,
-      "freshness_score": 94.0,
-      "priority_score": 78.3,
+      "freshness_score": 86.0,
+      "priority_score": 76.5,
       "priority_label": "Relevant",
       "rank": 24
+    },
+    {
+      "id": "d6f9aa998252f104c03f",
+      "title": "NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
+      "url": "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents",
+      "source": "NVIDIA Developer Blog",
+      "source_id": "nvidia_developer",
+      "source_class": "Engineering Lab",
+      "source_tier": 1,
+      "content_type": "Engineering",
+      "publication_status": "Engineering",
+      "date": "2026-12-01T19:40:00+00:00",
+      "category": "AI Agents",
+      "categories": [
+        "AI Agents"
+      ],
+      "tags": [
+        "AI Agents",
+        "Agents"
+      ],
+      "excerpt": "The global space economy is projected to reach $1.8 trillion by 2035, according to McKinsey & Company. As space-based applications and services expand,... The global space economy is projected to reach $1.8 trillion by 2035, according to McKinsey & Company. As space-based applications and services expand, growing satellite constellations collect more imagery, radar, and other sensor…",
+      "authors": [
+        "May Casterline"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [
+        "https://developer-blogs.nvidia.com/wp-content/uploads/2026/11/earth-with-satellite-768x432.jpg"
+      ],
+      "relevance_score": 73.8,
+      "freshness_score": 86.0,
+      "priority_score": 76.5,
+      "priority_label": "Relevant",
+      "rank": 103
     },
     {
       "id": "49f1c76ba4385c2802b6",
@@ -6201,8 +7376,8 @@
         "https://developer-blogs.nvidia.com/wp-content/uploads/2026/11/data-processing-768x432.png"
       ],
       "relevance_score": 73.8,
-      "freshness_score": 94.0,
-      "priority_score": 78.3,
+      "freshness_score": 86.0,
+      "priority_score": 76.5,
       "priority_label": "Relevant",
       "rank": 25
     },
@@ -6234,8 +7409,8 @@
       "related": [],
       "images": [],
       "relevance_score": 73.8,
-      "freshness_score": 94.0,
-      "priority_score": 72.2,
+      "freshness_score": 86.0,
+      "priority_score": 70.5,
       "priority_label": "Relevant",
       "rank": 127
     },
@@ -6269,8 +7444,8 @@
         "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Her.2e16d0ba.fill-300x300.format-webp.webp"
       ],
       "relevance_score": 78.7,
-      "freshness_score": 94.0,
-      "priority_score": 82.2,
+      "freshness_score": 86.0,
+      "priority_score": 80.4,
       "priority_label": "High relevance",
       "rank": 19
     },
@@ -6302,8 +7477,8 @@
         "https://lh3.googleusercontent.com/ekkQ6Btl85pQ3igeIjWSa4QxXw_zZDmP_UCzT1wPNQvevAb7eyrgl2BEeUK31HvN0ElX1H8kiDADcz26CslS_kvoa3t30JLB9fGhxL3eOk5wQ7pV3g=w528-h297-n-nu-rw-lo"
       ],
       "relevance_score": 78.7,
-      "freshness_score": 94.0,
-      "priority_score": 82.2,
+      "freshness_score": 86.0,
+      "priority_score": 80.4,
       "priority_label": "High relevance",
       "rank": 2
     },
@@ -6343,8 +7518,8 @@
         "https://wp.technologyreview.com/wp-content/uploads/2026/11/iStock-2261705846.jpg?w=840"
       ],
       "relevance_score": 73.8,
-      "freshness_score": 94.0,
-      "priority_score": 74.8,
+      "freshness_score": 86.0,
+      "priority_score": 73.0,
       "priority_label": "Relevant",
       "rank": 76
     },
@@ -6376,8 +7551,8 @@
       "related": [],
       "images": [],
       "relevance_score": 78.7,
-      "freshness_score": 94.0,
-      "priority_score": 73.7,
+      "freshness_score": 86.0,
+      "priority_score": 72.0,
       "priority_label": "Relevant",
       "rank": 138
     },
@@ -6412,8 +7587,8 @@
         "https://wp.technologyreview.com/wp-content/uploads/2026/11/Crowdstrike-Social-Card-3.png"
       ],
       "relevance_score": 73.8,
-      "freshness_score": 94.0,
-      "priority_score": 74.8,
+      "freshness_score": 86.0,
+      "priority_score": 73.0,
       "priority_label": "Relevant",
       "rank": 99
     },
@@ -6442,8 +7617,8 @@
       "related": [],
       "images": [],
       "relevance_score": 47.6,
-      "freshness_score": 94.0,
-      "priority_score": 73.2,
+      "freshness_score": 86.0,
+      "priority_score": 71.4,
       "priority_label": "Relevant",
       "rank": 188
     },
@@ -6474,9 +7649,9 @@
       "related": [],
       "images": [],
       "relevance_score": 59.0,
-      "freshness_score": 94.0,
-      "priority_score": 70.3,
-      "priority_label": "Relevant",
+      "freshness_score": 86.0,
+      "priority_score": 68.6,
+      "priority_label": "Latest",
       "rank": 203
     },
     {

@@ -1,9 +1,1754 @@
 {
   "schema_version": 2,
   "month": "2026-12",
-  "updated_at": "2026-12-16T21:15:13.088160+00:00",
-  "item_count": 1047,
+  "updated_at": "2026-12-17T06:09:45.721141+00:00",
+  "item_count": 1107,
   "items": [
+    {
+      "id": "53db963160ffb8f8b1b1",
+      "title": "BaLeQA: A Benchmark for Bangla Legal Question Answering",
+      "url": "https://arxiv.org/abs/2612.25477",
+      "source": "arXiv - Computation and Language",
+      "source_id": "arxiv_cl",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-17T05:00:00+00:00",
+      "category": "Foundation Models",
+      "categories": [
+        "Foundation Models"
+      ],
+      "tags": [
+        "Foundation Models",
+        "LLM",
+        "Evaluation",
+        "Reasoning"
+      ],
+      "excerpt": "Large language models (LLMs) have demonstrated promising capabilities in legal knowledge and reasoning, yet their performance remains underexplored in low-resource languages and jurisdiction-specific legal systems like Bangla. To address this gap, we introduce BaLeQA (Bangla Legal Question Answering), the first large-scale, human-verified benchmark specifically designed to evaluate LLMs…",
+      "authors": [
+        "Shuchismita Anwar, Swakkhar Shatabda, Mousumi Akter"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.25477",
+      "relevance_score": 73.8,
+      "freshness_score": 100.0,
+      "priority_score": 77.2,
+      "priority_label": "Relevant",
+      "rank": 61
+    },
+    {
+      "id": "8e79a0c86cfd28d2300a",
+      "title": "Slice-aware topological priors for myocardium segmentation in cardiac MRI: a base-to-apex evaluation",
+      "url": "https://arxiv.org/abs/2612.26101",
+      "source": "arXiv - Image and Video Processing",
+      "source_id": "arxiv_imaging",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-17T05:00:00+00:00",
+      "category": "Medical Imaging",
+      "categories": [
+        "Medical Imaging"
+      ],
+      "tags": [
+        "Medical Imaging",
+        "Evaluation",
+        "Imaging"
+      ],
+      "excerpt": "Topological priors for myocardium segmentation assume that every short-axis slice shows one ring (Betti numbers $\\beta_0=1$, $\\beta_1=1$), yet published evaluations use only mid-ventricular slices or specify the topology of each slice by hand. We evaluate it on the full ACDC short-axis stack. Expert masks violate the ring assumption in about one slice in fifteen: empty slices beyond the…",
+      "authors": [
+        "Ey\\\"up Yal\\c{c}{\\i}nkaya"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.26101",
+      "relevance_score": 82.0,
+      "freshness_score": 100.0,
+      "priority_score": 76.8,
+      "priority_label": "Relevant",
+      "rank": 66
+    },
+    {
+      "id": "f3b8d06ab9c4a3a35391",
+      "title": "Iteration- and Coordinate-Adaptive Feature Modulation for Zero-Shot Self-Supervised Accelerated MRI Reconstruction",
+      "url": "https://arxiv.org/abs/2612.26168",
+      "source": "arXiv - Image and Video Processing",
+      "source_id": "arxiv_imaging",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-17T05:00:00+00:00",
+      "category": "Medical Imaging",
+      "categories": [
+        "Medical Imaging"
+      ],
+      "tags": [
+        "Medical Imaging",
+        "Imaging",
+        "Vision"
+      ],
+      "excerpt": "Accelerated magnetic resonance imaging shortens acquisition by sampling k-space below the Nyquist rate, making reconstruction an ill-posed inverse problem. Scan-specific self-supervised methods recover images from a single undersampled acquisition without relying on fully sampled ground-truth datasets. To prevent severe overfitting to the limited data, existing frameworks commonly adopt…",
+      "authors": [
+        "Namgyu Han, Sunju Kim, Tae Hyung Kim, Jaejin Cho"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.26168",
+      "relevance_score": 82.0,
+      "freshness_score": 100.0,
+      "priority_score": 76.8,
+      "priority_label": "Relevant",
+      "rank": 67
+    },
+    {
+      "id": "e3a2b11b763f33aee874",
+      "title": "Dual-Null LoRA: Decoupling Fine-Tuning Updates from Safety Alignment",
+      "url": "https://arxiv.org/abs/2612.25563",
+      "source": "arXiv - Machine Learning",
+      "source_id": "arxiv_ml",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-17T05:00:00+00:00",
+      "category": "Trustworthy AI",
+      "categories": [
+        "Trustworthy AI",
+        "Foundation Models"
+      ],
+      "tags": [
+        "Trustworthy AI",
+        "LLM",
+        "Safety"
+      ],
+      "excerpt": "The safety alignment of large language models, typically established as part of post-training pipelines, is known to degrade under subsequent fine-tuning. This phenomenon occurs not only when fine-tuning on harmful examples but also when using harmless, domain-specific utility data. We use recent developments in the theory of deep learning training dynamics to understand this phenomenon…",
+      "authors": [
+        "Markus Hisch, Yi Ren, Yarin Gal, Lin Li"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.25563",
+      "relevance_score": 78.7,
+      "freshness_score": 100.0,
+      "priority_score": 75.8,
+      "priority_label": "Relevant",
+      "rank": 98
+    },
+    {
+      "id": "e1d4c83dcede80680963",
+      "title": "AMPLIFIED: A Modular Toolchain for Evaluating Deliberative Planning and Verifiable Execution in Robotics",
+      "url": "https://arxiv.org/abs/2612.25167",
+      "source": "arXiv - Robotics",
+      "source_id": "arxiv_robotics",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-17T05:00:00+00:00",
+      "category": "Trustworthy AI",
+      "categories": [
+        "Trustworthy AI",
+        "Robotics & Embodied AI"
+      ],
+      "tags": [
+        "Trustworthy AI",
+        "Robotics",
+        "Vision",
+        "Open Source"
+      ],
+      "excerpt": "The wide catalogue of planners enables mission-planning solutions to be tailored to assumptions made on the environment and user needs. However, in robotics, the execution of plans and policies created by these planners is not always straightforward, because autonomous robots deployed in open and dynamic environments undergo fluctuating environmental conditions, partial information, and…",
+      "authors": [
+        "Baptiste Pelletier (UniBwM), Jane Jean Kiam (UniBwM), Kai Sommer (UniBwM), Alexandre Albore, Caroline P C Chanel"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.25167",
+      "relevance_score": 78.7,
+      "freshness_score": 100.0,
+      "priority_score": 75.8,
+      "priority_label": "Relevant",
+      "rank": 99
+    },
+    {
+      "id": "28787bb8be54fb7155d6",
+      "title": "Tabular Foundation Models Across Data Regimes: A Multi-Dimensional Comparison with Traditional Learners",
+      "url": "https://arxiv.org/abs/2612.25964",
+      "source": "arXiv - Machine Learning",
+      "source_id": "arxiv_ml",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-17T05:00:00+00:00",
+      "category": "Foundation Models",
+      "categories": [
+        "Foundation Models",
+        "Trustworthy AI"
+      ],
+      "tags": [
+        "Foundation Models",
+        "Evaluation",
+        "Open Source"
+      ],
+      "excerpt": "Tabular foundation models (TFMs) leverage patterns acquired during pretraining to make predictions from small labelled contexts, but their relative value may change as task-specific training data accumulate. This study examines that relationship through a two-stage benchmark and a multi-dimensional assessment of predictive performance, calibration, memory use, and inference latency. The…",
+      "authors": [
+        "Srivarsha Inkollu, I. Sreedhar, A. Arjuna Rao"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.25964",
+      "relevance_score": 73.8,
+      "freshness_score": 100.0,
+      "priority_score": 75.4,
+      "priority_label": "Relevant",
+      "rank": 115
+    },
+    {
+      "id": "8dd5837900370c9e92e9",
+      "title": "Multi-Head Signed-Palette Attention: O(T * K) Decayed Linear Sequence Mixing That Outperforms RoPE + FlashAttention with Zero-Shot 8x Length Extrapolation",
+      "url": "https://arxiv.org/abs/2612.26243",
+      "source": "arXiv - Machine Learning",
+      "source_id": "arxiv_ml",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-17T05:00:00+00:00",
+      "category": "AI Systems & Hardware",
+      "categories": [
+        "AI Systems & Hardware"
+      ],
+      "tags": [
+        "AI Systems & Hardware",
+        "Hardware"
+      ],
+      "excerpt": "Quadratic $O(T^2)$ self-attention remains the central bottleneck in long-context sequence modeling, while Rotary Position Embeddings (RoPE) degrade under zero-shot length extrapolation. We introduce Multi-Head Signed-Palette Attention (MultiHeadPalette v2), a linear-time $O(T \\cdot K)$ sequence mixer with zero $Q K^\\top$ attention matrices. Each head routes tokens via softmax gates into…",
+      "authors": [
+        "Shubham Barmase"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.26243",
+      "relevance_score": 59.0,
+      "freshness_score": 100.0,
+      "priority_score": 71.7,
+      "priority_label": "Relevant",
+      "rank": 168
+    },
+    {
+      "id": "4daaeb6211a0ecbd01a6",
+      "title": "C-Bench: State-Conditional Rubric Compliance for Agent Trajectory Auditing",
+      "url": "https://arxiv.org/abs/2612.25888",
+      "source": "arXiv - Artificial Intelligence",
+      "source_id": "arxiv_ai",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-17T05:00:00+00:00",
+      "category": "AI Policy & Governance",
+      "categories": [
+        "AI Policy & Governance",
+        "Foundation Models",
+        "Trustworthy AI"
+      ],
+      "tags": [
+        "AI Policy & Governance",
+        "LLM",
+        "Evaluation",
+        "Medical",
+        "Regulation"
+      ],
+      "excerpt": "Large language model judges are increasingly asked to audit whether an agent trajectory obeys a natural language rubric, yet current rubric based judging treats a rubric as static: once written, it is applied with the same truth conditions to every step. Real policies are dynamic, in that a rubric's applicability is itself a function of state. An authorization expires, an order ships, a…",
+      "authors": [
+        "Chunzheng Zhu, Lei Tian, Yijun Wang, Lei Zhao, Qianshan Wei, Jiawei Hu, Jianxin Lin"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.25888",
+      "relevance_score": 59.0,
+      "freshness_score": 100.0,
+      "priority_score": 69.9,
+      "priority_label": "Latest",
+      "rank": 196
+    },
+    {
+      "id": "f4f25f12ef33f170e108",
+      "title": "3DSceneBench: Can Coding Agents Build Functional and Versatile 3D Worlds?",
+      "url": "https://arxiv.org/abs/2612.25847",
+      "source": "arXiv - Computer Vision",
+      "source_id": "arxiv_cv",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-17T05:00:00+00:00",
+      "category": "AI Agents",
+      "categories": [
+        "AI Agents"
+      ],
+      "tags": [
+        "AI Agents",
+        "Evaluation"
+      ],
+      "excerpt": "Can coding agents build one simulated world that supports a scene's many activities? Existing benchmarks often assess appearance or how well a scene reproduces one event. We introduce 3DSceneBench, whose hidden tests act on one submitted world, from single physical interactions to multistage tasks, and compare each outcome with the one in a human-verified reference world. The benchmark…",
+      "authors": [
+        "Yani Zhang, Xinyu Wang, Hanwei Wu, Jindu Wang, Evan Sun, Wenkai Li, Siyuan Luo, Xinyuan Fu, Zonglin Di, Yiyou Sun, Yi Zhu"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.25847",
+      "relevance_score": 73.8,
+      "freshness_score": 100.0,
+      "priority_score": 77.2,
+      "priority_label": "Relevant",
+      "rank": 62
+    },
+    {
+      "id": "eb6b0a833c311abb58d9",
+      "title": "2.5D registration for functional ultrasound brain-computer interfaces: a novel, computationally feasible approach towards reliable and consistent functional recording",
+      "url": "https://arxiv.org/abs/2612.25261",
+      "source": "arXiv - Image and Video Processing",
+      "source_id": "arxiv_imaging",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-17T05:00:00+00:00",
+      "category": "Medical Imaging",
+      "categories": [
+        "Medical Imaging"
+      ],
+      "tags": [
+        "Medical Imaging",
+        "Medical",
+        "Hardware"
+      ],
+      "excerpt": "Objective. A brain-computer interface based on functional ultrasound must record the same patch of cortex in every session. Through the intact skull the brain cannot be seen and the imaging plane is only a few millimetres thick, so a probe put back slightly off records a different slice. Matching skull echoes to the participant's CT can locate the probe, but for a single scan the match…",
+      "authors": [
+        "Omer Shalev, Yuval Tamir, Omri Ben Zion"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.25261",
+      "relevance_score": 82.0,
+      "freshness_score": 100.0,
+      "priority_score": 76.8,
+      "priority_label": "Relevant",
+      "rank": 68
+    },
+    {
+      "id": "3b93c7759580a5b52678",
+      "title": "Projection-domain splatting for accelerating few-spoke radial MRI reconstruction",
+      "url": "https://arxiv.org/abs/2612.26326",
+      "source": "arXiv - Image and Video Processing",
+      "source_id": "arxiv_imaging",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-17T05:00:00+00:00",
+      "category": "Medical Imaging",
+      "categories": [
+        "Medical Imaging"
+      ],
+      "tags": [
+        "Medical Imaging",
+        "Imaging",
+        "Vision"
+      ],
+      "excerpt": "Purpose: Radial MRI reconstruction typically relies on the nonuniform fast Fourier transform (NUFFT), at a computational cost that effectively does not decrease with spoke count. This matters most for the few-spoke imaging enabled by compressed sensing and, increasingly, deep learning. We aimed to determine when projection-domain encoding, which instead scales in cost with spoke count,…",
+      "authors": [
+        "Michael Ferraro, Andrew Phair, James Grover, David E. J. Waddington"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.26326",
+      "relevance_score": 82.0,
+      "freshness_score": 100.0,
+      "priority_score": 76.8,
+      "priority_label": "Relevant",
+      "rank": 69
+    },
+    {
+      "id": "166606be2504ad059f08",
+      "title": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
+      "url": "https://arxiv.org/abs/2612.25177",
+      "source": "arXiv - Artificial Intelligence",
+      "source_id": "arxiv_ai",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-17T05:00:00+00:00",
+      "category": "Foundation Models",
+      "categories": [
+        "Foundation Models",
+        "AI4Education"
+      ],
+      "tags": [
+        "Foundation Models",
+        "LLM",
+        "Education"
+      ],
+      "excerpt": "Large language models (LLMs) increasingly serve as base models for math educational tasks, yet the role of their math ability in downstream educational task performance remains unclear. We introduce GradeDescent, which directly studies this relationship by progressively removing grade-level math ability from a pre-trained model, producing a series of grade-level models that have shared…",
+      "authors": [
+        "Nisarg Parikh, Andrew Lan"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.25177",
+      "relevance_score": 73.8,
+      "freshness_score": 100.0,
+      "priority_score": 76.2,
+      "priority_label": "Relevant",
+      "rank": 85
+    },
+    {
+      "id": "794cde8f22c5973fa9da",
+      "title": "Industrial-Grade Visual Odometry: Tightly Coupled Encoder Fusion in cuVSLAM",
+      "url": "https://arxiv.org/abs/2612.25196",
+      "source": "arXiv - Robotics",
+      "source_id": "arxiv_robotics",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-17T05:00:00+00:00",
+      "category": "Trustworthy AI",
+      "categories": [
+        "Trustworthy AI"
+      ],
+      "tags": [
+        "Trustworthy AI",
+        "Safety",
+        "Evaluation",
+        "Vision"
+      ],
+      "excerpt": "Visual odometry provides accurate motion estimates and constrains drift by tracking persistent scene landmarks, but can fail under low texture or visual corruption and lacks direct metric scale in monocular configurations. Wheel encoders provide complementary metric motion constraints that are insensitive to scene appearance and lighting, yet they accumulate drift and are vulnerable to…",
+      "authors": [
+        "Dara Molloy, Wonju Lee, David Adley, Petar Trslic, Onias Castelo, Conor Ferguson, Hesam Rabeti"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.25196",
+      "relevance_score": 78.7,
+      "freshness_score": 100.0,
+      "priority_score": 75.8,
+      "priority_label": "Relevant",
+      "rank": 100
+    },
+    {
+      "id": "09d5fae442bf40dd3a70",
+      "title": "Segmenting What Isn't There: Local Evidence Gating for Absent-Target Hallucination in Medical Segmentation",
+      "url": "https://arxiv.org/abs/2612.27097",
+      "source": "arXiv - Image and Video Processing",
+      "source_id": "arxiv_imaging",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-17T05:00:00+00:00",
+      "category": "Trustworthy AI",
+      "categories": [
+        "Trustworthy AI"
+      ],
+      "tags": [
+        "Trustworthy AI",
+        "Safety",
+        "Evaluation",
+        "Medical",
+        "Vision"
+      ],
+      "excerpt": "Text-prompted medical segmenters return a mask for a named target, but they are evaluated only on targets that are present. In clinical use, such as querying every finding on a report template, many requested targets are absent, and any returned mask is a false finding. We study whether these segmenters recognize absent targets. We introduce MedAbsent, a benchmark built from 11 public…",
+      "authors": [
+        "Tina Khezresmaeilzadeh, Sajjad Ghiasvand, Ardalan Aryashad, Parsa Razmara, Seyedarmin Azizi"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [
+        "https://arxiv.org/icons/licenses/by-4.0.png",
+        "https://arxiv.org/static/browse/0.3.4/images/icons/social/bibsonomy.png",
+        "https://arxiv.org/static/browse/0.3.4/images/icons/social/reddit.png"
+      ],
+      "arxiv_id": "2612.27097",
+      "relevance_score": 78.7,
+      "freshness_score": 100.0,
+      "priority_score": 78.7,
+      "priority_label": "Relevant",
+      "rank": 34
+    },
+    {
+      "id": "35a53156a7e7d1aaf152",
+      "title": "SCOUT: Task-Driven Robotic Ultrasound Scanning for Anatomical Target Localization",
+      "url": "https://arxiv.org/abs/2612.25719",
+      "source": "arXiv - Robotics",
+      "source_id": "arxiv_robotics",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-17T05:00:00+00:00",
+      "category": "Medical Imaging",
+      "categories": [
+        "Medical Imaging",
+        "Robotics & Embodied AI"
+      ],
+      "tags": [
+        "Medical Imaging",
+        "Evaluation",
+        "Robotics",
+        "Regulation"
+      ],
+      "excerpt": "A robot localizing a lumbar vertebra under a limited acquisition budget must choose each probe motion before it can see the candidate images. A clear view may repeat a boundary already observed and do little to reduce localization error. We introduce Sequential Cross-modal Observation for Ultrasound Targeting (SCOUT), which uses a fixed localizer to estimate an L4 reference point from…",
+      "authors": [
+        "Guohao Huo, Zeyu Zhang, Jia Li, Hao Tang"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.25719",
+      "relevance_score": 82.0,
+      "freshness_score": 100.0,
+      "priority_score": 78.6,
+      "priority_label": "Relevant",
+      "rank": 37
+    },
+    {
+      "id": "295848596bfe44cc7f82",
+      "title": "Difference-Guided Gating Method for High-Fidelity Fetal Heart Ultrasound Object Detection",
+      "url": "https://arxiv.org/abs/2612.25908",
+      "source": "arXiv - Image and Video Processing",
+      "source_id": "arxiv_imaging",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-17T05:00:00+00:00",
+      "category": "Medical Imaging",
+      "categories": [
+        "Medical Imaging",
+        "Computer Vision"
+      ],
+      "tags": [
+        "Medical Imaging"
+      ],
+      "excerpt": "In fetal echocardiography, cardiac anatomical structures exhibit unique, subtle morphological features that are challenging to detect. To address this issue, we developed DGM (Difference-Guided Method), a YOLOv8-based detection framework that, together with the Adaptive Spatial Feature Fusion (ASFF) module, is used to detect fetal cardiac anatomical structures. The DGM consists of two…",
+      "authors": [
+        "Wenda Qi, MingYam Yeung, Federica Fontanella, Camilla Fazi, Netzahualcoyotl Hernandez-Cruz"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.25908",
+      "relevance_score": 82.0,
+      "freshness_score": 100.0,
+      "priority_score": 76.8,
+      "priority_label": "Relevant",
+      "rank": 70
+    },
+    {
+      "id": "62419ada1b84612535cf",
+      "title": "MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.27067",
+      "source": "arXiv - Artificial Intelligence",
+      "source_id": "arxiv_ai",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-17T05:00:00+00:00",
+      "category": "Foundation Models",
+      "categories": [
+        "Foundation Models",
+        "AI Agents"
+      ],
+      "tags": [
+        "Foundation Models",
+        "LLM",
+        "Evaluation",
+        "Vision",
+        "Hardware"
+      ],
+      "excerpt": "Web agents automate complex online workflows by directly operating a web browser. The strongest agents today are built on proprietary models behind closed APIs, and the few open alternatives do not release the full details of their training procedures, leaving practitioners without a clear picture of what drives performance. To address this gap, we present MolmoWeb2, a family of fully…",
+      "authors": [
+        "Peter Sushko, Guang Yang, Mingqian Zheng, Shakti Senthil, Zixian Ma, Harsh Trivedi, Taylor Blanton, Taira Anderson, Ranjay Krishna, Noah A. Smith, Ashish Sabharwal, Pradeep Dasigi"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.27067",
+      "relevance_score": 73.8,
+      "freshness_score": 100.0,
+      "priority_score": 75.9,
+      "priority_label": "Relevant",
+      "rank": 94
+    },
+    {
+      "id": "dc0490b22ba393c25987",
+      "title": "Knowledge or Memorisation? Weight-Space Programming on Post-Cutoff Tabular Data",
+      "url": "https://arxiv.org/abs/2612.26234",
+      "source": "arXiv - Machine Learning",
+      "source_id": "arxiv_ml",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-17T05:00:00+00:00",
+      "category": "Foundation Models",
+      "categories": [
+        "Foundation Models"
+      ],
+      "tags": [
+        "Foundation Models",
+        "LLM"
+      ],
+      "excerpt": "In weight-space programming (WSP), a large language model (LLM) writes the weights of a small neural network by hand, without gradient descent. On tabular data, recent work finds that such networks are competitive with fitted learners, but it evaluates them on public benchmarks that the LLM may have memorised, so it cannot tell domain knowledge from recognition of the dataset. We test…",
+      "authors": [
+        "Luis Sobrecueva Menendez"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.26234",
+      "relevance_score": 73.8,
+      "freshness_score": 100.0,
+      "priority_score": 75.4,
+      "priority_label": "Relevant",
+      "rank": 116
+    },
+    {
+      "id": "867e3a06a3289115f974",
+      "title": "Sample-Efficient Coverage of Pareto Fronts for Multi-Objective Robot Planning",
+      "url": "https://arxiv.org/abs/2612.25613",
+      "source": "arXiv - Robotics",
+      "source_id": "arxiv_robotics",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-17T05:00:00+00:00",
+      "category": "Robotics & Embodied AI",
+      "categories": [
+        "Robotics & Embodied AI"
+      ],
+      "tags": [
+        "Robotics & Embodied AI"
+      ],
+      "excerpt": "In many scenarios, robot planning requires simultaneously optimizing multiple competing objectives. The Pareto front represents the optimal trade-offs among these objectives. However, computing the full Pareto front is often computationally intractable, motivating the problem of constructing a finite representative sample set. To address this challenge, we introduce a general sampling…",
+      "authors": [
+        "Krishna Kalavadia, Nils Wilde, Yash Vardhan Pant, Stephen L. Smith"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.25613",
+      "relevance_score": 65.6,
+      "freshness_score": 100.0,
+      "priority_score": 73.7,
+      "priority_label": "Relevant",
+      "rank": 140
+    },
+    {
+      "id": "86c0e7fd63895b597448",
+      "title": "SinkLoop: Aligned Shallow-Prefill KV Reuse for Long-Context Recurrent-Depth Language ModelsZuowei Zhang, Xiaotian Li, Siyuan Li, Te Sun, Shipeng Luo, Chenghao Sun, Hanbo Song",
+      "url": "https://arxiv.org/abs/2612.26528",
+      "source": "arXiv - Computation and Language",
+      "source_id": "arxiv_cl",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-17T05:00:00+00:00",
+      "category": "AI Systems & Hardware",
+      "categories": [
+        "AI Systems & Hardware"
+      ],
+      "tags": [
+        "AI Systems & Hardware",
+        "Hardware"
+      ],
+      "excerpt": "Recurrent-depth (looped) language models reuse one block for $R$ loops, so every prefix token stores $R$ copies of its key-value (KV) cache and pays $R$ times the prefill compute, a cost that dominates long-context serving. A natural remedy is to prefill the context with only a shallow loop and stand in for deeper loops with cheap substitutes, yet we find that naive substitution fails…",
+      "authors": [
+        "Zuowei Zhang, Xiaotian Li, Siyuan Li, Te Sun, Shipeng Luo, Chenghao Sun, Hanbo Song"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.26528",
+      "relevance_score": 59.0,
+      "freshness_score": 100.0,
+      "priority_score": 69.9,
+      "priority_label": "Latest",
+      "rank": 183
+    },
+    {
+      "id": "b16f4972a461bd9fb1b3",
+      "title": "Motor Imagery EEG Signal Classification Using Machine Learning for Brain-Computer Interfaces: A Comparative Analysis",
+      "url": "https://arxiv.org/abs/2612.25547",
+      "source": "arXiv - Machine Learning",
+      "source_id": "arxiv_ml",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-17T05:00:00+00:00",
+      "category": "Trustworthy AI",
+      "categories": [
+        "Trustworthy AI"
+      ],
+      "tags": [
+        "Trustworthy AI",
+        "Evaluation"
+      ],
+      "excerpt": "This paper focuses on the classification of motor imagery for EEG-based brain-computer interface (BCI) applications using machine learning. This technology will assist patients with motor disabilities, support rehabilitation and diagnosis, and open the path to future human-computer interactions. This paper presents a comprehensive comparative analysis of six different models with the…",
+      "authors": [
+        "Subrato Bharati"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.25547",
+      "relevance_score": 78.7,
+      "freshness_score": 100.0,
+      "priority_score": 75.8,
+      "priority_label": "Relevant",
+      "rank": 101
+    },
+    {
+      "id": "583e0c91618cd3884721",
+      "title": "TOSS: Test-Time On-Policy Self-Distillation for Continual Self-Improvement",
+      "url": "https://arxiv.org/abs/2612.25962",
+      "source": "arXiv - Computer Vision",
+      "source_id": "arxiv_cv",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-17T05:00:00+00:00",
+      "category": "AI4Education",
+      "categories": [
+        "AI4Education",
+        "Foundation Models"
+      ],
+      "tags": [
+        "AI4Education",
+        "LLM",
+        "Education"
+      ],
+      "excerpt": "This paper introduces Continual Self-Improvement (CSI), where a large model keeps improving at test time on a stream of unlabeled tasks and is evaluated on every task once the latest task arrives. Although existing Reinforcement Learning (RL) methods for Continual Learning (CL) and Test-Time Training (TTT) exhibit promising performance, the former consumes labels at every step, while…",
+      "authors": [
+        "Meng Lou, Xilin Chen, Yizhou Yu"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.25962",
+      "relevance_score": 72.2,
+      "freshness_score": 100.0,
+      "priority_score": 75.7,
+      "priority_label": "Relevant",
+      "rank": 125
+    },
+    {
+      "id": "ebbaf13714ec3929da7d",
+      "title": "Mean-teacher-guided iterative data refinement for self-supervised distributed acoustic sensing data denoising",
+      "url": "https://arxiv.org/abs/2612.26420",
+      "source": "arXiv - Machine Learning",
+      "source_id": "arxiv_ml",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-17T05:00:00+00:00",
+      "category": "AI4Education",
+      "categories": [
+        "AI4Education"
+      ],
+      "tags": [
+        "AI4Education",
+        "Education"
+      ],
+      "excerpt": "Distributed acoustic sensing (DAS) records are often contaminated by strong random and coupling noise, and clean labels for supervised denoising are rarely available. Self-supervised methods based on Noisier2Noise and iterative data refinement (IDR) avoid this requirement by progressively refining pseudo-labels produced by the network itself. In IDR, however, the teacher network that…",
+      "authors": [
+        "Huanhuan Tang, Shijun Cheng, Xiangfang Zeng, Weijian Mao"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.26420",
+      "relevance_score": 72.2,
+      "freshness_score": 100.0,
+      "priority_score": 73.8,
+      "priority_label": "Relevant",
+      "rank": 135
+    },
+    {
+      "id": "060019a57703762fc332",
+      "title": "PGFDet: Native Polar-Domain Geometric Fusion for Underwater RGB-Sonar Object Detection",
+      "url": "https://arxiv.org/abs/2612.26023",
+      "source": "arXiv - Computer Vision",
+      "source_id": "arxiv_cv",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-17T05:00:00+00:00",
+      "category": "Computer Vision",
+      "categories": [
+        "Computer Vision"
+      ],
+      "tags": [
+        "Computer Vision",
+        "Evaluation"
+      ],
+      "excerpt": "Exploiting complementary optical and acoustic cues from RGB cameras and forward-looking sonar is important for underwater object detection in complex marine environments. However, their distinct perspective and polar imaging geometries make cross-view fusion difficult. Existing detectors fuse pre-rendered Cartesian sonar and RGB images without perspective-polar geometry; under severe…",
+      "authors": [
+        "Yi Xu, Ruichao Hou, Tongwei Ren"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.26023",
+      "relevance_score": 65.6,
+      "freshness_score": 100.0,
+      "priority_score": 71.9,
+      "priority_label": "Relevant",
+      "rank": 165
+    },
+    {
+      "id": "63a0403c3db312515f3f",
+      "title": "Beyond-the-Window: Learning State Memory for Long-Horizo Streaming and Interactive Video Generation",
+      "url": "https://arxiv.org/abs/2612.25314",
+      "source": "arXiv - Computer Vision",
+      "source_id": "arxiv_cv",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-17T05:00:00+00:00",
+      "category": "Computer Vision",
+      "categories": [
+        "Computer Vision"
+      ],
+      "tags": [
+        "Computer Vision",
+        "Vision"
+      ],
+      "excerpt": "Long-horizon video generation requires remembering more than the recent past. Autoregressive (AR) generators typically rely on bounded KV caches that discard older information, limiting visual consistency as generation continues. We present BeST (Beyond-the-Window State Memory), which complements local attention with a compact recurrent memory that preserves historical context beyond…",
+      "authors": [
+        "Hongze Chen, Lunjie Zhu, Xingtong Ge, Runze Zhang, Weikai Chen, Keyang Luo, Yingda Yin, Xin Wang, Jun Zhang"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.25314",
+      "relevance_score": 65.6,
+      "freshness_score": 100.0,
+      "priority_score": 71.9,
+      "priority_label": "Relevant",
+      "rank": 175
+    },
+    {
+      "id": "6c96a002fd3ee9c263cb",
+      "title": "SegFactuals: Formalising and Generating Counterfactual Explanations for Semantic Segmentation",
+      "url": "https://arxiv.org/abs/2612.25396",
+      "source": "arXiv - Computer Vision",
+      "source_id": "arxiv_cv",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-17T05:00:00+00:00",
+      "category": "Computer Vision",
+      "categories": [
+        "Computer Vision",
+        "Medical AI"
+      ],
+      "tags": [
+        "Computer Vision",
+        "Evaluation",
+        "Medical",
+        "Vision"
+      ],
+      "excerpt": "Counterfactual explanations, i.e., visualisations of the closest possible world in which a model would have decided differently, are intuitive and actionable. Yet, counterfactual explanations for 2D segmentation are under-specified, as it is unclear which pixel-level predictions a counterfactual should change. Segmenters make safety-critical decisions, e.g., in driving or healthcare,…",
+      "authors": [
+        "Nikolai R\\\"ohrich, Bastian Wei{\\ss}m\\\"uller, Andreas Wiedholz, Lei Wan, Silvan Mertes, Tobias Huber"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.25396",
+      "relevance_score": 65.6,
+      "freshness_score": 100.0,
+      "priority_score": 71.9,
+      "priority_label": "Relevant",
+      "rank": 176
+    },
+    {
+      "id": "ef0fc06835d491e135a5",
+      "title": "CMDiff: Cross Modality Guidance for Guided Thermal Super-Resolution with Diffusion Models",
+      "url": "https://arxiv.org/abs/2612.25995",
+      "source": "arXiv - Computer Vision",
+      "source_id": "arxiv_cv",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-17T05:00:00+00:00",
+      "category": "AI Policy & Governance",
+      "categories": [
+        "AI Policy & Governance",
+        "Trustworthy AI",
+        "Computer Vision"
+      ],
+      "tags": [
+        "AI Policy & Governance",
+        "Vision",
+        "Regulation"
+      ],
+      "excerpt": "Guided Thermal Super-Resolution (GTSR) is a critical task for recovering high-fidelity thermal details by leveraging auxiliary high-resolution visible guidance. However, existing methods often struggle with the modality gap, leading to suboptimal texture transfer or thermal feature distortion. In this paper, we propose a diffusion framework for GTSR that leverages the rich generative…",
+      "authors": [
+        "Jiangcong Xu, Hui Li, Chunyang Cheng, Zhongwei Shen, Xiaoqing Luo, Gulimila Kezierbieke, Xiaoning Song, Xiaojun Wu"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.25995",
+      "relevance_score": 59.0,
+      "freshness_score": 100.0,
+      "priority_score": 71.2,
+      "priority_label": "Relevant",
+      "rank": 186
+    },
+    {
+      "id": "20676a19fa95d784c013",
+      "title": "Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring",
+      "url": "https://arxiv.org/abs/2612.25928",
+      "source": "arXiv - Artificial Intelligence",
+      "source_id": "arxiv_ai",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-17T05:00:00+00:00",
+      "category": "AI Agents",
+      "categories": [
+        "AI Agents"
+      ],
+      "tags": [
+        "AI Agents",
+        "Multimodal",
+        "Agents",
+        "Evaluation"
+      ],
+      "excerpt": "In open-ended bioinformatics research, several analyses can support defensible conclusions. Evaluating an autonomous agent therefore requires assessing how it justifies its claims, even when no single reference answer exists. We introduce Codar-Bio-Bench, a benchmark of 20 studies on public datasets (0.39 MB-16.4 GB). Agents choose and execute an analysis in a sandbox, then submit a…",
+      "authors": [
+        "Zhangchi Feng, Yangyifei Luo, Zhuoxiao Yang, Yuen Zeng, Wenhao Fang, Peilin Li, Junye Zhang, Tao Zhou, Chenyang Wang, Chenhui Zhu, Yilin Zhang, Tianyang Gao, Diandian Xin, Yuanyuan Wang, Shenghao Wan, Fanhao Mu, Xingyu Shi, Harry Jiang, Zhixin Cai, Stella Lin, Shichao Wang, Jie Cao, Ray Zhang, Gaowei Fan, Shiqi Gao, Yanling Liao, Yaowei Zheng, Yifan Fu, Yuanlong Yan, Bingmiao Gao, Richong Zhang, Jianxin Li"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.25928",
+      "relevance_score": 73.8,
+      "freshness_score": 100.0,
+      "priority_score": 77.2,
+      "priority_label": "Relevant",
+      "rank": 63
+    },
+    {
+      "id": "a3632f64c53cfb0dff94",
+      "title": "CLOUPE: Contrast- and Acceleration-Conditioned Sampling and Reconstruction for Accelerated MRI",
+      "url": "https://arxiv.org/abs/2612.26912",
+      "source": "arXiv - Image and Video Processing",
+      "source_id": "arxiv_imaging",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-17T05:00:00+00:00",
+      "category": "Medical Imaging",
+      "categories": [
+        "Medical Imaging"
+      ],
+      "tags": [
+        "Medical Imaging",
+        "Imaging",
+        "Vision"
+      ],
+      "excerpt": "Deep learning methods previously proposed to learn the optimal undersampling pattern in accelerated MRI rely on training a new network for different acquisition settings. We propose a framework that jointly learns the optimal undersampling pattern and the associated image reconstruction, conditioned on acquisition type and acceleration factor. Our proposed Conditional Learning-based…",
+      "authors": [
+        "Ilias I. Giannakopoulos, Marcelo V. Zibetti, Patricia M. Johnson, Steven H. Baete, Sumit Chopra, Li Feng, Riccardo Lattanzi"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.26912",
+      "relevance_score": 82.0,
+      "freshness_score": 100.0,
+      "priority_score": 76.8,
+      "priority_label": "Relevant",
+      "rank": 71
+    },
+    {
+      "id": "ac11c9daed210175c6f0",
+      "title": "From Macro to Micro: Intent-Aware Micro-Assessment Generation",
+      "url": "https://arxiv.org/abs/2612.26970",
+      "source": "arXiv - Computation and Language",
+      "source_id": "arxiv_cl",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-17T05:00:00+00:00",
+      "category": "Foundation Models",
+      "categories": [
+        "Foundation Models"
+      ],
+      "tags": [
+        "Foundation Models",
+        "LLM",
+        "Evaluation"
+      ],
+      "excerpt": "Complex assessment questions often combine multiple concepts and skills, limiting the granularity of instructional feedback and competency evaluation. This paper introduces an intent-aware micro-assessment generation framework that formulates question decomposition as a selective, fixed-cardinality set-control problem. The framework evaluates generated sets across five interpretable…",
+      "authors": [
+        "Aashish Pandey, Ram Dantu"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.26970",
+      "relevance_score": 73.8,
+      "freshness_score": 100.0,
+      "priority_score": 76.2,
+      "priority_label": "Relevant",
+      "rank": 86
+    },
+    {
+      "id": "95b6dd7c8b9eee762317",
+      "title": "Do Words Outweigh Visual Evidence? Probing Inside Pathology VLMs",
+      "url": "https://arxiv.org/abs/2612.25499",
+      "source": "arXiv - Computer Vision",
+      "source_id": "arxiv_cv",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-17T05:00:00+00:00",
+      "category": "Medical Imaging",
+      "categories": [
+        "Medical Imaging",
+        "Foundation Models",
+        "Medical AI"
+      ],
+      "tags": [
+        "Medical Imaging",
+        "Multimodal",
+        "Evaluation",
+        "Medical",
+        "Vision"
+      ],
+      "excerpt": "Interpreting histopathology requires recognizing fine-grained cellular morphology and tissue architecture. Yet pathology vision-language models (VLMs) can answer many diagnostic questions from text alone, making aggregate accuracy an unreliable measure of visual grounding. To understand how visual evidence interacts with language priors, we introduce a three-stage probing framework…",
+      "authors": [
+        "Gexin Huang, Myeongkyun Kang, Beidi Zhao, Zu-hua Gao, Xiaoxiao Li"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.25499",
+      "relevance_score": 82.0,
+      "freshness_score": 100.0,
+      "priority_score": 78.6,
+      "priority_label": "Relevant",
+      "rank": 45
+    },
+    {
+      "id": "fca75ffdf69aae2f795a",
+      "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+      "url": "https://arxiv.org/abs/2612.26424",
+      "source": "arXiv - Artificial Intelligence",
+      "source_id": "arxiv_ai",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-17T05:00:00+00:00",
+      "category": "AI Agents",
+      "categories": [
+        "AI Agents"
+      ],
+      "tags": [
+        "AI Agents",
+        "Agents",
+        "Evaluation",
+        "Reasoning"
+      ],
+      "excerpt": "Formal verification is an approach to software correctness in which one mathematically proves that a program satisfies a logical specification. While the method provides rigorous guarantees, it has historically been difficult to scale to real-world software. Here we show that advances in AI-based mathematical reasoning can help overcome this barrier. We introduce AlphaProof Code, a…",
+      "authors": [
+        "Swarat Chaudhuri, Andrew Ferraiuolo, Anton Kovsharov, Tej Chajed, Sam Schlesinger, Karn Seth, Jonathan Katz, Charles Sutton, Pushmeet Kohli"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.26424",
+      "relevance_score": 73.8,
+      "freshness_score": 100.0,
+      "priority_score": 76.2,
+      "priority_label": "Relevant",
+      "rank": 87
+    },
+    {
+      "id": "f4fcbe7cdb78107fcfb3",
+      "title": "Can Weight-Space Programming Replace GRPO for LLM Post-Training?",
+      "url": "https://arxiv.org/abs/2612.25872",
+      "source": "arXiv - Computation and Language",
+      "source_id": "arxiv_cl",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-17T05:00:00+00:00",
+      "category": "Foundation Models",
+      "categories": [
+        "Foundation Models"
+      ],
+      "tags": [
+        "Foundation Models",
+        "LLM",
+        "Reasoning"
+      ],
+      "excerpt": "Weight-space programming (WSP) has recently gained rapid traction for enabling frontier LLM agents to directly edit models' weights without gradients, raising the question of whether it can replace reinforcement learning for post-training. To investigate this, we evaluate WSP against GRPO under a matched protocol across language models and four reasoning benchmarks, introducing the…",
+      "authors": [
+        "Kuiye Ding, Zhen Huang, Han Chen, Ying Zhang, Lu Qin, Hanchen Wang"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.25872",
+      "relevance_score": 73.8,
+      "freshness_score": 100.0,
+      "priority_score": 76.2,
+      "priority_label": "Relevant",
+      "rank": 88
+    },
+    {
+      "id": "c28ef047fee805360526",
+      "title": "Safe but Not Certified: The Calibration Cost of a Risk-Controlled Stopping Policy",
+      "url": "https://arxiv.org/abs/2612.26192",
+      "source": "arXiv - Machine Learning",
+      "source_id": "arxiv_ml",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-17T05:00:00+00:00",
+      "category": "Trustworthy AI",
+      "categories": [
+        "Trustworthy AI",
+        "Medical AI"
+      ],
+      "tags": [
+        "Trustworthy AI",
+        "Evaluation",
+        "Medical"
+      ],
+      "excerpt": "A test that rarely certifies unsafe stopping policies can also fail to certify safe ones. In a clinical replay with 367 cases, the same exact test certifies the cheapest safe deterministic rule with probability 0.10, another deterministic rule with 0.85, and a randomized policy with 0.86. We derive the information $I$ per case against violations of the risk or coverage target. For…",
+      "authors": [
+        "Yuexin Wu, Vasile Rus"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.26192",
+      "relevance_score": 78.7,
+      "freshness_score": 100.0,
+      "priority_score": 77.0,
+      "priority_label": "Relevant",
+      "rank": 65
+    },
+    {
+      "id": "8ee328e95c8dcf61c9b6",
+      "title": "Yachachiq-Yachakuq: Teacher-Student Transfer and Candidate Reranking for Puno Quechua ASR",
+      "url": "https://arxiv.org/abs/2612.25566",
+      "source": "arXiv - Computation and Language",
+      "source_id": "arxiv_cl",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-17T05:00:00+00:00",
+      "category": "AI4Education",
+      "categories": [
+        "AI4Education",
+        "Foundation Models"
+      ],
+      "tags": [
+        "AI4Education",
+        "LLM",
+        "Education",
+        "Hardware"
+      ],
+      "excerpt": "We describe the Chana (PUCP) submissions to the Puno Quechua ASR shared task at SIMBig 2026. A LoRA-adapted 7B LLM-ASR teacher (yachachiq), trained on gold transcripts, labels extra audio and distils token-level knowledge into a 300M-encoder LLM-ASR student (yachakuq). We submit three systems defined by inference memory and speed, from a Chana-S that fits an 8 GB consumer GPU to a…",
+      "authors": [
+        "Arturo Oncevay, Aaron Arana, Flavio Corvetto, Jafeth Cuyo, Daniel Malca, Pool Pocco, Eliezer Villarreal, Juan Zavala"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.25566",
+      "relevance_score": 72.2,
+      "freshness_score": 100.0,
+      "priority_score": 73.8,
+      "priority_label": "Relevant",
+      "rank": 136
+    },
+    {
+      "id": "d58cb43007fcb13cca1d",
+      "title": "Values Are Not Single Labels: Distributional Value Profiling Across Groups and Contexts",
+      "url": "https://arxiv.org/abs/2612.26341",
+      "source": "arXiv - Artificial Intelligence",
+      "source_id": "arxiv_ai",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-17T05:00:00+00:00",
+      "category": "Trustworthy AI",
+      "categories": [
+        "Trustworthy AI"
+      ],
+      "tags": [
+        "Trustworthy AI",
+        "Safety"
+      ],
+      "excerpt": "Human values are not single labels, but distributions: they vary across individuals, contexts, and their relationships with other values. Yet most alignment approaches still compress group-level values into scalar scores or single representative targets, obscuring within-group variation and context-dependent expression. We introduce Distributional Value Profiling, a framework for…",
+      "authors": [
+        "Woojin Kim, Jaeyoung Do"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.26341",
+      "relevance_score": 78.7,
+      "freshness_score": 100.0,
+      "priority_score": 77.6,
+      "priority_label": "Relevant",
+      "rank": 91
+    },
+    {
+      "id": "edca4676ec6bb3a5bef5",
+      "title": "SPAL-EU: Measuring Multilingual Alignment with Minimal Pairs in Twelve European Languages",
+      "url": "https://arxiv.org/abs/2612.27083",
+      "source": "arXiv - Computation and Language",
+      "source_id": "arxiv_cl",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-17T05:00:00+00:00",
+      "category": "Trustworthy AI",
+      "categories": [
+        "Trustworthy AI",
+        "Foundation Models"
+      ],
+      "tags": [
+        "Trustworthy AI",
+        "LLM",
+        "Safety",
+        "Evaluation"
+      ],
+      "excerpt": "Safety evaluations of large language models (LLMs) typically measure one failure at a time. Over-refusal (OR) benchmarks count refusals of harmless requests, while harm benchmarks count answers to harmful ones (under-refusal, UR). We introduce SPAL-EU, a benchmark of 7,901 synthetic minimal pairs, LLM-generated and automatically verified in twelve European languages, six of them…",
+      "authors": [
+        "Avyav Kumar Singh, Alejo L\\'opez-\\'Avila, Jose Luis Cantarero Delgado, Carlos Moral-Rubio, Rodrigo Agerri, Jezabel R. Garc\\'ia, Antonio Tiene, Rom\\'an Or\\'us"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [
+        "https://arxiv.org/static/browse/0.3.4/images/icons/social/bibsonomy.png",
+        "https://arxiv.org/static/browse/0.3.4/images/icons/social/reddit.png"
+      ],
+      "arxiv_id": "2612.27083",
+      "relevance_score": 78.7,
+      "freshness_score": 100.0,
+      "priority_score": 78.7,
+      "priority_label": "Relevant",
+      "rank": 35
+    },
+    {
+      "id": "ab18275c9c75ca007dc7",
+      "title": "Toposes as Bridges for Verifying Semantic Interoperability Across Lifecycle Bill-of-Materials Views",
+      "url": "https://arxiv.org/abs/2612.25357",
+      "source": "arXiv - Artificial Intelligence",
+      "source_id": "arxiv_ai",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-17T05:00:00+00:00",
+      "category": "Trustworthy AI",
+      "categories": [
+        "Trustworthy AI"
+      ],
+      "tags": [
+        "Trustworthy AI",
+        "Safety",
+        "Evaluation",
+        "Reasoning"
+      ],
+      "excerpt": "This paper introduces a symbolic AI workflow that combines knowledge representation (geometric theories, bridge morphisms) with automated reasoning (SMT solving) to verify semantic correspondences between heterogeneous data models and to diagnose why they fail. It targets interoperability between engineering, manufacturing and service Bill-of-Materials views in product lifecycle…",
+      "authors": [
+        "Thomas Paviot, Virginie Fortineau, Samir Lamouri"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.25357",
+      "relevance_score": 78.7,
+      "freshness_score": 100.0,
+      "priority_score": 77.6,
+      "priority_label": "Relevant",
+      "rank": 48
+    },
+    {
+      "id": "f96d5c1d8357a5e7ef39",
+      "title": "EffectVLA: Grounding Action Representations through Effect Prediction",
+      "url": "https://arxiv.org/abs/2612.25986",
+      "source": "arXiv - Robotics",
+      "source_id": "arxiv_robotics",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-17T05:00:00+00:00",
+      "category": "Robotics & Embodied AI",
+      "categories": [
+        "Robotics & Embodied AI"
+      ],
+      "tags": [
+        "Robotics & Embodied AI",
+        "Multimodal",
+        "Robotics",
+        "Vision"
+      ],
+      "excerpt": "Recent vision-language-action (VLA) models leverage future prediction to enhance robotic manipulation. However, many existing approaches predict future observations from vision-language representations, leaving the relationship between actions and the resulting environmental changes largely implicit. We introduce EffectVLA, a framework that grounds action representations through…",
+      "authors": [
+        "Menglin Zou, Zhirui Sun, Qin Wan, Xuetao Xing, Huaxia Xia"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.25986",
+      "relevance_score": 65.6,
+      "freshness_score": 100.0,
+      "priority_score": 73.7,
+      "priority_label": "Relevant",
+      "rank": 141
+    },
+    {
+      "id": "9af4408c6b904140efae",
+      "title": "Multi-Expert Anatomy-Guided Negotiation (MEAG) for Object Detection in Fetal Echocardiography",
+      "url": "https://arxiv.org/abs/2612.25942",
+      "source": "arXiv - Computer Vision",
+      "source_id": "arxiv_cv",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-17T05:00:00+00:00",
+      "category": "Computer Vision",
+      "categories": [
+        "Computer Vision"
+      ],
+      "tags": [
+        "Computer Vision",
+        "Vision"
+      ],
+      "excerpt": "Fetal echocardiographic object detection is challenging because cardiac structures vary in size, and smaller structures often exhibit low contrast, ambiguous boundaries, and dense spatial overlap. These conditions affect oriented bounding-box (OBB) candidate generation and selection within each class. We propose Multi-Expert Anatomy-Guided Negotiation (MEAG), an object-detection…",
+      "authors": [
+        "Yuyuan Bao, Camilla Fazi, Federica Fontanella, Netzahualcoyotl Hernandez-Cruz"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.25942",
+      "relevance_score": 65.6,
+      "freshness_score": 100.0,
+      "priority_score": 71.9,
+      "priority_label": "Relevant",
+      "rank": 166
+    },
+    {
+      "id": "1e083ecfeed0defc7c8b",
+      "title": "Automatic joint segmentation of the prostate and hydrogel rectal spacer on T2-weighted MRI for radiotherapy planning",
+      "url": "https://arxiv.org/abs/2612.25386",
+      "source": "arXiv - Image and Video Processing",
+      "source_id": "arxiv_imaging",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-17T05:00:00+00:00",
+      "category": "Medical Imaging",
+      "categories": [
+        "Medical Imaging"
+      ],
+      "tags": [
+        "Medical Imaging",
+        "Imaging"
+      ],
+      "excerpt": "Hydrogel rectal spacers used during prostate radiotherapy alter the appearance of the posterior prostate on magnetic resonance imaging (MRI), whereas available prostate segmentation models were trained on MRI without spacers. We developed and evaluated a deep learning model for joint segmentation of the peripheral zone (PZ), transition zone (TZ), and SpaceOAR hydrogel spacer on…",
+      "authors": [
+        "Ozkan Cigdem, Silvia Zottin, David L. Barbee, Sravya Koduri, Sherif B. Elsherif, Michael J. Zelefsky, Valentina Mazzoli, Riccardo Lattanzi"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.25386",
+      "relevance_score": 82.0,
+      "freshness_score": 100.0,
+      "priority_score": 76.8,
+      "priority_label": "Relevant",
+      "rank": 72
+    },
+    {
+      "id": "b25964c0c5bd249b15a0",
+      "title": "Object-side Representation Engineering: Social Representations and their Function in Large Language Models",
+      "url": "https://arxiv.org/abs/2612.27167",
+      "source": "arXiv - Computation and Language",
+      "source_id": "arxiv_cl",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-17T05:00:00+00:00",
+      "category": "AI Agents",
+      "categories": [
+        "AI Agents",
+        "Foundation Models"
+      ],
+      "tags": [
+        "AI Agents",
+        "LLM",
+        "Agents"
+      ],
+      "excerpt": "Large language models increasingly interact with humans and other AI agents, raising concerns for multi-agent safety. Yet little is known about how they internally represent their social counterparts and how such representations shape their behavior. We study social representations: a model's internal social impressions of other entities. We introduce object-side representation…",
+      "authors": [
+        "Jiaxing Wu, Wenqi Zhang, Yucheng Wang, Rui Lin, Guancheng Zhou, Junping Zhang, Min Zhang, Xipeng Qiu"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.27167",
+      "relevance_score": 73.8,
+      "freshness_score": 100.0,
+      "priority_score": 76.2,
+      "priority_label": "Relevant",
+      "rank": 89
+    },
+    {
+      "id": "454a274abcad2c011609",
+      "title": "From general benchmarks to domain-specific retrieval: evaluating Bilge-embedding-1B and competing models on Turkish financial legislation",
+      "url": "https://arxiv.org/abs/2612.25729",
+      "source": "arXiv - Computation and Language",
+      "source_id": "arxiv_cl",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-17T05:00:00+00:00",
+      "category": "AI Policy & Governance",
+      "categories": [
+        "AI Policy & Governance",
+        "Foundation Models"
+      ],
+      "tags": [
+        "AI Policy & Governance",
+        "Evaluation"
+      ],
+      "excerpt": "We introduce TR-FinReg, a retrieval benchmark for Turkish financial legislation. TR-FinReg contains 1305 generated questions and 5795 articles from 173 legal instruments. We compare ten embedding models and BM25 to test whether rankings on a general Turkish benchmark carry over to this domain. Qwen3-Embedding-8B scored 87.6 on article-level nDCG@10 (0-100), BM25 scored 82.7 and…",
+      "authors": [
+        "Mehmet Murat Huyut"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.25729",
+      "relevance_score": 59.0,
+      "freshness_score": 100.0,
+      "priority_score": 72.8,
+      "priority_label": "Relevant",
+      "rank": 158
+    },
+    {
+      "id": "25151ce015533a2ffa5e",
+      "title": "AlignDeformer: Learning Aligned Deformation Spaces for 3D Shapes",
+      "url": "https://arxiv.org/abs/2612.26059",
+      "source": "arXiv - Computer Vision",
+      "source_id": "arxiv_cv",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-17T05:00:00+00:00",
+      "category": "Trustworthy AI",
+      "categories": [
+        "Trustworthy AI"
+      ],
+      "tags": [
+        "Trustworthy AI",
+        "Safety"
+      ],
+      "excerpt": "Current 3D generators simplify the creation of high-quality assets, but deforming them remains difficult: a deformation found on one shape cannot be directly reused on another. We introduce AlignDeformer, a feed-forward model that learns aligned deformation spaces: per-shape spaces of plausible deformations whose coordinates are shared; one deformation code produces analogous…",
+      "authors": [
+        "Dale Decatur, Honglin Chen, Karran Pandey, Anna Fr\\\"uhst\\\"uck, Rana Hanocka, Niloy Mitra, Paul Guerrero"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.26059",
+      "relevance_score": 78.7,
+      "freshness_score": 100.0,
+      "priority_score": 77.6,
+      "priority_label": "Relevant",
+      "rank": 49
+    },
+    {
+      "id": "ada42ffcd2f636a8bc53",
+      "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+      "url": "https://arxiv.org/abs/2612.25958",
+      "source": "arXiv - Computer Vision",
+      "source_id": "arxiv_cv",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-17T05:00:00+00:00",
+      "category": "Computer Vision",
+      "categories": [
+        "Computer Vision",
+        "Trustworthy AI",
+        "AI Systems & Hardware"
+      ],
+      "tags": [
+        "Computer Vision",
+        "Multimodal",
+        "Safety",
+        "Vision"
+      ],
+      "excerpt": "We introduce PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate 90-second videos at 2K resolution. A single backbone supports generation and editing from text, images, and multimodal references without task- or modality-based routing to separate specialist models. PixVerse Omni-One, our multimodal architecture, runs on the OmniCore…",
+      "authors": [
+        "Lionel Deng, Muyuan Lin, Jason Chen, Muyao Chen, Xiran Chen, Yinuo Chen, Jingyi Chi, Xinyue Deng, Yuanshu Hu, Henry Huang, Yuchen Jia, Zeyu Jiang, Power Law, Nan Li, Wenxi Li, Xiaoyu Li, Jack Lin, Chengyu Liu, Ethan Liu, Jingyi Liu, Xiaoran Liu, Yiran Liu, Yuanxi Luo, Jensen Ma, Zhixia Pan, Zimo Qu, Yuchen Ren, Limpid Si, Jasper Tian, Ruoxi Tian, Chenyu Wang, Xuanchen Wang, Yiran Wang, Chenxi Xu, Zimo Xu, Yiran Ye, Kevin Zhang, Ryan Zhang, Zixuan Zhang, Jingran Zhou, Snow Yuri, Daquan Zhou, Changhu Wang"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.25958",
+      "relevance_score": 65.6,
+      "freshness_score": 100.0,
+      "priority_score": 73.7,
+      "priority_label": "Relevant",
+      "rank": 149
+    },
+    {
+      "id": "adcbf11afcf82cc96780",
+      "title": "Neural Posterior Inference by Bayesian-Informed Losses",
+      "url": "https://arxiv.org/abs/2612.25367",
+      "source": "arXiv - Machine Learning",
+      "source_id": "arxiv_ml",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-17T05:00:00+00:00",
+      "category": "Medical Imaging",
+      "categories": [
+        "Medical Imaging"
+      ],
+      "tags": [
+        "Medical Imaging",
+        "Vision"
+      ],
+      "excerpt": "Bayesian inverse problems provide principled image reconstruction together with posterior uncertainty estimates, but accurate inference often requires computationally expensive iterative solvers. We introduce a deterministic deeplearning framework that uses Bayesian-Informed losses during training and does not require precomputed reconstruction targets (ground truth). In the…",
+      "authors": [
+        "Adrian Schlosser, Maximilian Lewald, Adrian P. Schirra, Anton N\\\"obauer, Marie E. Diesenberger, Lion Niedermeier, Torsten Ensslin, Sebastian Dorn"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.25367",
+      "relevance_score": 82.0,
+      "freshness_score": 100.0,
+      "priority_score": 78.6,
+      "priority_label": "Relevant",
+      "rank": 74
+    },
+    {
+      "id": "499161865d5737931d53",
+      "title": "STIR: State-Guided Trajectory Intervention and Repair for Agentic Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.26329",
+      "source": "arXiv - Machine Learning",
+      "source_id": "arxiv_ml",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-17T05:00:00+00:00",
+      "category": "AI Agents",
+      "categories": [
+        "AI Agents"
+      ],
+      "tags": [
+        "AI Agents",
+        "Agents",
+        "Education",
+        "Regulation"
+      ],
+      "excerpt": "Training coding agents with Group Relative Policy Optimization (GRPO) requires costly tool-using rollouts, yet all-failure groups provide no binary reward contrast and sparse-success groups offer few positive examples. We introduce State-Guided Trajectory Intervention and Repair (STIR). Structured execution evidence supports teacher diagnosis, checked sandbox reentry, and…",
+      "authors": [
+        "Anxin Tian, Xing Li, Yiming Li, Jiannan Wu, Ruiyuan Gao, Lewei Yao, Lanqing Hong, Weizhe Lin, Mingxuan Yuan, Yaoyuan Wang"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.26329",
+      "relevance_score": 73.8,
+      "freshness_score": 100.0,
+      "priority_score": 76.2,
+      "priority_label": "Relevant",
+      "rank": 90
+    },
+    {
+      "id": "07c06eb33cb3cd8ccae1",
+      "title": "Noise Warm-up and Confidence Calibration in Residual Networks",
+      "url": "https://arxiv.org/abs/2612.25978",
+      "source": "arXiv - Machine Learning",
+      "source_id": "arxiv_ml",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-17T05:00:00+00:00",
+      "category": "Trustworthy AI",
+      "categories": [
+        "Trustworthy AI"
+      ],
+      "tags": [
+        "Trustworthy AI",
+        "Evaluation"
+      ],
+      "excerpt": "Noise warm-up can improve calibration after supervised training, yet directly rescaling the initial output head can yield a larger gain. We study finite residual networks trained by population gradient flow, first on noise with uniform class targets and then on the task. Under local smoothness, we expand the expected calibration error in the scale of a bounded, centered,…",
+      "authors": [
+        "Yuzhong Cheng"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.25978",
+      "relevance_score": 78.7,
+      "freshness_score": 100.0,
+      "priority_score": 75.8,
+      "priority_label": "Relevant",
+      "rank": 102
+    },
+    {
+      "id": "f5c427f8fa350222e3fd",
+      "title": "Agensh 1.5: Advancing the Cost-Performance Pareto Frontier with Multi-Agent Intelligence",
+      "url": "https://arxiv.org/abs/2612.26966",
+      "source": "arXiv - Computation and Language",
+      "source_id": "arxiv_cl",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-17T05:00:00+00:00",
+      "category": "AI Agents",
+      "categories": [
+        "AI Agents"
+      ],
+      "tags": [
+        "AI Agents",
+        "Agents"
+      ],
+      "excerpt": "Releasing Agensh 1.5, our latest scalable, self-organized multi-agent harness. Our most exciting finding is that Agensh 1.5 pushes forward the cost-performance Pareto frontier at scale. This adds another perspective to the finding in Agensh 1.0: the number of agents is a new dimension of test-time scaling.",
+      "authors": [
+        "Ting Song, Zhihao Zhan, Li Dong, Shundi Wu, Maoquan Wang, Hanze Dong, Xinxing Xu, Shaohan Huang, Rao Fu, Shengyu Fu, Yan Xia, Furu Wei"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.26966",
+      "relevance_score": 73.8,
+      "freshness_score": 100.0,
+      "priority_score": 75.9,
+      "priority_label": "Relevant",
+      "rank": 95
+    },
     {
       "id": "5721f67a5081697833db",
       "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
@@ -439,8 +2184,8 @@
       "images": [],
       "arxiv_id": "2612.23783",
       "relevance_score": 78.7,
-      "freshness_score": 100.0,
-      "priority_score": 79.8,
+      "freshness_score": 94.0,
+      "priority_score": 78.5,
       "priority_label": "Relevant",
       "rank": 41
     },
@@ -477,8 +2222,8 @@
       "images": [],
       "arxiv_id": "2612.24307",
       "relevance_score": 78.7,
-      "freshness_score": 100.0,
-      "priority_score": 76.5,
+      "freshness_score": 94.0,
+      "priority_score": 75.1,
       "priority_label": "Relevant",
       "rank": 76
     },
@@ -510,8 +2255,8 @@
       "images": [],
       "arxiv_id": "2612.23790",
       "relevance_score": 78.7,
-      "freshness_score": 100.0,
-      "priority_score": 75.8,
+      "freshness_score": 94.0,
+      "priority_score": 74.5,
       "priority_label": "Relevant",
       "rank": 92
     },
@@ -544,8 +2289,8 @@
       "images": [],
       "arxiv_id": "2612.23740",
       "relevance_score": 70.5,
-      "freshness_score": 100.0,
-      "priority_score": 76.2,
+      "freshness_score": 94.0,
+      "priority_score": 74.9,
       "priority_label": "Relevant",
       "rank": 113
     },
@@ -582,8 +2327,8 @@
       "images": [],
       "arxiv_id": "2612.24061",
       "relevance_score": 72.2,
-      "freshness_score": 100.0,
-      "priority_score": 75.7,
+      "freshness_score": 94.0,
+      "priority_score": 74.3,
       "priority_label": "Relevant",
       "rank": 125
     },
@@ -618,8 +2363,8 @@
       "images": [],
       "arxiv_id": "2612.24184",
       "relevance_score": 65.6,
-      "freshness_score": 100.0,
-      "priority_score": 71.9,
+      "freshness_score": 94.0,
+      "priority_score": 70.5,
       "priority_label": "Relevant",
       "rank": 167
     },
@@ -655,8 +2400,8 @@
       "images": [],
       "arxiv_id": "2612.24622",
       "relevance_score": 73.8,
-      "freshness_score": 100.0,
-      "priority_score": 77.2,
+      "freshness_score": 94.0,
+      "priority_score": 75.9,
       "priority_label": "Relevant",
       "rank": 109
     },
@@ -693,8 +2438,8 @@
       ],
       "arxiv_id": "2612.23060",
       "relevance_score": 82.0,
-      "freshness_score": 100.0,
-      "priority_score": 78.6,
+      "freshness_score": 94.0,
+      "priority_score": 77.3,
       "priority_label": "Relevant",
       "rank": 31
     },
@@ -728,8 +2473,8 @@
       "images": [],
       "arxiv_id": "2612.23652",
       "relevance_score": 82.0,
-      "freshness_score": 100.0,
-      "priority_score": 77.8,
+      "freshness_score": 94.0,
+      "priority_score": 76.5,
       "priority_label": "Relevant",
       "rank": 42
     },
@@ -764,8 +2509,8 @@
       "images": [],
       "arxiv_id": "2612.23655",
       "relevance_score": 78.7,
-      "freshness_score": 100.0,
-      "priority_score": 77.6,
+      "freshness_score": 94.0,
+      "priority_score": 76.3,
       "priority_label": "Relevant",
       "rank": 47
     },
@@ -798,8 +2543,8 @@
       "images": [],
       "arxiv_id": "2612.23843",
       "relevance_score": 82.0,
-      "freshness_score": 100.0,
-      "priority_score": 76.8,
+      "freshness_score": 94.0,
+      "priority_score": 75.5,
       "priority_label": "Relevant",
       "rank": 66
     },
@@ -836,8 +2581,8 @@
       "images": [],
       "arxiv_id": "2503.16842",
       "relevance_score": 82.0,
-      "freshness_score": 100.0,
-      "priority_score": 76.8,
+      "freshness_score": 94.0,
+      "priority_score": 75.5,
       "priority_label": "Relevant",
       "rank": 67
     },
@@ -871,8 +2616,8 @@
       "images": [],
       "arxiv_id": "2612.23759",
       "relevance_score": 73.8,
-      "freshness_score": 100.0,
-      "priority_score": 76.2,
+      "freshness_score": 94.0,
+      "priority_score": 74.8,
       "priority_label": "Relevant",
       "rank": 84
     },
@@ -906,8 +2651,8 @@
       "images": [],
       "arxiv_id": "2612.23076",
       "relevance_score": 78.7,
-      "freshness_score": 100.0,
-      "priority_score": 77.6,
+      "freshness_score": 94.0,
+      "priority_score": 76.3,
       "priority_label": "Relevant",
       "rank": 88
     },
@@ -943,8 +2688,8 @@
       "images": [],
       "arxiv_id": "2612.23883",
       "relevance_score": 78.7,
-      "freshness_score": 100.0,
-      "priority_score": 75.8,
+      "freshness_score": 94.0,
+      "priority_score": 74.5,
       "priority_label": "Relevant",
       "rank": 93
     },
@@ -982,8 +2727,8 @@
       "images": [],
       "arxiv_id": "2612.24271",
       "relevance_score": 78.7,
-      "freshness_score": 100.0,
-      "priority_score": 75.8,
+      "freshness_score": 94.0,
+      "priority_score": 74.5,
       "priority_label": "Relevant",
       "rank": 94
     },
@@ -1019,8 +2764,8 @@
       "images": [],
       "arxiv_id": "2612.24575",
       "relevance_score": 78.7,
-      "freshness_score": 100.0,
-      "priority_score": 75.8,
+      "freshness_score": 94.0,
+      "priority_score": 74.5,
       "priority_label": "Relevant",
       "rank": 95
     },
@@ -1057,8 +2802,8 @@
       "images": [],
       "arxiv_id": "2612.24638",
       "relevance_score": 78.7,
-      "freshness_score": 100.0,
-      "priority_score": 75.8,
+      "freshness_score": 94.0,
+      "priority_score": 74.5,
       "priority_label": "Relevant",
       "rank": 96
     },
@@ -1095,8 +2840,8 @@
       ],
       "arxiv_id": "2612.23690",
       "relevance_score": 82.0,
-      "freshness_score": 100.0,
-      "priority_score": 79.7,
+      "freshness_score": 94.0,
+      "priority_score": 78.3,
       "priority_label": "Relevant",
       "rank": 21
     },
@@ -1130,8 +2875,8 @@
       "images": [],
       "arxiv_id": "2612.24159",
       "relevance_score": 78.7,
-      "freshness_score": 100.0,
-      "priority_score": 77.4,
+      "freshness_score": 94.0,
+      "priority_score": 76.0,
       "priority_label": "Relevant",
       "rank": 68
     },
@@ -1164,8 +2909,8 @@
       "images": [],
       "arxiv_id": "2612.23156",
       "relevance_score": 82.0,
-      "freshness_score": 100.0,
-      "priority_score": 76.8,
+      "freshness_score": 94.0,
+      "priority_score": 75.5,
       "priority_label": "Relevant",
       "rank": 69
     },
@@ -1200,8 +2945,8 @@
       "images": [],
       "arxiv_id": "2612.23222",
       "relevance_score": 82.0,
-      "freshness_score": 100.0,
-      "priority_score": 76.8,
+      "freshness_score": 94.0,
+      "priority_score": 75.5,
       "priority_label": "Relevant",
       "rank": 70
     },
@@ -1234,8 +2979,8 @@
       "images": [],
       "arxiv_id": "2612.24072",
       "relevance_score": 73.8,
-      "freshness_score": 100.0,
-      "priority_score": 76.2,
+      "freshness_score": 94.0,
+      "priority_score": 74.8,
       "priority_label": "Relevant",
       "rank": 85
     },
@@ -1269,8 +3014,8 @@
       "images": [],
       "arxiv_id": "2612.15501",
       "relevance_score": 78.7,
-      "freshness_score": 100.0,
-      "priority_score": 77.6,
+      "freshness_score": 94.0,
+      "priority_score": 76.3,
       "priority_label": "Relevant",
       "rank": 89
     },
@@ -1303,8 +3048,8 @@
       "images": [],
       "arxiv_id": "2612.23678",
       "relevance_score": 65.6,
-      "freshness_score": 100.0,
-      "priority_score": 71.9,
+      "freshness_score": 94.0,
+      "priority_score": 70.5,
       "priority_label": "Relevant",
       "rank": 168
     },
@@ -1338,8 +3083,8 @@
       "images": [],
       "arxiv_id": "2612.23553",
       "relevance_score": 59.0,
-      "freshness_score": 100.0,
-      "priority_score": 69.9,
+      "freshness_score": 94.0,
+      "priority_score": 68.6,
       "priority_label": "Latest",
       "rank": 194
     },
@@ -1377,8 +3122,8 @@
       "images": [],
       "arxiv_id": "2612.23042",
       "relevance_score": 82.0,
-      "freshness_score": 100.0,
-      "priority_score": 76.8,
+      "freshness_score": 94.0,
+      "priority_score": 75.5,
       "priority_label": "Relevant",
       "rank": 71
     },
@@ -1412,8 +3157,8 @@
       "images": [],
       "arxiv_id": "2612.24563",
       "relevance_score": 82.0,
-      "freshness_score": 100.0,
-      "priority_score": 76.8,
+      "freshness_score": 94.0,
+      "priority_score": 75.5,
       "priority_label": "Relevant",
       "rank": 72
     },
@@ -1446,8 +3191,8 @@
       "images": [],
       "arxiv_id": "2612.24561",
       "relevance_score": 78.7,
-      "freshness_score": 100.0,
-      "priority_score": 75.8,
+      "freshness_score": 94.0,
+      "priority_score": 74.5,
       "priority_label": "Relevant",
       "rank": 97
     },
@@ -1481,8 +3226,8 @@
       "images": [],
       "arxiv_id": "2612.23828",
       "relevance_score": 65.6,
-      "freshness_score": 100.0,
-      "priority_score": 73.7,
+      "freshness_score": 94.0,
+      "priority_score": 72.4,
       "priority_label": "Relevant",
       "rank": 138
     },
@@ -1517,8 +3262,8 @@
       "images": [],
       "arxiv_id": "2612.23860",
       "relevance_score": 73.8,
-      "freshness_score": 100.0,
-      "priority_score": 77.2,
+      "freshness_score": 94.0,
+      "priority_score": 75.9,
       "priority_label": "Relevant",
       "rank": 65
     },
@@ -1551,8 +3296,8 @@
       "images": [],
       "arxiv_id": "2612.23441",
       "relevance_score": 78.7,
-      "freshness_score": 100.0,
-      "priority_score": 75.8,
+      "freshness_score": 94.0,
+      "priority_score": 74.5,
       "priority_label": "Relevant",
       "rank": 98
     },
@@ -1585,8 +3330,8 @@
       "images": [],
       "arxiv_id": "2612.23736",
       "relevance_score": 78.7,
-      "freshness_score": 100.0,
-      "priority_score": 75.8,
+      "freshness_score": 94.0,
+      "priority_score": 74.5,
       "priority_label": "Relevant",
       "rank": 99
     },
@@ -1623,8 +3368,8 @@
       "images": [],
       "arxiv_id": "2612.23281",
       "relevance_score": 65.6,
-      "freshness_score": 100.0,
-      "priority_score": 73.8,
+      "freshness_score": 94.0,
+      "priority_score": 72.5,
       "priority_label": "Relevant",
       "rank": 134
     },
@@ -1658,9 +3403,9 @@
       "images": [],
       "arxiv_id": "2612.23505",
       "relevance_score": 59.0,
-      "freshness_score": 100.0,
-      "priority_score": 71.2,
-      "priority_label": "Relevant",
+      "freshness_score": 94.0,
+      "priority_score": 69.9,
+      "priority_label": "Latest",
       "rank": 188
     },
     {
@@ -1691,8 +3436,8 @@
       "images": [],
       "arxiv_id": "2612.23444",
       "relevance_score": 78.7,
-      "freshness_score": 100.0,
-      "priority_score": 76.8,
+      "freshness_score": 94.0,
+      "priority_score": 75.5,
       "priority_label": "Relevant",
       "rank": 123
     },
@@ -1728,8 +3473,8 @@
       "images": [],
       "arxiv_id": "2612.23199",
       "relevance_score": 82.0,
-      "freshness_score": 100.0,
-      "priority_score": 77.8,
+      "freshness_score": 94.0,
+      "priority_score": 76.5,
       "priority_label": "Relevant",
       "rank": 44
     },
@@ -1764,8 +3509,8 @@
       "images": [],
       "arxiv_id": "2612.23186",
       "relevance_score": 82.0,
-      "freshness_score": 100.0,
-      "priority_score": 76.8,
+      "freshness_score": 94.0,
+      "priority_score": 75.5,
       "priority_label": "Relevant",
       "rank": 73
     },
@@ -1800,8 +3545,8 @@
       "images": [],
       "arxiv_id": "2612.24101",
       "relevance_score": 78.7,
-      "freshness_score": 100.0,
-      "priority_score": 76.8,
+      "freshness_score": 94.0,
+      "priority_score": 75.5,
       "priority_label": "Relevant",
       "rank": 100
     },
@@ -1837,8 +3582,8 @@
       "images": [],
       "arxiv_id": "2612.23081",
       "relevance_score": 73.8,
-      "freshness_score": 100.0,
-      "priority_score": 76.2,
+      "freshness_score": 94.0,
+      "priority_score": 74.8,
       "priority_label": "Relevant",
       "rank": 114
     },
@@ -1872,8 +3617,8 @@
       "images": [],
       "arxiv_id": "2612.23979",
       "relevance_score": 72.2,
-      "freshness_score": 100.0,
-      "priority_score": 75.7,
+      "freshness_score": 94.0,
+      "priority_score": 74.3,
       "priority_label": "Relevant",
       "rank": 126
     },
@@ -1907,8 +3652,8 @@
       "images": [],
       "arxiv_id": "2612.24176",
       "relevance_score": 65.6,
-      "freshness_score": 100.0,
-      "priority_score": 73.7,
+      "freshness_score": 94.0,
+      "priority_score": 72.4,
       "priority_label": "Relevant",
       "rank": 145
     },
@@ -1944,8 +3689,8 @@
       "images": [],
       "arxiv_id": "2612.23642",
       "relevance_score": 78.7,
-      "freshness_score": 100.0,
-      "priority_score": 75.8,
+      "freshness_score": 94.0,
+      "priority_score": 74.5,
       "priority_label": "Relevant",
       "rank": 101
     },
@@ -1978,9 +3723,9 @@
       "images": [],
       "arxiv_id": "2612.23542",
       "relevance_score": 59.0,
-      "freshness_score": 100.0,
-      "priority_score": 71.2,
-      "priority_label": "Relevant",
+      "freshness_score": 94.0,
+      "priority_score": 69.9,
+      "priority_label": "Latest",
       "rank": 189
     },
     {
@@ -2014,8 +3759,8 @@
       "images": [],
       "arxiv_id": "2612.23324",
       "relevance_score": 73.8,
-      "freshness_score": 100.0,
-      "priority_score": 77.2,
+      "freshness_score": 94.0,
+      "priority_score": 75.9,
       "priority_label": "Relevant",
       "rank": 66
     },
@@ -2048,8 +3793,8 @@
       "images": [],
       "arxiv_id": "2612.23887",
       "relevance_score": 65.6,
-      "freshness_score": 100.0,
-      "priority_score": 71.9,
+      "freshness_score": 94.0,
+      "priority_score": 70.5,
       "priority_label": "Relevant",
       "rank": 159
     },
@@ -2084,8 +3829,8 @@
       "images": [],
       "arxiv_id": "2612.23707",
       "relevance_score": 78.7,
-      "freshness_score": 100.0,
-      "priority_score": 75.8,
+      "freshness_score": 94.0,
+      "priority_score": 74.5,
       "priority_label": "Relevant",
       "rank": 102
     },
@@ -2122,8 +3867,8 @@
       "images": [],
       "arxiv_id": "2612.23724",
       "relevance_score": 59.0,
-      "freshness_score": 100.0,
-      "priority_score": 69.9,
+      "freshness_score": 94.0,
+      "priority_score": 68.6,
       "priority_label": "Latest",
       "rank": 180
     },
@@ -2158,8 +3903,8 @@
       "images": [],
       "arxiv_id": "2612.23862",
       "relevance_score": 65.6,
-      "freshness_score": 100.0,
-      "priority_score": 71.9,
+      "freshness_score": 94.0,
+      "priority_score": 70.5,
       "priority_label": "Relevant",
       "rank": 160
     },
@@ -2191,8 +3936,8 @@
       "images": [],
       "arxiv_id": "2612.24164",
       "relevance_score": 73.8,
-      "freshness_score": 100.0,
-      "priority_score": 76.2,
+      "freshness_score": 94.0,
+      "priority_score": 74.8,
       "priority_label": "Relevant",
       "rank": 86
     },
@@ -2226,8 +3971,8 @@
       "images": [],
       "arxiv_id": "2612.23479",
       "relevance_score": 65.6,
-      "freshness_score": 100.0,
-      "priority_score": 74.7,
+      "freshness_score": 94.0,
+      "priority_score": 73.4,
       "priority_label": "Relevant",
       "rank": 118
     },
@@ -2262,8 +4007,8 @@
       "images": [],
       "arxiv_id": "2612.22967",
       "relevance_score": 59.0,
-      "freshness_score": 100.0,
-      "priority_score": 69.9,
+      "freshness_score": 94.0,
+      "priority_score": 68.6,
       "priority_label": "Latest",
       "rank": 181
     },
@@ -2298,8 +4043,8 @@
       "images": [],
       "arxiv_id": "2612.22981",
       "relevance_score": 78.7,
-      "freshness_score": 100.0,
-      "priority_score": 79.3,
+      "freshness_score": 94.0,
+      "priority_score": 78.0,
       "priority_label": "Relevant",
       "rank": 55
     },
@@ -2335,8 +4080,8 @@
       "images": [],
       "arxiv_id": "2612.23765",
       "relevance_score": 82.0,
-      "freshness_score": 100.0,
-      "priority_score": 76.8,
+      "freshness_score": 94.0,
+      "priority_score": 75.5,
       "priority_label": "Relevant",
       "rank": 77
     },
@@ -2369,8 +4114,8 @@
       "images": [],
       "arxiv_id": "2612.24511",
       "relevance_score": 78.7,
-      "freshness_score": 100.0,
-      "priority_score": 75.8,
+      "freshness_score": 94.0,
+      "priority_score": 74.5,
       "priority_label": "Relevant",
       "rank": 107
     },
@@ -2404,8 +4149,8 @@
       "images": [],
       "arxiv_id": "2612.24446",
       "relevance_score": 73.8,
-      "freshness_score": 100.0,
-      "priority_score": 76.2,
+      "freshness_score": 94.0,
+      "priority_score": 74.8,
       "priority_label": "Relevant",
       "rank": 87
     },
@@ -2442,8 +4187,8 @@
       "images": [],
       "arxiv_id": "2612.24105",
       "relevance_score": 59.0,
-      "freshness_score": 100.0,
-      "priority_score": 69.9,
+      "freshness_score": 94.0,
+      "priority_score": 68.6,
       "priority_label": "Latest",
       "rank": 182
     },
@@ -2489,8 +4234,8 @@
       ],
       "doi": "10.1038/s42256-026-01344-3",
       "relevance_score": 70.5,
-      "freshness_score": 100.0,
-      "priority_score": 82.7,
+      "freshness_score": 94.0,
+      "priority_score": 81.4,
       "priority_label": "High relevance",
       "rank": 18
     },
@@ -2535,8 +4280,8 @@
       ],
       "doi": "10.1038/s42256-026-01350-5",
       "relevance_score": 73.8,
-      "freshness_score": 100.0,
-      "priority_score": 84.8,
+      "freshness_score": 94.0,
+      "priority_score": 83.4,
       "priority_label": "High relevance",
       "rank": 2
     },
@@ -2567,9 +4312,9 @@
       "images": [],
       "doi": "10.1038/s42256-026-01371-0",
       "relevance_score": 59.0,
-      "freshness_score": 100.0,
-      "priority_score": 80.6,
-      "priority_label": "High relevance",
+      "freshness_score": 94.0,
+      "priority_score": 79.3,
+      "priority_label": "Relevant",
       "rank": 68
     },
     {
@@ -2610,8 +4355,8 @@
       ],
       "doi": "10.1038/s42256-026-01355-0",
       "relevance_score": 73.8,
-      "freshness_score": 100.0,
-      "priority_score": 83.7,
+      "freshness_score": 94.0,
+      "priority_score": 82.4,
       "priority_label": "High relevance",
       "rank": 8
     },
@@ -2645,10 +4390,144 @@
         "https://assets.claude.com/138818d5275374a761717300d1a8613660cf2947.jpg?w=2560&q=70&fm=webp&fit=max"
       ],
       "relevance_score": 73.8,
-      "freshness_score": 100.0,
-      "priority_score": 82.0,
+      "freshness_score": 94.0,
+      "priority_score": 80.7,
       "priority_label": "High relevance",
       "rank": 19
+    },
+    {
+      "id": "1f494131016c2511c2de",
+      "title": "Advancing Model-Informed Drug Development through Artificial Intelligence and Causal Machine Learning: Towards a Continuously Updating Evidence Ecosystem.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43197175",
+      "source": "PubMed - Medical AI",
+      "source_id": "pubmed_medical_ai",
+      "source_class": "Biomedical Index",
+      "source_tier": 1,
+      "content_type": "Biomedical",
+      "publication_status": "Journal Article",
+      "date": "2026-12-16T00:00:00+00:00",
+      "category": "Trustworthy AI",
+      "categories": [
+        "Trustworthy AI"
+      ],
+      "tags": [
+        "Trustworthy AI",
+        "Medical",
+        "Reasoning",
+        "Privacy",
+        "Regulation"
+      ],
+      "excerpt": "Model-informed drug development (MIDD) represents a paradigm shift in contemporary drug development decision making, supporting dose selection, trial design, and informing benefit/risk. Since its recognition through various regulatory initiatives, MIDD has continued to evolve and, with the adoption of ICH M15, is becoming a globally harmonized framework for model-based decision-making.…",
+      "authors": [
+        "Ramon Hernandez Vecino",
+        "Thomas Klabunde",
+        "Ramandeep Kaur",
+        "Jean-Paul Collet",
+        "Mir Sohail Fazeli",
+        "Vanaja Kanamaluru",
+        "Raj Macha"
+      ],
+      "venue": "Therapeutic innovation & regulatory science",
+      "manual": false,
+      "related": [],
+      "images": [
+        "https://media.springernature.com/m685/springer-static/image/art%3A10.1007%2Fs43441-026-01090-z/MediaObjects/43441_2026_1090_Fig1_HTML.png",
+        "https://media.springernature.com/w215h120/springer-static/image/art%3A10.1007%2Fs10928-025-09995-2/MediaObjects/10928_2025_9995_Fig1_HTML.png",
+        "https://media.springernature.com/w215h120/springer-static/image/art%3A10.1208%2Fs12248-025-01075-0/MediaObjects/12248_2025_1075_Fig1_HTML.png",
+        "https://media.springernature.com/w215h120/springer-static/image/art%3Aplaceholder%2Fimages/placeholder-figure-springernature.png"
+      ],
+      "pmid": "43197175",
+      "doi": "10.1007/s43441-026-01090-z",
+      "relevance_score": 78.7,
+      "freshness_score": 94.0,
+      "priority_score": 83.1,
+      "priority_label": "High relevance",
+      "rank": 7
+    },
+    {
+      "id": "606910ebf3f2ecd07f0a",
+      "title": "The blind spot of artificial intelligence tooth segmentation: interproximal trueness of intraoral scan, cone-beam computed tomography and fused models across different crowding levels.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198880",
+      "source": "PubMed - Medical AI",
+      "source_id": "pubmed_medical_ai",
+      "source_class": "Biomedical Index",
+      "source_tier": 1,
+      "content_type": "Biomedical",
+      "publication_status": "Journal Article",
+      "date": "2026-12-16T00:00:00+00:00",
+      "category": "Medical Imaging",
+      "categories": [
+        "Medical Imaging"
+      ],
+      "tags": [
+        "Medical Imaging",
+        "Evaluation",
+        "Imaging"
+      ],
+      "excerpt": "To evaluate interproximal, outer and total crown trueness of artificial intelligence (AI) segmentation of intraoral scans (IOS), cone-beam computed tomography (CBCT) and fused IOS-CBCT data across mandibular anterior crowding levels. Individually scanned extracted mandibular teeth were mounted in 20 printed mandibular models at four crowding levels (planned Little's irregularity index:…",
+      "authors": [
+        "Jamal Salloum",
+        "Roland Kmeid",
+        "Joseph Bouserhal",
+        "Alain Tauk",
+        "Nabil Ghosn",
+        "Elie Khoury",
+        "Roula Akl",
+        "Adib Kassis"
+      ],
+      "venue": "Journal of dentistry",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "pmid": "43198880",
+      "doi": "10.1016/j.jdent.2026.107249",
+      "relevance_score": 82.0,
+      "freshness_score": 94.0,
+      "priority_score": 82.8,
+      "priority_label": "High relevance",
+      "rank": 10
+    },
+    {
+      "id": "369171edb1f3b28d4071",
+      "title": "An Interpretable Prediction Model for 1-Year Deep Vein Thrombosis Risk in Patients with Lung Cancer: A Two-Centre Study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198936",
+      "source": "PubMed - Medical AI",
+      "source_id": "pubmed_medical_ai",
+      "source_class": "Biomedical Index",
+      "source_tier": 1,
+      "content_type": "Biomedical",
+      "publication_status": "Journal Article",
+      "date": "2026-12-16T00:00:00+00:00",
+      "category": "Medical AI",
+      "categories": [
+        "Medical AI"
+      ],
+      "tags": [
+        "Medical AI",
+        "Evaluation",
+        "Medical"
+      ],
+      "excerpt": "Deep vein thrombosis (DVT) is common and leads to poor prognosis in lung cancer patients. Currently, the Khorana score for DVT risk evaluation has limitations, including low accuracy and not being lung cancer-specific. We aim to develop a robust predictive tool for early DVT prediction in lung cancer patients. Four hundred and seventy lung cancer patients were enrolled from two Chinese…",
+      "authors": [
+        "Xue Zhang",
+        "Xiaoli Liu",
+        "Yiran Diao",
+        "Jinze Zhang",
+        "Zhe Wang"
+      ],
+      "venue": "Seminars in thrombosis and hemostasis",
+      "manual": false,
+      "related": [],
+      "images": [
+        "https://www.thieme-connect.de/products/assets/desktop/img/thiemelogo-db985e5ef53f6cd8a707ed19b49085d1.webp"
+      ],
+      "pmid": "43198936",
+      "doi": "10.1055/a-3012-9403",
+      "relevance_score": 78.7,
+      "freshness_score": 94.0,
+      "priority_score": 81.8,
+      "priority_label": "High relevance",
+      "rank": 14
     },
     {
       "id": "171d7c3a02e278fdd9d7",
@@ -2689,8 +4568,8 @@
       "pmid": "43196608",
       "doi": "10.1002/ijgo.71465",
       "relevance_score": 78.7,
-      "freshness_score": 100.0,
-      "priority_score": 84.3,
+      "freshness_score": 94.0,
+      "priority_score": 83.0,
       "priority_label": "High relevance",
       "rank": 3
     },
@@ -2731,8 +4610,8 @@
       "pmid": "43196278",
       "doi": "10.1093/ehjacc/zuag149",
       "relevance_score": 78.7,
-      "freshness_score": 100.0,
-      "priority_score": 83.1,
+      "freshness_score": 94.0,
+      "priority_score": 81.8,
       "priority_label": "High relevance",
       "rank": 9
     },
@@ -2779,10 +4658,53 @@
       "pmid": "43193554",
       "doi": "10.1038/s41746-026-03470-z",
       "relevance_score": 73.8,
-      "freshness_score": 100.0,
-      "priority_score": 81.7,
+      "freshness_score": 94.0,
+      "priority_score": 80.3,
       "priority_label": "High relevance",
       "rank": 17
+    },
+    {
+      "id": "d7632c3554df3678289b",
+      "title": "Electronic Health Record-Based Prediction of Suicide-Related Events Using Loneliness Indicators in Older Adults: Retrospective Cohort Study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198018",
+      "source": "PubMed - Medical AI",
+      "source_id": "pubmed_medical_ai",
+      "source_class": "Biomedical Index",
+      "source_tier": 1,
+      "content_type": "Biomedical",
+      "publication_status": "Journal Article",
+      "date": "2026-12-16T00:00:00+00:00",
+      "category": "Medical AI",
+      "categories": [
+        "Medical AI"
+      ],
+      "tags": [
+        "Medical AI",
+        "LLM",
+        "Medical"
+      ],
+      "excerpt": "Suicide-related thoughts and behaviors are an important concern in later life, and health care encounters provide opportunities for earlier identification of individuals at elevated risk. Electronic health record (EHR)-based approaches to risk identification often rely on structured data and may not fully capture important social risk factors, including loneliness. This study aimed to…",
+      "authors": [
+        "İrem Kar",
+        "Sheida Habibi",
+        "Tricia Park",
+        "Jane Lowers",
+        "John R Blosnich",
+        "Gregg Alan Robbins-Welty",
+        "Abeed Sarker",
+        "Selen Bozkurt"
+      ],
+      "venue": "JMIR medical informatics",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "pmid": "43198018",
+      "doi": "10.2196/103503",
+      "relevance_score": 78.7,
+      "freshness_score": 94.0,
+      "priority_score": 81.8,
+      "priority_label": "High relevance",
+      "rank": 15
     },
     {
       "id": "d2e5d44cbcf5057dadac",
@@ -2822,8 +4744,8 @@
       "pmid": "43193678",
       "doi": "10.1007/s00204-026-04668-6",
       "relevance_score": 78.7,
-      "freshness_score": 100.0,
-      "priority_score": 83.1,
+      "freshness_score": 94.0,
+      "priority_score": 81.8,
       "priority_label": "High relevance",
       "rank": 10
     },
@@ -2873,10 +4795,89 @@
       "pmid": "43193649",
       "doi": "10.1038/s41588-026-02837-y",
       "relevance_score": 78.7,
-      "freshness_score": 100.0,
-      "priority_score": 83.1,
+      "freshness_score": 94.0,
+      "priority_score": 81.8,
       "priority_label": "High relevance",
       "rank": 11
+    },
+    {
+      "id": "71abd4047ea44271d3af",
+      "title": "Medication Recommender Systems for Personalized Prescribing: Systematic Review and Critical Appraisal.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43197718",
+      "source": "PubMed - Medical AI",
+      "source_id": "pubmed_medical_ai",
+      "source_class": "Biomedical Index",
+      "source_tier": 1,
+      "content_type": "Biomedical",
+      "publication_status": "Journal Article",
+      "date": "2026-12-16T00:00:00+00:00",
+      "category": "Trustworthy AI",
+      "categories": [
+        "Trustworthy AI"
+      ],
+      "tags": [
+        "Trustworthy AI",
+        "Medical"
+      ],
+      "excerpt": "Medication-related harm affect approximately 9% of patients globally, making safe prescribing a critical clinical challenge. Medication recommender systems (MRSs) have emerged as a promising tool to assist clinicians, yet their methodological quality and clinical readiness remain uncharacterized. This systematic review aimed to characterize methodological approaches of existing MRSs,…",
+      "authors": [
+        "Chao Zhao",
+        "Ameen Abu-Hanna",
+        "Iacopo Vagliano"
+      ],
+      "venue": "JMIR medical informatics",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "pmid": "43197718",
+      "doi": "10.2196/89794",
+      "relevance_score": 78.7,
+      "freshness_score": 94.0,
+      "priority_score": 82.9,
+      "priority_label": "High relevance",
+      "rank": 9
+    },
+    {
+      "id": "f41321771e0a8ade68a9",
+      "title": "Women's Attitudes, Associated Factors, and Preferences Toward the Application of Artificial Intelligence in Mammography-Based Breast Cancer Screening: Scoping Review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43197701",
+      "source": "PubMed - Medical AI",
+      "source_id": "pubmed_medical_ai",
+      "source_class": "Biomedical Index",
+      "source_tier": 1,
+      "content_type": "Biomedical",
+      "publication_status": "Journal Article",
+      "date": "2026-12-16T00:00:00+00:00",
+      "category": "Trustworthy AI",
+      "categories": [
+        "Trustworthy AI",
+        "Medical AI"
+      ],
+      "tags": [
+        "Trustworthy AI",
+        "Medical",
+        "Privacy"
+      ],
+      "excerpt": "Artificial intelligence (AI) holds considerable promise in breast cancer (BC) screening. A growing body of literature has examined women's attitudes toward AI-based mammography for BC screening, associated factors, and preferences. However, the evidence remains fragmented across studies, and the latest evidence has yet to be systematically retrieved and structurally synthesized. This…",
+      "authors": [
+        "Wei Yu",
+        "Fanrong Li",
+        "Feng-Juan Zhao",
+        "Xuan Jiang",
+        "YuQi Tian",
+        "Xue-Mei You"
+      ],
+      "venue": "Journal of medical Internet research",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "pmid": "43197701",
+      "doi": "10.2196/98304",
+      "relevance_score": 78.7,
+      "freshness_score": 94.0,
+      "priority_score": 81.8,
+      "priority_label": "High relevance",
+      "rank": 17
     },
     {
       "id": "3ef9b5c437a265c70f73",
@@ -2921,8 +4922,8 @@
       "pmid": "43196690",
       "doi": "10.1097/RCT.0000000000001958",
       "relevance_score": 82.0,
-      "freshness_score": 100.0,
-      "priority_score": 84.1,
+      "freshness_score": 94.0,
+      "priority_score": 82.8,
       "priority_label": "High relevance",
       "rank": 4
     },
@@ -2960,10 +4961,57 @@
       "pmid": "43196579",
       "doi": "10.1093/ehjacc/zuag153",
       "relevance_score": 73.8,
-      "freshness_score": 100.0,
-      "priority_score": 81.7,
+      "freshness_score": 94.0,
+      "priority_score": 80.3,
       "priority_label": "High relevance",
       "rank": 24
+    },
+    {
+      "id": "7dbf033a267e41ca2b69",
+      "title": "Development and Evaluation of a Privacy-Preserving Domain-Specific Large Language Model for Efficient Radiology Report Quality Control: Multicenter Study on Liver Magnetic Resonance Imaging Reports.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43197974",
+      "source": "PubMed - Medical AI",
+      "source_id": "pubmed_medical_ai",
+      "source_class": "Biomedical Index",
+      "source_tier": 1,
+      "content_type": "Biomedical",
+      "publication_status": "Journal Article",
+      "date": "2026-12-16T00:00:00+00:00",
+      "category": "Medical Imaging",
+      "categories": [
+        "Medical Imaging",
+        "Foundation Models"
+      ],
+      "tags": [
+        "Medical Imaging",
+        "LLM",
+        "Evaluation",
+        "Medical",
+        "Imaging",
+        "Privacy"
+      ],
+      "excerpt": "Although large language models (LLMs) show promise for radiology report quality control (QC), their performance and efficiency remain inadequate for routine clinical workflows. This study aimed to develop a privacy-preserving Radiology Report Quality Control LLM (RadQC-LLM) and evaluate its performance on multicenter real-world liver magnetic resonance imaging (MRI) report datasets…",
+      "authors": [
+        "Qingwen Yang",
+        "Jiahui Jiang",
+        "Quanliang La",
+        "Jia Li",
+        "Hui Xu",
+        "Yuelang Zhang",
+        "Haoran Sun",
+        "Hongjie Hu"
+      ],
+      "venue": "Journal of medical Internet research",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "pmid": "43197974",
+      "doi": "10.2196/94110",
+      "relevance_score": 82.0,
+      "freshness_score": 94.0,
+      "priority_score": 84.0,
+      "priority_label": "High relevance",
+      "rank": 3
     },
     {
       "id": "79605024bd462b201775",
@@ -3004,10 +5052,140 @@
       "pmid": "43194520",
       "doi": "10.1097/PEC.0000000000003776",
       "relevance_score": 73.8,
-      "freshness_score": 100.0,
-      "priority_score": 81.7,
+      "freshness_score": 94.0,
+      "priority_score": 80.3,
       "priority_label": "High relevance",
       "rank": 16
+    },
+    {
+      "id": "3570a25353e294dd6a37",
+      "title": "Scoping review to map the application of artificial intelligence in assessment and treatment of addiction.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43199086",
+      "source": "PubMed - Medical AI",
+      "source_id": "pubmed_medical_ai",
+      "source_class": "Biomedical Index",
+      "source_tier": 1,
+      "content_type": "Biomedical",
+      "publication_status": "Journal Article",
+      "date": "2026-12-16T00:00:00+00:00",
+      "category": "Medical Imaging",
+      "categories": [
+        "Medical Imaging",
+        "Medical AI"
+      ],
+      "tags": [
+        "Medical Imaging",
+        "Evaluation",
+        "Medical",
+        "Privacy",
+        "Regulation"
+      ],
+      "excerpt": "This scoping review aims to map and characterise the global literature on the use of artificial intelligence (AI) in addiction, including clinical, community, public-health and carceral settings. A scoping review was conducted following Arksey and O'Malley's framework and Joanna Briggs Institute guidance. Studies from PubMed, Embase and Scopus published between 2015 and 2025 were…",
+      "authors": [
+        "Des Crowley",
+        "Nandakumar Ravichandran",
+        "Bernard Kenny",
+        "Marie-Claire Van Hout",
+        "Walter Cullen"
+      ],
+      "venue": "BMJ open",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "pmid": "43199086",
+      "doi": "10.1136/bmjopen-2026-121915",
+      "relevance_score": 82.0,
+      "freshness_score": 94.0,
+      "priority_score": 84.1,
+      "priority_label": "High relevance",
+      "rank": 2
+    },
+    {
+      "id": "d39b0c7faf66b21f8d07",
+      "title": "The application of Artificial Neural Networks in Anaesthesia: A Systematic Review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198700",
+      "source": "PubMed - Medical AI",
+      "source_id": "pubmed_medical_ai",
+      "source_class": "Biomedical Index",
+      "source_tier": 1,
+      "content_type": "Biomedical",
+      "publication_status": "Journal Article",
+      "date": "2026-12-16T00:00:00+00:00",
+      "category": "Trustworthy AI",
+      "categories": [
+        "Trustworthy AI",
+        "Medical AI",
+        "AI Policy & Governance"
+      ],
+      "tags": [
+        "Trustworthy AI",
+        "Safety",
+        "Medical"
+      ],
+      "excerpt": "Artificial neural networks (ANNs) have increasingly been explored in the context of anesthetic intraoperative applications. In their design to discern complex, nonlinear patterns, they maintain the potential of refining patient monitoring, procedural decision making, and prognostication. The purpose of this systematic review was to determine the use cases, performance, functional…",
+      "authors": [
+        "Tayser Zoubi",
+        "Samuel J White",
+        "Shubham Tiwari",
+        "Emilie Zhou",
+        "Sandra Popovich",
+        "Venkatesan Thiruvenkatarajan"
+      ],
+      "venue": "Anaesthesia, critical care & pain medicine",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "pmid": "43198700",
+      "doi": "10.1016/j.accpm.2026.102030",
+      "relevance_score": 78.7,
+      "freshness_score": 94.0,
+      "priority_score": 82.9,
+      "priority_label": "High relevance",
+      "rank": 20
+    },
+    {
+      "id": "3064b0d80b0d39f69d07",
+      "title": "Predicting High Symptom Burden at Discharge After Esophagectomy Using Interpretable Machine Learning: Multicenter Development and Internal-External Validation Study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198021",
+      "source": "PubMed - Medical AI",
+      "source_id": "pubmed_medical_ai",
+      "source_class": "Biomedical Index",
+      "source_tier": 1,
+      "content_type": "Biomedical",
+      "publication_status": "Journal Article",
+      "date": "2026-12-16T00:00:00+00:00",
+      "category": "Medical AI",
+      "categories": [
+        "Medical AI",
+        "Trustworthy AI"
+      ],
+      "tags": [
+        "Medical AI",
+        "Evaluation",
+        "Medical"
+      ],
+      "excerpt": "The transition from hospital to home following esophagectomy is a high-risk period characterized by complex, multidimensional symptom distress. We developed and validated an interpretable machine learning framework to predict high symptom burden at the point of discharge. Drawing from the multicenter Be Resilient to Oesophageal Cancer (BROC) study (n=1043), we used perioperative…",
+      "authors": [
+        "Shaoxue Li",
+        "Zhengyun Wei",
+        "Yuen-Shan Ho",
+        "Naomi Takemura",
+        "Janelle Yorke",
+        "Jiaying Li",
+        "Shuwen Li",
+        "Zengjie Ye"
+      ],
+      "venue": "JMIR medical informatics",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "pmid": "43198021",
+      "doi": "10.2196/98203",
+      "relevance_score": 78.7,
+      "freshness_score": 94.0,
+      "priority_score": 83.0,
+      "priority_label": "High relevance",
+      "rank": 8
     },
     {
       "id": "44006faba9504a5c031e",
@@ -3044,8 +5222,8 @@
       "pmid": "43195541",
       "doi": "10.1183/20734735.0121-2026",
       "relevance_score": 82.0,
-      "freshness_score": 100.0,
-      "priority_score": 84.1,
+      "freshness_score": 94.0,
+      "priority_score": 82.8,
       "priority_label": "High relevance",
       "rank": 5
     },
@@ -3084,8 +5262,8 @@
       "pmid": "43195501",
       "doi": "10.1183/20734735.0050-2026",
       "relevance_score": 82.0,
-      "freshness_score": 100.0,
-      "priority_score": 84.1,
+      "freshness_score": 94.0,
+      "priority_score": 82.8,
       "priority_label": "High relevance",
       "rank": 6
     },
@@ -3375,6 +5553,40 @@
       "priority_score": 80.7,
       "priority_label": "High relevance",
       "rank": 25
+    },
+    {
+      "id": "a1bd67d3452098ef5127",
+      "title": "A more helpful creative agent in Google Flow",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
+      "source": "Google AI",
+      "source_id": "google_ai_blog",
+      "source_class": "Frontier Lab",
+      "source_tier": 1,
+      "content_type": "Official",
+      "publication_status": "Official",
+      "date": "2026-12-15T18:00:00+00:00",
+      "category": "General AI",
+      "categories": [
+        "General AI"
+      ],
+      "tags": [
+        "General AI"
+      ],
+      "excerpt": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+      "authors": [
+        "Anika Ahluwalia"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [
+        "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_.max-600x600.format-webp.webp"
+      ],
+      "relevance_score": 47.6,
+      "freshness_score": 94.0,
+      "priority_score": 72.8,
+      "priority_label": "Relevant",
+      "rank": 199
     },
     {
       "id": "a97f5886210b87424268",
@@ -7458,8 +9670,8 @@
       ],
       "arxiv_id": "2612.18201",
       "relevance_score": 78.7,
-      "freshness_score": 94.0,
-      "priority_score": 76.3,
+      "freshness_score": 86.0,
+      "priority_score": 74.5,
       "priority_label": "Relevant",
       "rank": 34
     },
@@ -7497,8 +9709,8 @@
       ],
       "arxiv_id": "2612.17739",
       "relevance_score": 78.7,
-      "freshness_score": 94.0,
-      "priority_score": 76.3,
+      "freshness_score": 86.0,
+      "priority_score": 74.5,
       "priority_label": "Relevant",
       "rank": 35
     },
@@ -7534,8 +9746,8 @@
       "images": [],
       "arxiv_id": "2612.17965",
       "relevance_score": 82.0,
-      "freshness_score": 94.0,
-      "priority_score": 75.5,
+      "freshness_score": 86.0,
+      "priority_score": 73.7,
       "priority_label": "Relevant",
       "rank": 47
     },
@@ -7568,8 +9780,8 @@
       "images": [],
       "arxiv_id": "2612.17680",
       "relevance_score": 82.0,
-      "freshness_score": 94.0,
-      "priority_score": 75.5,
+      "freshness_score": 86.0,
+      "priority_score": 73.7,
       "priority_label": "Relevant",
       "rank": 48
     },
@@ -7608,8 +9820,8 @@
       "images": [],
       "arxiv_id": "2612.18021",
       "relevance_score": 82.0,
-      "freshness_score": 94.0,
-      "priority_score": 75.5,
+      "freshness_score": 86.0,
+      "priority_score": 73.7,
       "priority_label": "Relevant",
       "rank": 49
     },
@@ -7643,8 +9855,8 @@
       "images": [],
       "arxiv_id": "2612.18634",
       "relevance_score": 82.0,
-      "freshness_score": 94.0,
-      "priority_score": 75.5,
+      "freshness_score": 86.0,
+      "priority_score": 73.7,
       "priority_label": "Relevant",
       "rank": 50
     },
@@ -7682,8 +9894,8 @@
       "images": [],
       "arxiv_id": "2612.18503",
       "relevance_score": 78.7,
-      "freshness_score": 94.0,
-      "priority_score": 74.5,
+      "freshness_score": 86.0,
+      "priority_score": 72.7,
       "priority_label": "Relevant",
       "rank": 77
     },
@@ -7716,8 +9928,8 @@
       "images": [],
       "arxiv_id": "2612.18383",
       "relevance_score": 65.6,
-      "freshness_score": 94.0,
-      "priority_score": 72.4,
+      "freshness_score": 86.0,
+      "priority_score": 70.6,
       "priority_label": "Relevant",
       "rank": 130
     },
@@ -7754,8 +9966,8 @@
       ],
       "arxiv_id": "2612.18127",
       "relevance_score": 82.0,
-      "freshness_score": 94.0,
-      "priority_score": 76.5,
+      "freshness_score": 86.0,
+      "priority_score": 74.8,
       "priority_label": "Relevant",
       "rank": 30
     },
@@ -7790,8 +10002,8 @@
       "images": [],
       "arxiv_id": "2612.17996",
       "relevance_score": 78.7,
-      "freshness_score": 94.0,
-      "priority_score": 75.5,
+      "freshness_score": 86.0,
+      "priority_score": 73.8,
       "priority_label": "Relevant",
       "rank": 51
     },
@@ -7826,8 +10038,8 @@
       "images": [],
       "arxiv_id": "2612.17503",
       "relevance_score": 82.0,
-      "freshness_score": 94.0,
-      "priority_score": 75.5,
+      "freshness_score": 86.0,
+      "priority_score": 73.7,
       "priority_label": "Relevant",
       "rank": 52
     },
@@ -7860,8 +10072,8 @@
       "images": [],
       "arxiv_id": "2612.18405",
       "relevance_score": 78.7,
-      "freshness_score": 94.0,
-      "priority_score": 74.5,
+      "freshness_score": 86.0,
+      "priority_score": 72.7,
       "priority_label": "Relevant",
       "rank": 78
     },
@@ -7895,8 +10107,8 @@
       "images": [],
       "arxiv_id": "2612.17922",
       "relevance_score": 78.7,
-      "freshness_score": 94.0,
-      "priority_score": 74.5,
+      "freshness_score": 86.0,
+      "priority_score": 72.7,
       "priority_label": "Relevant",
       "rank": 79
     },
@@ -7930,8 +10142,8 @@
       "images": [],
       "arxiv_id": "2612.17486",
       "relevance_score": 78.7,
-      "freshness_score": 94.0,
-      "priority_score": 74.5,
+      "freshness_score": 86.0,
+      "priority_score": 72.7,
       "priority_label": "Relevant",
       "rank": 80
     },
@@ -7964,8 +10176,8 @@
       "images": [],
       "arxiv_id": "2612.18815",
       "relevance_score": 78.7,
-      "freshness_score": 94.0,
-      "priority_score": 76.3,
+      "freshness_score": 86.0,
+      "priority_score": 74.5,
       "priority_label": "Relevant",
       "rank": 100
     },
@@ -7998,8 +10210,8 @@
       "images": [],
       "arxiv_id": "2612.18079",
       "relevance_score": 65.6,
-      "freshness_score": 94.0,
-      "priority_score": 72.4,
+      "freshness_score": 86.0,
+      "priority_score": 70.6,
       "priority_label": "Relevant",
       "rank": 131
     },
@@ -8033,8 +10245,8 @@
       "images": [],
       "arxiv_id": "2612.17958",
       "relevance_score": 70.5,
-      "freshness_score": 94.0,
-      "priority_score": 73.8,
+      "freshness_score": 86.0,
+      "priority_score": 72.1,
       "priority_label": "Relevant",
       "rank": 134
     },
@@ -8070,8 +10282,8 @@
       "images": [],
       "arxiv_id": "2612.17933",
       "relevance_score": 72.2,
-      "freshness_score": 94.0,
-      "priority_score": 72.5,
+      "freshness_score": 86.0,
+      "priority_score": 70.8,
       "priority_label": "Relevant",
       "rank": 146
     },
@@ -8107,8 +10319,8 @@
       "images": [],
       "arxiv_id": "2612.17465",
       "relevance_score": 59.0,
-      "freshness_score": 94.0,
-      "priority_score": 68.6,
+      "freshness_score": 86.0,
+      "priority_score": 66.8,
       "priority_label": "Latest",
       "rank": 180
     },
@@ -8141,8 +10353,8 @@
       "images": [],
       "arxiv_id": "2612.17735",
       "relevance_score": 82.0,
-      "freshness_score": 94.0,
-      "priority_score": 75.5,
+      "freshness_score": 86.0,
+      "priority_score": 73.7,
       "priority_label": "Relevant",
       "rank": 53
     },
@@ -8179,8 +10391,8 @@
       "images": [],
       "arxiv_id": "2612.17833",
       "relevance_score": 82.0,
-      "freshness_score": 94.0,
-      "priority_score": 75.5,
+      "freshness_score": 86.0,
+      "priority_score": 73.7,
       "priority_label": "Relevant",
       "rank": 54
     },
@@ -8216,8 +10428,8 @@
       "images": [],
       "arxiv_id": "2612.17881",
       "relevance_score": 82.0,
-      "freshness_score": 94.0,
-      "priority_score": 75.5,
+      "freshness_score": 86.0,
+      "priority_score": 73.7,
       "priority_label": "Relevant",
       "rank": 55
     },
@@ -8250,8 +10462,8 @@
       "images": [],
       "arxiv_id": "2612.18829",
       "relevance_score": 82.0,
-      "freshness_score": 94.0,
-      "priority_score": 75.5,
+      "freshness_score": 86.0,
+      "priority_score": 73.7,
       "priority_label": "Relevant",
       "rank": 56
     },
@@ -8286,8 +10498,8 @@
       "images": [],
       "arxiv_id": "2612.17741",
       "relevance_score": 73.8,
-      "freshness_score": 94.0,
-      "priority_score": 75.9,
+      "freshness_score": 86.0,
+      "priority_score": 74.1,
       "priority_label": "Relevant",
       "rank": 75
     },
@@ -8322,8 +10534,8 @@
       "images": [],
       "arxiv_id": "2612.17917",
       "relevance_score": 78.7,
-      "freshness_score": 94.0,
-      "priority_score": 74.5,
+      "freshness_score": 86.0,
+      "priority_score": 72.7,
       "priority_label": "Relevant",
       "rank": 81
     },
@@ -8357,8 +10569,8 @@
       "images": [],
       "arxiv_id": "2612.18003",
       "relevance_score": 78.7,
-      "freshness_score": 94.0,
-      "priority_score": 74.5,
+      "freshness_score": 86.0,
+      "priority_score": 72.7,
       "priority_label": "Relevant",
       "rank": 82
     },
@@ -8391,8 +10603,8 @@
       "images": [],
       "arxiv_id": "2612.19027",
       "relevance_score": 78.7,
-      "freshness_score": 94.0,
-      "priority_score": 74.5,
+      "freshness_score": 86.0,
+      "priority_score": 72.7,
       "priority_label": "Relevant",
       "rank": 83
     },
@@ -8425,8 +10637,8 @@
       "images": [],
       "arxiv_id": "2612.17667",
       "relevance_score": 65.6,
-      "freshness_score": 94.0,
-      "priority_score": 73.4,
+      "freshness_score": 86.0,
+      "priority_score": 71.7,
       "priority_label": "Relevant",
       "rank": 116
     },
@@ -8462,8 +10674,8 @@
       "images": [],
       "arxiv_id": "2612.17870",
       "relevance_score": 65.6,
-      "freshness_score": 94.0,
-      "priority_score": 72.4,
+      "freshness_score": 86.0,
+      "priority_score": 70.6,
       "priority_label": "Relevant",
       "rank": 132
     },
@@ -8499,9 +10711,9 @@
       "images": [],
       "arxiv_id": "2612.18029",
       "relevance_score": 65.6,
-      "freshness_score": 94.0,
-      "priority_score": 71.6,
-      "priority_label": "Relevant",
+      "freshness_score": 86.0,
+      "priority_score": 69.8,
+      "priority_label": "Latest",
       "rank": 142
     },
     {
@@ -8537,8 +10749,8 @@
       "images": [],
       "arxiv_id": "2612.18432",
       "relevance_score": 72.2,
-      "freshness_score": 94.0,
-      "priority_score": 72.5,
+      "freshness_score": 86.0,
+      "priority_score": 70.8,
       "priority_label": "Relevant",
       "rank": 147
     },
@@ -8573,9 +10785,9 @@
       "images": [],
       "arxiv_id": "2612.17983",
       "relevance_score": 65.6,
-      "freshness_score": 94.0,
-      "priority_score": 70.5,
-      "priority_label": "Relevant",
+      "freshness_score": 86.0,
+      "priority_score": 68.8,
+      "priority_label": "Latest",
       "rank": 168
     },
     {
@@ -8607,8 +10819,8 @@
       "images": [],
       "arxiv_id": "2612.18158",
       "relevance_score": 73.8,
-      "freshness_score": 94.0,
-      "priority_score": 74.8,
+      "freshness_score": 86.0,
+      "priority_score": 73.1,
       "priority_label": "Relevant",
       "rank": 71
     },
@@ -8640,8 +10852,8 @@
       "images": [],
       "arxiv_id": "2612.18374",
       "relevance_score": 78.7,
-      "freshness_score": 94.0,
-      "priority_score": 74.5,
+      "freshness_score": 86.0,
+      "priority_score": 72.7,
       "priority_label": "Relevant",
       "rank": 84
     },
@@ -8674,8 +10886,8 @@
       "images": [],
       "arxiv_id": "2612.17805",
       "relevance_score": 78.7,
-      "freshness_score": 94.0,
-      "priority_score": 74.5,
+      "freshness_score": 86.0,
+      "priority_score": 72.7,
       "priority_label": "Relevant",
       "rank": 85
     },
@@ -8711,9 +10923,9 @@
       "images": [],
       "arxiv_id": "2612.18055",
       "relevance_score": 65.6,
-      "freshness_score": 94.0,
-      "priority_score": 70.5,
-      "priority_label": "Relevant",
+      "freshness_score": 86.0,
+      "priority_score": 68.8,
+      "priority_label": "Latest",
       "rank": 161
     },
     {
@@ -8746,9 +10958,9 @@
       "images": [],
       "arxiv_id": "2612.18876",
       "relevance_score": 65.6,
-      "freshness_score": 94.0,
-      "priority_score": 70.5,
-      "priority_label": "Relevant",
+      "freshness_score": 86.0,
+      "priority_score": 68.8,
+      "priority_label": "Latest",
       "rank": 162
     },
     {
@@ -8780,8 +10992,8 @@
       "images": [],
       "arxiv_id": "2612.17649",
       "relevance_score": 78.7,
-      "freshness_score": 94.0,
-      "priority_score": 74.5,
+      "freshness_score": 86.0,
+      "priority_score": 72.7,
       "priority_label": "Relevant",
       "rank": 86
     },
@@ -8816,8 +11028,8 @@
       "images": [],
       "arxiv_id": "2612.17477",
       "relevance_score": 72.2,
-      "freshness_score": 94.0,
-      "priority_score": 72.5,
+      "freshness_score": 86.0,
+      "priority_score": 70.8,
       "priority_label": "Relevant",
       "rank": 148
     },
@@ -8852,8 +11064,8 @@
       "images": [],
       "arxiv_id": "2612.18323",
       "relevance_score": 59.0,
-      "freshness_score": 94.0,
-      "priority_score": 68.6,
+      "freshness_score": 86.0,
+      "priority_score": 66.8,
       "priority_label": "Latest",
       "rank": 196
     },
@@ -8887,8 +11099,8 @@
       "images": [],
       "arxiv_id": "2612.17522",
       "relevance_score": 73.8,
-      "freshness_score": 94.0,
-      "priority_score": 74.1,
+      "freshness_score": 86.0,
+      "priority_score": 72.3,
       "priority_label": "Relevant",
       "rank": 96
     },
@@ -8923,8 +11135,8 @@
       "images": [],
       "arxiv_id": "2612.18148",
       "relevance_score": 59.0,
-      "freshness_score": 94.0,
-      "priority_score": 69.6,
+      "freshness_score": 86.0,
+      "priority_score": 67.9,
       "priority_label": "Latest",
       "rank": 181
     },
@@ -8959,8 +11171,8 @@
       "images": [],
       "arxiv_id": "2612.18309",
       "relevance_score": 82.0,
-      "freshness_score": 94.0,
-      "priority_score": 75.5,
+      "freshness_score": 86.0,
+      "priority_score": 73.7,
       "priority_label": "Relevant",
       "rank": 57
     },
@@ -8998,8 +11210,8 @@
       "images": [],
       "arxiv_id": "2612.18150",
       "relevance_score": 82.0,
-      "freshness_score": 94.0,
-      "priority_score": 75.5,
+      "freshness_score": 86.0,
+      "priority_score": 73.7,
       "priority_label": "Relevant",
       "rank": 58
     },
@@ -9035,8 +11247,8 @@
       "images": [],
       "arxiv_id": "2612.18662",
       "relevance_score": 82.0,
-      "freshness_score": 94.0,
-      "priority_score": 75.5,
+      "freshness_score": 86.0,
+      "priority_score": 73.7,
       "priority_label": "Relevant",
       "rank": 59
     },
@@ -9073,8 +11285,8 @@
       "images": [],
       "arxiv_id": "2612.18284",
       "relevance_score": 73.8,
-      "freshness_score": 94.0,
-      "priority_score": 74.8,
+      "freshness_score": 86.0,
+      "priority_score": 73.1,
       "priority_label": "Relevant",
       "rank": 72
     },
@@ -9109,8 +11321,8 @@
       "images": [],
       "arxiv_id": "2612.17474",
       "relevance_score": 78.7,
-      "freshness_score": 94.0,
-      "priority_score": 74.5,
+      "freshness_score": 86.0,
+      "priority_score": 72.7,
       "priority_label": "Relevant",
       "rank": 87
     },
@@ -9144,8 +11356,8 @@
       "images": [],
       "arxiv_id": "2612.18022",
       "relevance_score": 78.7,
-      "freshness_score": 94.0,
-      "priority_score": 76.3,
+      "freshness_score": 86.0,
+      "priority_score": 74.5,
       "priority_label": "Relevant",
       "rank": 93
     },
@@ -9178,8 +11390,8 @@
       "images": [],
       "arxiv_id": "2612.17541",
       "relevance_score": 65.6,
-      "freshness_score": 94.0,
-      "priority_score": 73.4,
+      "freshness_score": 86.0,
+      "priority_score": 71.7,
       "priority_label": "Relevant",
       "rank": 106
     },
@@ -9218,8 +11430,8 @@
       ],
       "arxiv_id": "2612.17476",
       "relevance_score": 73.8,
-      "freshness_score": 94.0,
-      "priority_score": 77.4,
+      "freshness_score": 86.0,
+      "priority_score": 75.7,
       "priority_label": "Relevant",
       "rank": 25
     },
@@ -9257,8 +11469,8 @@
       ],
       "arxiv_id": "2612.18376",
       "relevance_score": 82.0,
-      "freshness_score": 94.0,
-      "priority_score": 77.3,
+      "freshness_score": 86.0,
+      "priority_score": 75.5,
       "priority_label": "Relevant",
       "rank": 27
     },
@@ -9294,8 +11506,8 @@
       "images": [],
       "arxiv_id": "2612.17502",
       "relevance_score": 82.0,
-      "freshness_score": 94.0,
-      "priority_score": 75.5,
+      "freshness_score": 86.0,
+      "priority_score": 73.7,
       "priority_label": "Relevant",
       "rank": 60
     },
@@ -9332,8 +11544,8 @@
       "images": [],
       "arxiv_id": "2612.17696",
       "relevance_score": 73.8,
-      "freshness_score": 94.0,
-      "priority_score": 74.8,
+      "freshness_score": 86.0,
+      "priority_score": 73.1,
       "priority_label": "Relevant",
       "rank": 73
     },
@@ -9367,8 +11579,8 @@
       "images": [],
       "arxiv_id": "2612.18963",
       "relevance_score": 73.8,
-      "freshness_score": 94.0,
-      "priority_score": 74.8,
+      "freshness_score": 86.0,
+      "priority_score": 73.1,
       "priority_label": "Relevant",
       "rank": 74
     },
@@ -9400,8 +11612,8 @@
       "images": [],
       "arxiv_id": "2612.17774",
       "relevance_score": 73.8,
-      "freshness_score": 94.0,
-      "priority_score": 74.1,
+      "freshness_score": 86.0,
+      "priority_score": 72.3,
       "priority_label": "Relevant",
       "rank": 97
     },
@@ -9436,8 +11648,8 @@
       "images": [],
       "arxiv_id": "2612.18360",
       "relevance_score": 82.0,
-      "freshness_score": 94.0,
-      "priority_score": 75.5,
+      "freshness_score": 86.0,
+      "priority_score": 73.7,
       "priority_label": "Relevant",
       "rank": 61
     },
@@ -9471,8 +11683,8 @@
       "images": [],
       "arxiv_id": "2612.18170",
       "relevance_score": 82.0,
-      "freshness_score": 94.0,
-      "priority_score": 75.5,
+      "freshness_score": 86.0,
+      "priority_score": 73.7,
       "priority_label": "Relevant",
       "rank": 62
     },
@@ -9505,9 +11717,9 @@
       "images": [],
       "arxiv_id": "2612.17854",
       "relevance_score": 59.0,
-      "freshness_score": 94.0,
-      "priority_score": 71.7,
-      "priority_label": "Relevant",
+      "freshness_score": 86.0,
+      "priority_score": 69.9,
+      "priority_label": "Latest",
       "rank": 167
     },
     {
@@ -9543,8 +11755,8 @@
       "images": [],
       "arxiv_id": "2612.18153",
       "relevance_score": 78.7,
-      "freshness_score": 94.0,
-      "priority_score": 74.5,
+      "freshness_score": 86.0,
+      "priority_score": 72.7,
       "priority_label": "Relevant",
       "rank": 88
     },
@@ -9579,8 +11791,8 @@
       "images": [],
       "arxiv_id": "2612.17707",
       "relevance_score": 72.2,
-      "freshness_score": 94.0,
-      "priority_score": 74.3,
+      "freshness_score": 86.0,
+      "priority_score": 72.6,
       "priority_label": "Relevant",
       "rank": 115
     },
@@ -9620,8 +11832,8 @@
       ],
       "arxiv_id": "2612.17921",
       "relevance_score": 82.0,
-      "freshness_score": 94.0,
-      "priority_score": 78.3,
+      "freshness_score": 86.0,
+      "priority_score": 76.6,
       "priority_label": "Relevant",
       "rank": 21
     },
@@ -9663,8 +11875,8 @@
       ],
       "arxiv_id": "2612.17756",
       "relevance_score": 82.0,
-      "freshness_score": 94.0,
-      "priority_score": 78.3,
+      "freshness_score": 86.0,
+      "priority_score": 76.6,
       "priority_label": "Relevant",
       "rank": 22
     },
@@ -9698,8 +11910,8 @@
       "images": [],
       "arxiv_id": "2612.18860",
       "relevance_score": 82.0,
-      "freshness_score": 94.0,
-      "priority_score": 75.5,
+      "freshness_score": 86.0,
+      "priority_score": 73.7,
       "priority_label": "Relevant",
       "rank": 63
     },
@@ -9738,8 +11950,8 @@
       ],
       "arxiv_id": "2612.18253",
       "relevance_score": 78.7,
-      "freshness_score": 94.0,
-      "priority_score": 76.3,
+      "freshness_score": 86.0,
+      "priority_score": 74.5,
       "priority_label": "Relevant",
       "rank": 36
     },
@@ -9768,8 +11980,8 @@
       "related": [],
       "images": [],
       "relevance_score": 65.6,
-      "freshness_score": 94.0,
-      "priority_score": 78.2,
+      "freshness_score": 86.0,
+      "priority_score": 76.5,
       "priority_label": "Relevant",
       "rank": 101
     },
@@ -9807,8 +12019,8 @@
       "pmid": "43182719",
       "doi": "10.23749/mdl.2026.20221",
       "relevance_score": 78.7,
-      "freshness_score": 94.0,
-      "priority_score": 81.8,
+      "freshness_score": 86.0,
+      "priority_score": 80.1,
       "priority_label": "High relevance",
       "rank": 5
     },
@@ -9849,8 +12061,8 @@
       "pmid": "43182273",
       "doi": "10.1016/j.ynirp.2026.100441",
       "relevance_score": 82.0,
-      "freshness_score": 94.0,
-      "priority_score": 82.8,
+      "freshness_score": 86.0,
+      "priority_score": 81.0,
       "priority_label": "High relevance",
       "rank": 3
     },
@@ -14573,8 +16785,8 @@
         "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-AlgoPilot-01-press.jpg?itok=1ZQNmnB0"
       ],
       "relevance_score": 73.8,
-      "freshness_score": 86.0,
-      "priority_score": 75.5,
+      "freshness_score": 72.0,
+      "priority_score": 72.4,
       "priority_label": "Relevant",
       "rank": 36
     },
@@ -14611,8 +16823,8 @@
       ],
       "arxiv_id": "2204.02844",
       "relevance_score": 78.7,
-      "freshness_score": 86.0,
-      "priority_score": 75.6,
+      "freshness_score": 72.0,
+      "priority_score": 72.5,
       "priority_label": "Relevant",
       "rank": 32
     },
@@ -14648,8 +16860,8 @@
       "images": [],
       "arxiv_id": "2612.14462",
       "relevance_score": 78.7,
-      "freshness_score": 86.0,
-      "priority_score": 74.0,
+      "freshness_score": 72.0,
+      "priority_score": 70.9,
       "priority_label": "Relevant",
       "rank": 68
     },
@@ -14686,9 +16898,9 @@
       "images": [],
       "arxiv_id": "2612.14342",
       "relevance_score": 65.6,
-      "freshness_score": 86.0,
-      "priority_score": 70.6,
-      "priority_label": "Relevant",
+      "freshness_score": 72.0,
+      "priority_score": 67.5,
+      "priority_label": "Latest",
       "rank": 138
     },
     {
@@ -14721,8 +16933,8 @@
       "images": [],
       "arxiv_id": "2612.14232",
       "relevance_score": 59.0,
-      "freshness_score": 86.0,
-      "priority_score": 69.9,
+      "freshness_score": 72.0,
+      "priority_score": 66.9,
       "priority_label": "Latest",
       "rank": 151
     },
@@ -14764,8 +16976,8 @@
       ],
       "arxiv_id": "2612.14725",
       "relevance_score": 78.7,
-      "freshness_score": 86.0,
-      "priority_score": 75.6,
+      "freshness_score": 72.0,
+      "priority_score": 72.5,
       "priority_label": "Relevant",
       "rank": 33
     },
@@ -14800,8 +17012,8 @@
       "images": [],
       "arxiv_id": "2612.14041",
       "relevance_score": 82.0,
-      "freshness_score": 86.0,
-      "priority_score": 75.1,
+      "freshness_score": 72.0,
+      "priority_score": 72.1,
       "priority_label": "Relevant",
       "rank": 40
     },
@@ -14834,8 +17046,8 @@
       "images": [],
       "arxiv_id": "2612.13924",
       "relevance_score": 73.8,
-      "freshness_score": 86.0,
-      "priority_score": 73.7,
+      "freshness_score": 72.0,
+      "priority_score": 70.6,
       "priority_label": "Relevant",
       "rank": 73
     },
@@ -14870,9 +17082,9 @@
       "images": [],
       "arxiv_id": "2612.14417",
       "relevance_score": 73.8,
-      "freshness_score": 86.0,
-      "priority_score": 73.1,
-      "priority_label": "Relevant",
+      "freshness_score": 72.0,
+      "priority_score": 70.0,
+      "priority_label": "Latest",
       "rank": 86
     },
     {
@@ -14903,9 +17115,9 @@
       "images": [],
       "arxiv_id": "2612.14569",
       "relevance_score": 78.7,
-      "freshness_score": 86.0,
-      "priority_score": 72.7,
-      "priority_label": "Relevant",
+      "freshness_score": 72.0,
+      "priority_score": 69.6,
+      "priority_label": "Latest",
       "rank": 89
     },
     {
@@ -14938,9 +17150,9 @@
       "images": [],
       "arxiv_id": "2612.14004",
       "relevance_score": 65.6,
-      "freshness_score": 86.0,
-      "priority_score": 70.6,
-      "priority_label": "Relevant",
+      "freshness_score": 72.0,
+      "priority_score": 67.5,
+      "priority_label": "Latest",
       "rank": 139
     },
     {
@@ -14974,9 +17186,9 @@
       "images": [],
       "arxiv_id": "2612.15129",
       "relevance_score": 72.2,
-      "freshness_score": 86.0,
-      "priority_score": 70.8,
-      "priority_label": "Relevant",
+      "freshness_score": 72.0,
+      "priority_score": 67.7,
+      "priority_label": "Latest",
       "rank": 160
     },
     {
@@ -15008,8 +17220,8 @@
       "images": [],
       "arxiv_id": "2612.15261",
       "relevance_score": 82.0,
-      "freshness_score": 86.0,
-      "priority_score": 74.9,
+      "freshness_score": 72.0,
+      "priority_score": 71.8,
       "priority_label": "Relevant",
       "rank": 44
     },
@@ -15045,8 +17257,8 @@
       "images": [],
       "arxiv_id": "2612.14519",
       "relevance_score": 78.7,
-      "freshness_score": 86.0,
-      "priority_score": 74.5,
+      "freshness_score": 72.0,
+      "priority_score": 71.5,
       "priority_label": "Relevant",
       "rank": 50
     },
@@ -15079,8 +17291,8 @@
       "images": [],
       "arxiv_id": "2612.14716",
       "relevance_score": 78.7,
-      "freshness_score": 86.0,
-      "priority_score": 74.5,
+      "freshness_score": 72.0,
+      "priority_score": 71.5,
       "priority_label": "Relevant",
       "rank": 69
     },
@@ -15114,8 +17326,8 @@
       "images": [],
       "arxiv_id": "2612.15162",
       "relevance_score": 82.0,
-      "freshness_score": 86.0,
-      "priority_score": 73.7,
+      "freshness_score": 72.0,
+      "priority_score": 70.6,
       "priority_label": "Relevant",
       "rank": 74
     },
@@ -15150,8 +17362,8 @@
       "images": [],
       "arxiv_id": "2612.13762",
       "relevance_score": 82.0,
-      "freshness_score": 86.0,
-      "priority_score": 73.7,
+      "freshness_score": 72.0,
+      "priority_score": 70.6,
       "priority_label": "Relevant",
       "rank": 75
     },
@@ -15185,8 +17397,8 @@
       "images": [],
       "arxiv_id": "2411.09593",
       "relevance_score": 82.0,
-      "freshness_score": 86.0,
-      "priority_score": 73.7,
+      "freshness_score": 72.0,
+      "priority_score": 70.6,
       "priority_label": "Relevant",
       "rank": 76
     },
@@ -15226,9 +17438,9 @@
       "images": [],
       "arxiv_id": "2612.14095",
       "relevance_score": 72.2,
-      "freshness_score": 86.0,
-      "priority_score": 72.6,
-      "priority_label": "Relevant",
+      "freshness_score": 72.0,
+      "priority_score": 69.5,
+      "priority_label": "Latest",
       "rank": 122
     },
     {
@@ -15264,9 +17476,9 @@
       "images": [],
       "arxiv_id": "2612.14993",
       "relevance_score": 72.2,
-      "freshness_score": 86.0,
-      "priority_score": 70.8,
-      "priority_label": "Relevant",
+      "freshness_score": 72.0,
+      "priority_score": 67.7,
+      "priority_label": "Latest",
       "rank": 161
     },
     {
@@ -15299,8 +17511,8 @@
       "images": [],
       "arxiv_id": "2612.14477",
       "relevance_score": 59.0,
-      "freshness_score": 86.0,
-      "priority_score": 66.8,
+      "freshness_score": 72.0,
+      "priority_score": 63.7,
       "priority_label": "Latest",
       "rank": 188
     },
@@ -15335,8 +17547,8 @@
       "images": [],
       "arxiv_id": "2612.14280",
       "relevance_score": 78.7,
-      "freshness_score": 86.0,
-      "priority_score": 74.5,
+      "freshness_score": 72.0,
+      "priority_score": 71.5,
       "priority_label": "Relevant",
       "rank": 51
     },
@@ -15370,8 +17582,8 @@
       "images": [],
       "arxiv_id": "2612.15368",
       "relevance_score": 78.7,
-      "freshness_score": 86.0,
-      "priority_score": 74.5,
+      "freshness_score": 72.0,
+      "priority_score": 71.5,
       "priority_label": "Relevant",
       "rank": 101
     },
@@ -15404,8 +17616,8 @@
       "images": [],
       "arxiv_id": "2612.14300",
       "relevance_score": 78.7,
-      "freshness_score": 86.0,
-      "priority_score": 75.6,
+      "freshness_score": 72.0,
+      "priority_score": 72.5,
       "priority_label": "Relevant",
       "rank": 43
     },
@@ -15440,8 +17652,8 @@
       "images": [],
       "arxiv_id": "2612.14396",
       "relevance_score": 82.0,
-      "freshness_score": 86.0,
-      "priority_score": 74.9,
+      "freshness_score": 72.0,
+      "priority_score": 71.8,
       "priority_label": "Relevant",
       "rank": 45
     },
@@ -15477,8 +17689,8 @@
       "images": [],
       "arxiv_id": "2612.14353",
       "relevance_score": 82.0,
-      "freshness_score": 86.0,
-      "priority_score": 74.4,
+      "freshness_score": 72.0,
+      "priority_score": 71.3,
       "priority_label": "Relevant",
       "rank": 57
     },
@@ -15514,8 +17726,8 @@
       "images": [],
       "arxiv_id": "2612.14731",
       "relevance_score": 78.7,
-      "freshness_score": 86.0,
-      "priority_score": 73.8,
+      "freshness_score": 72.0,
+      "priority_score": 70.7,
       "priority_label": "Relevant",
       "rank": 77
     },
@@ -15548,8 +17760,8 @@
       "images": [],
       "arxiv_id": "2612.14251",
       "relevance_score": 82.0,
-      "freshness_score": 86.0,
-      "priority_score": 73.7,
+      "freshness_score": 72.0,
+      "priority_score": 70.6,
       "priority_label": "Relevant",
       "rank": 78
     },
@@ -15583,8 +17795,8 @@
       "images": [],
       "arxiv_id": "2607.09916",
       "relevance_score": 82.0,
-      "freshness_score": 86.0,
-      "priority_score": 73.7,
+      "freshness_score": 72.0,
+      "priority_score": 70.6,
       "priority_label": "Relevant",
       "rank": 79
     },
@@ -15620,9 +17832,9 @@
       "images": [],
       "arxiv_id": "2612.14168",
       "relevance_score": 78.7,
-      "freshness_score": 86.0,
-      "priority_score": 72.7,
-      "priority_label": "Relevant",
+      "freshness_score": 72.0,
+      "priority_score": 69.6,
+      "priority_label": "Latest",
       "rank": 90
     },
     {
@@ -15654,9 +17866,9 @@
       "images": [],
       "arxiv_id": "2612.14699",
       "relevance_score": 78.7,
-      "freshness_score": 86.0,
-      "priority_score": 72.7,
-      "priority_label": "Relevant",
+      "freshness_score": 72.0,
+      "priority_score": 69.6,
+      "priority_label": "Latest",
       "rank": 91
     },
     {
@@ -15691,8 +17903,8 @@
       "images": [],
       "arxiv_id": "2612.14710",
       "relevance_score": 78.7,
-      "freshness_score": 86.0,
-      "priority_score": 74.5,
+      "freshness_score": 72.0,
+      "priority_score": 71.5,
       "priority_label": "Relevant",
       "rank": 52
     },
@@ -15727,9 +17939,9 @@
       "images": [],
       "arxiv_id": "2612.13760",
       "relevance_score": 78.7,
-      "freshness_score": 86.0,
-      "priority_score": 72.7,
-      "priority_label": "Relevant",
+      "freshness_score": 72.0,
+      "priority_score": 69.6,
+      "priority_label": "Latest",
       "rank": 92
     },
     {
@@ -15766,9 +17978,9 @@
       "images": [],
       "arxiv_id": "2612.14537",
       "relevance_score": 73.8,
-      "freshness_score": 86.0,
-      "priority_score": 72.3,
-      "priority_label": "Relevant",
+      "freshness_score": 72.0,
+      "priority_score": 69.2,
+      "priority_label": "Latest",
       "rank": 105
     },
     {
@@ -15802,9 +18014,9 @@
       "images": [],
       "arxiv_id": "2612.14378",
       "relevance_score": 73.8,
-      "freshness_score": 86.0,
-      "priority_score": 72.3,
-      "priority_label": "Relevant",
+      "freshness_score": 72.0,
+      "priority_score": 69.2,
+      "priority_label": "Latest",
       "rank": 106
     },
     {
@@ -15839,8 +18051,8 @@
       "images": [],
       "arxiv_id": "2612.14457",
       "relevance_score": 72.2,
-      "freshness_score": 86.0,
-      "priority_score": 73.6,
+      "freshness_score": 72.0,
+      "priority_score": 70.5,
       "priority_label": "Relevant",
       "rank": 109
     },
@@ -15875,9 +18087,9 @@
       "images": [],
       "arxiv_id": "2612.14410",
       "relevance_score": 65.6,
-      "freshness_score": 86.0,
-      "priority_score": 70.6,
-      "priority_label": "Relevant",
+      "freshness_score": 72.0,
+      "priority_score": 67.5,
+      "priority_label": "Latest",
       "rank": 149
     },
     {
@@ -15909,9 +18121,9 @@
       "images": [],
       "arxiv_id": "2612.14482",
       "relevance_score": 72.2,
-      "freshness_score": 86.0,
-      "priority_score": 70.8,
-      "priority_label": "Relevant",
+      "freshness_score": 72.0,
+      "priority_score": 67.7,
+      "priority_label": "Latest",
       "rank": 162
     },
     {
@@ -15947,9 +18159,9 @@
       "images": [],
       "arxiv_id": "2612.13899",
       "relevance_score": 65.6,
-      "freshness_score": 86.0,
-      "priority_score": 70.6,
-      "priority_label": "Relevant",
+      "freshness_score": 72.0,
+      "priority_score": 67.5,
+      "priority_label": "Latest",
       "rank": 140
     },
     {
@@ -15981,8 +18193,8 @@
       "images": [],
       "arxiv_id": "2612.14017",
       "relevance_score": 59.0,
-      "freshness_score": 86.0,
-      "priority_score": 68.1,
+      "freshness_score": 72.0,
+      "priority_score": 65.0,
       "priority_label": "Latest",
       "rank": 190
     },
@@ -16015,8 +18227,8 @@
       "images": [],
       "arxiv_id": "2612.14291",
       "relevance_score": 82.0,
-      "freshness_score": 86.0,
-      "priority_score": 75.5,
+      "freshness_score": 72.0,
+      "priority_score": 72.5,
       "priority_label": "Relevant",
       "rank": 37
     },
@@ -16056,8 +18268,8 @@
       "images": [],
       "arxiv_id": "2612.13987",
       "relevance_score": 82.0,
-      "freshness_score": 86.0,
-      "priority_score": 75.5,
+      "freshness_score": 72.0,
+      "priority_score": 72.5,
       "priority_label": "Relevant",
       "rank": 38
     },
@@ -16089,8 +18301,8 @@
       "images": [],
       "arxiv_id": "2612.13973",
       "relevance_score": 82.0,
-      "freshness_score": 86.0,
-      "priority_score": 73.7,
+      "freshness_score": 72.0,
+      "priority_score": 70.6,
       "priority_label": "Relevant",
       "rank": 80
     },
@@ -16126,8 +18338,8 @@
       "images": [],
       "arxiv_id": "2612.14920",
       "relevance_score": 73.8,
-      "freshness_score": 86.0,
-      "priority_score": 74.1,
+      "freshness_score": 72.0,
+      "priority_score": 71.0,
       "priority_label": "Relevant",
       "rank": 63
     },
@@ -16161,8 +18373,8 @@
       "images": [],
       "arxiv_id": "2612.15061",
       "relevance_score": 78.7,
-      "freshness_score": 86.0,
-      "priority_score": 73.8,
+      "freshness_score": 72.0,
+      "priority_score": 70.7,
       "priority_label": "Relevant",
       "rank": 81
     },
@@ -16198,9 +18410,9 @@
       "images": [],
       "arxiv_id": "2612.13725",
       "relevance_score": 78.7,
-      "freshness_score": 86.0,
-      "priority_score": 72.7,
-      "priority_label": "Relevant",
+      "freshness_score": 72.0,
+      "priority_score": 69.6,
+      "priority_label": "Latest",
       "rank": 93
     },
     {
@@ -16232,9 +18444,9 @@
       "images": [],
       "arxiv_id": "2612.14443",
       "relevance_score": 65.6,
-      "freshness_score": 86.0,
-      "priority_score": 70.6,
-      "priority_label": "Relevant",
+      "freshness_score": 72.0,
+      "priority_score": 67.5,
+      "priority_label": "Latest",
       "rank": 141
     },
     {
@@ -16272,8 +18484,8 @@
       "images": [],
       "arxiv_id": "2612.13964",
       "relevance_score": 78.7,
-      "freshness_score": 86.0,
-      "priority_score": 74.5,
+      "freshness_score": 72.0,
+      "priority_score": 71.5,
       "priority_label": "Relevant",
       "rank": 53
     },
@@ -16307,8 +18519,8 @@
       "images": [],
       "arxiv_id": "2612.15019",
       "relevance_score": 78.7,
-      "freshness_score": 86.0,
-      "priority_score": 73.9,
+      "freshness_score": 72.0,
+      "priority_score": 70.8,
       "priority_label": "Relevant",
       "rank": 70
     },
@@ -16342,8 +18554,8 @@
       "images": [],
       "arxiv_id": "2612.14764",
       "relevance_score": 59.0,
-      "freshness_score": 86.0,
-      "priority_score": 68.1,
+      "freshness_score": 72.0,
+      "priority_score": 65.0,
       "priority_label": "Latest",
       "rank": 191
     },
@@ -16378,9 +18590,9 @@
       "images": [],
       "arxiv_id": "2612.15402",
       "relevance_score": 78.7,
-      "freshness_score": 86.0,
-      "priority_score": 72.7,
-      "priority_label": "Relevant",
+      "freshness_score": 72.0,
+      "priority_score": 69.6,
+      "priority_label": "Latest",
       "rank": 94
     },
     {
@@ -16413,9 +18625,9 @@
         "https://assets.claude.com/3897bb01a63f2f5c37325d6fe22af6746f1964f4.jpg?w=2560&q=70&fm=webp&fit=max"
       ],
       "relevance_score": 78.7,
-      "freshness_score": 86.0,
-      "priority_score": 80.4,
-      "priority_label": "High relevance",
+      "freshness_score": 72.0,
+      "priority_score": 77.3,
+      "priority_label": "Relevant",
       "rank": 11
     },
     {
@@ -16454,9 +18666,9 @@
       "pmid": "43164754",
       "doi": "10.1080/17483107.2026.2768083",
       "relevance_score": 82.0,
-      "freshness_score": 86.0,
-      "priority_score": 81.0,
-      "priority_label": "High relevance",
+      "freshness_score": 72.0,
+      "priority_score": 78.0,
+      "priority_label": "Relevant",
       "rank": 1
     },
     {
@@ -16498,9 +18710,9 @@
       "pmid": "43165612",
       "doi": "10.2196/102954",
       "relevance_score": 78.7,
-      "freshness_score": 86.0,
-      "priority_score": 80.1,
-      "priority_label": "High relevance",
+      "freshness_score": 72.0,
+      "priority_score": 77.0,
+      "priority_label": "Relevant",
       "rank": 8
     },
     {
@@ -16542,9 +18754,9 @@
       "pmid": "43165304",
       "doi": "10.1109/TPAMI.2026.3762017",
       "relevance_score": 78.7,
-      "freshness_score": 86.0,
-      "priority_score": 80.1,
-      "priority_label": "High relevance",
+      "freshness_score": 72.0,
+      "priority_score": 77.0,
+      "priority_label": "Relevant",
       "rank": 9
     },
     {
@@ -16590,9 +18802,9 @@
       "pmid": "43164905",
       "doi": "10.1007/s11096-026-02250-9",
       "relevance_score": 78.7,
-      "freshness_score": 86.0,
-      "priority_score": 80.1,
-      "priority_label": "High relevance",
+      "freshness_score": 72.0,
+      "priority_score": 77.0,
+      "priority_label": "Relevant",
       "rank": 21
     },
     {
@@ -16631,9 +18843,9 @@
       "pmid": "43163840",
       "doi": "10.1016/j.cnp.2026.100527",
       "relevance_score": 78.7,
-      "freshness_score": 86.0,
-      "priority_score": 80.1,
-      "priority_label": "High relevance",
+      "freshness_score": 72.0,
+      "priority_score": 77.0,
+      "priority_label": "Relevant",
       "rank": 10
     },
     {
@@ -16675,9 +18887,9 @@
       "pmid": "43166551",
       "doi": "10.5603/gpl.113065",
       "relevance_score": 82.0,
-      "freshness_score": 86.0,
-      "priority_score": 82.2,
-      "priority_label": "High relevance",
+      "freshness_score": 72.0,
+      "priority_score": 79.1,
+      "priority_label": "Relevant",
       "rank": 3
     },
     {
@@ -16719,9 +18931,9 @@
       "pmid": "43164019",
       "doi": "10.1093/jamiaopen/ooag196",
       "relevance_score": 82.0,
-      "freshness_score": 86.0,
-      "priority_score": 81.0,
-      "priority_label": "High relevance",
+      "freshness_score": 72.0,
+      "priority_score": 78.0,
+      "priority_label": "Relevant",
       "rank": 2
     },
     {
@@ -16759,9 +18971,9 @@
       "pmid": "43165215",
       "doi": "10.1080/14796694.2026.2768712",
       "relevance_score": 78.7,
-      "freshness_score": 86.0,
-      "priority_score": 81.1,
-      "priority_label": "High relevance",
+      "freshness_score": 72.0,
+      "priority_score": 78.0,
+      "priority_label": "Relevant",
       "rank": 5
     },
     {
@@ -16803,9 +19015,9 @@
       "pmid": "43166793",
       "doi": "10.1016/j.chest.2026.11.045",
       "relevance_score": 78.7,
-      "freshness_score": 86.0,
-      "priority_score": 81.2,
-      "priority_label": "High relevance",
+      "freshness_score": 72.0,
+      "priority_score": 78.1,
+      "priority_label": "Relevant",
       "rank": 7
     },
     {
@@ -16842,9 +19054,9 @@
       "pmid": "43162200",
       "doi": "10.13703/j.0255-2930.20260309-0005",
       "relevance_score": 78.7,
-      "freshness_score": 86.0,
-      "priority_score": 80.1,
-      "priority_label": "High relevance",
+      "freshness_score": 72.0,
+      "priority_score": 77.0,
+      "priority_label": "Relevant",
       "rank": 15
     },
     {
@@ -16888,8 +19100,8 @@
       "pmid": "43165806",
       "doi": "10.2196/101838",
       "relevance_score": 73.8,
-      "freshness_score": 86.0,
-      "priority_score": 78.6,
+      "freshness_score": 72.0,
+      "priority_score": 75.5,
       "priority_label": "Relevant",
       "rank": 17
     },
@@ -16933,8 +19145,8 @@
       "pmid": "43165141",
       "doi": "10.2196/103891",
       "relevance_score": 73.8,
-      "freshness_score": 86.0,
-      "priority_score": 78.6,
+      "freshness_score": 72.0,
+      "priority_score": 75.5,
       "priority_label": "Relevant",
       "rank": 18
     },
@@ -16976,9 +19188,9 @@
       "pmid": "43164106",
       "doi": "10.1021/acs.analchem.6c07438",
       "relevance_score": 78.7,
-      "freshness_score": 86.0,
-      "priority_score": 80.1,
-      "priority_label": "High relevance",
+      "freshness_score": 72.0,
+      "priority_score": 77.0,
+      "priority_label": "Relevant",
       "rank": 11
     },
     {
@@ -17020,9 +19232,9 @@
       "pmid": "43166639",
       "doi": "10.1016/j.ijrobp.2026.11.032",
       "relevance_score": 82.0,
-      "freshness_score": 86.0,
-      "priority_score": 82.1,
-      "priority_label": "High relevance",
+      "freshness_score": 72.0,
+      "priority_score": 79.0,
+      "priority_label": "Relevant",
       "rank": 4
     },
     {
@@ -17064,8 +19276,8 @@
       "pmid": "43166443",
       "doi": "10.1016/j.actpsy.2026.108303",
       "relevance_score": 72.2,
-      "freshness_score": 86.0,
-      "priority_score": 78.1,
+      "freshness_score": 72.0,
+      "priority_score": 75.0,
       "priority_label": "Relevant",
       "rank": 32
     },
@@ -17107,9 +19319,9 @@
       "pmid": "43164927",
       "doi": "10.1007/s12149-026-02320-y",
       "relevance_score": 82.0,
-      "freshness_score": 86.0,
-      "priority_score": 81.0,
-      "priority_label": "High relevance",
+      "freshness_score": 72.0,
+      "priority_score": 78.0,
+      "priority_label": "Relevant",
       "rank": 3
     },
     {
@@ -17154,8 +19366,8 @@
       "pmid": "43165063",
       "doi": "10.1007/s40273-026-01667-4",
       "relevance_score": 73.8,
-      "freshness_score": 86.0,
-      "priority_score": 78.6,
+      "freshness_score": 72.0,
+      "priority_score": 75.5,
       "priority_label": "Relevant",
       "rank": 19
     },
@@ -17197,8 +19409,8 @@
       "pmid": "43164393",
       "doi": "10.1515/cclm-2026-1841",
       "relevance_score": 73.8,
-      "freshness_score": 86.0,
-      "priority_score": 78.6,
+      "freshness_score": 72.0,
+      "priority_score": 75.5,
       "priority_label": "Relevant",
       "rank": 20
     },
@@ -17227,9 +19439,9 @@
       "related": [],
       "images": [],
       "relevance_score": 65.6,
-      "freshness_score": 86.0,
-      "priority_score": 71.6,
-      "priority_label": "Relevant",
+      "freshness_score": 72.0,
+      "priority_score": 68.5,
+      "priority_label": "Latest",
       "rank": 150
     },
     {
@@ -17263,8 +19475,8 @@
         "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp"
       ],
       "relevance_score": 73.8,
-      "freshness_score": 86.0,
-      "priority_score": 78.9,
+      "freshness_score": 72.0,
+      "priority_score": 75.8,
       "priority_label": "Relevant",
       "rank": 13
     },
@@ -17298,9 +19510,9 @@
         "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/mit-SES-phd-program-group.jpg?itok=IF47octE"
       ],
       "relevance_score": 65.6,
-      "freshness_score": 86.0,
-      "priority_score": 73.1,
-      "priority_label": "Relevant",
+      "freshness_score": 72.0,
+      "priority_score": 70.0,
+      "priority_label": "Latest",
       "rank": 145
     },
     {
@@ -33226,9 +35438,9 @@
       ],
       "arxiv_id": "2612.02653",
       "relevance_score": 78.7,
-      "freshness_score": 72.0,
-      "priority_score": 72.5,
-      "priority_label": "Relevant",
+      "freshness_score": 56.0,
+      "priority_score": 69.0,
+      "priority_label": "Latest",
       "rank": 31
     },
     {
@@ -33266,9 +35478,9 @@
       "images": [],
       "arxiv_id": "2612.03312",
       "relevance_score": 82.0,
-      "freshness_score": 72.0,
-      "priority_score": 71.8,
-      "priority_label": "Relevant",
+      "freshness_score": 56.0,
+      "priority_score": 68.3,
+      "priority_label": "Latest",
       "rank": 39
     },
     {
@@ -33303,8 +35515,8 @@
       "images": [],
       "arxiv_id": "2612.03867",
       "relevance_score": 73.8,
-      "freshness_score": 72.0,
-      "priority_score": 70.0,
+      "freshness_score": 56.0,
+      "priority_score": 66.5,
       "priority_label": "Latest",
       "rank": 68
     },
@@ -33342,8 +35554,8 @@
       "images": [],
       "arxiv_id": "2612.02685",
       "relevance_score": 73.8,
-      "freshness_score": 72.0,
-      "priority_score": 69.7,
+      "freshness_score": 56.0,
+      "priority_score": 66.2,
       "priority_label": "Latest",
       "rank": 108
     },
@@ -33379,8 +35591,8 @@
       "images": [],
       "arxiv_id": "2612.02997",
       "relevance_score": 59.0,
-      "freshness_score": 72.0,
-      "priority_score": 66.9,
+      "freshness_score": 56.0,
+      "priority_score": 63.3,
       "priority_label": "Latest",
       "rank": 163
     },
@@ -33414,9 +35626,9 @@
       "images": [],
       "arxiv_id": "2612.03261",
       "relevance_score": 78.7,
-      "freshness_score": 72.0,
-      "priority_score": 71.5,
-      "priority_label": "Relevant",
+      "freshness_score": 56.0,
+      "priority_score": 67.9,
+      "priority_label": "Latest",
       "rank": 42
     },
     {
@@ -33449,9 +35661,9 @@
       "images": [],
       "arxiv_id": "2612.02622",
       "relevance_score": 82.0,
-      "freshness_score": 72.0,
-      "priority_score": 70.6,
-      "priority_label": "Relevant",
+      "freshness_score": 56.0,
+      "priority_score": 67.1,
+      "priority_label": "Latest",
       "rank": 51
     },
     {
@@ -33484,8 +35696,8 @@
       "images": [],
       "arxiv_id": "2612.03065",
       "relevance_score": 73.8,
-      "freshness_score": 72.0,
-      "priority_score": 70.0,
+      "freshness_score": 56.0,
+      "priority_score": 66.5,
       "priority_label": "Latest",
       "rank": 69
     },
@@ -33518,8 +35730,8 @@
       "images": [],
       "arxiv_id": "2612.03227",
       "relevance_score": 73.8,
-      "freshness_score": 72.0,
-      "priority_score": 70.0,
+      "freshness_score": 56.0,
+      "priority_score": 66.5,
       "priority_label": "Latest",
       "rank": 70
     },
@@ -33554,8 +35766,8 @@
       "images": [],
       "arxiv_id": "2612.02807",
       "relevance_score": 78.7,
-      "freshness_score": 72.0,
-      "priority_score": 69.6,
+      "freshness_score": 56.0,
+      "priority_score": 66.1,
       "priority_label": "Latest",
       "rank": 85
     },
@@ -33588,8 +35800,8 @@
       "images": [],
       "arxiv_id": "2612.02803",
       "relevance_score": 65.6,
-      "freshness_score": 72.0,
-      "priority_score": 67.5,
+      "freshness_score": 56.0,
+      "priority_score": 64.0,
       "priority_label": "Latest",
       "rank": 122
     },
@@ -33626,8 +35838,8 @@
       "images": [],
       "arxiv_id": "2612.02732",
       "relevance_score": 72.2,
-      "freshness_score": 72.0,
-      "priority_score": 67.7,
+      "freshness_score": 56.0,
+      "priority_score": 64.2,
       "priority_label": "Latest",
       "rank": 145
     },
@@ -33662,8 +35874,8 @@
       "images": [],
       "arxiv_id": "2612.02762",
       "relevance_score": 59.0,
-      "freshness_score": 72.0,
-      "priority_score": 65.6,
+      "freshness_score": 56.0,
+      "priority_score": 62.0,
       "priority_label": "Latest",
       "rank": 185
     },
@@ -33695,8 +35907,8 @@
       "images": [],
       "arxiv_id": "2612.03953",
       "relevance_score": 59.0,
-      "freshness_score": 72.0,
-      "priority_score": 63.7,
+      "freshness_score": 56.0,
+      "priority_score": 60.2,
       "priority_label": "Latest",
       "rank": 204
     },
@@ -33733,9 +35945,9 @@
       "images": [],
       "arxiv_id": "2612.03202",
       "relevance_score": 78.7,
-      "freshness_score": 72.0,
-      "priority_score": 71.5,
-      "priority_label": "Relevant",
+      "freshness_score": 56.0,
+      "priority_score": 67.9,
+      "priority_label": "Latest",
       "rank": 43
     },
     {
@@ -33768,9 +35980,9 @@
       "images": [],
       "arxiv_id": "2612.02472",
       "relevance_score": 78.7,
-      "freshness_score": 72.0,
-      "priority_score": 71.5,
-      "priority_label": "Relevant",
+      "freshness_score": 56.0,
+      "priority_score": 67.9,
+      "priority_label": "Latest",
       "rank": 44
     },
     {
@@ -33804,9 +36016,9 @@
       "images": [],
       "arxiv_id": "2608.04106",
       "relevance_score": 73.8,
-      "freshness_score": 72.0,
-      "priority_score": 71.0,
-      "priority_label": "Relevant",
+      "freshness_score": 56.0,
+      "priority_score": 67.5,
+      "priority_label": "Latest",
       "rank": 48
     },
     {
@@ -33840,9 +36052,9 @@
       "images": [],
       "arxiv_id": "2612.02957",
       "relevance_score": 82.0,
-      "freshness_score": 72.0,
-      "priority_score": 70.6,
-      "priority_label": "Relevant",
+      "freshness_score": 56.0,
+      "priority_score": 67.1,
+      "priority_label": "Latest",
       "rank": 52
     },
     {
@@ -33878,9 +36090,9 @@
       "images": [],
       "arxiv_id": "2612.03177",
       "relevance_score": 82.0,
-      "freshness_score": 72.0,
-      "priority_score": 70.6,
-      "priority_label": "Relevant",
+      "freshness_score": 56.0,
+      "priority_score": 67.1,
+      "priority_label": "Latest",
       "rank": 53
     },
     {
@@ -33914,9 +36126,9 @@
       "images": [],
       "arxiv_id": "2612.04068",
       "relevance_score": 82.0,
-      "freshness_score": 72.0,
-      "priority_score": 70.6,
-      "priority_label": "Relevant",
+      "freshness_score": 56.0,
+      "priority_score": 67.1,
+      "priority_label": "Latest",
       "rank": 54
     },
     {
@@ -33949,8 +36161,8 @@
       "images": [],
       "arxiv_id": "2612.03336",
       "relevance_score": 73.8,
-      "freshness_score": 72.0,
-      "priority_score": 70.0,
+      "freshness_score": 56.0,
+      "priority_score": 66.5,
       "priority_label": "Latest",
       "rank": 71
     },
@@ -33985,8 +36197,8 @@
       "images": [],
       "arxiv_id": "2612.02795",
       "relevance_score": 78.7,
-      "freshness_score": 72.0,
-      "priority_score": 69.6,
+      "freshness_score": 56.0,
+      "priority_score": 66.1,
       "priority_label": "Latest",
       "rank": 86
     },
@@ -34020,8 +36232,8 @@
       "images": [],
       "arxiv_id": "2612.03235",
       "relevance_score": 65.6,
-      "freshness_score": 72.0,
-      "priority_score": 67.5,
+      "freshness_score": 56.0,
+      "priority_score": 64.0,
       "priority_label": "Latest",
       "rank": 123
     },
@@ -34054,8 +36266,8 @@
       "images": [],
       "arxiv_id": "2612.03264",
       "relevance_score": 65.6,
-      "freshness_score": 72.0,
-      "priority_score": 67.5,
+      "freshness_score": 56.0,
+      "priority_score": 64.0,
       "priority_label": "Latest",
       "rank": 124
     },
@@ -34090,8 +36302,8 @@
       "images": [],
       "arxiv_id": "2612.03175",
       "relevance_score": 65.6,
-      "freshness_score": 72.0,
-      "priority_score": 65.7,
+      "freshness_score": 56.0,
+      "priority_score": 62.2,
       "priority_label": "Latest",
       "rank": 156
     },
@@ -34129,9 +36341,9 @@
       "images": [],
       "arxiv_id": "2612.02892",
       "relevance_score": 82.0,
-      "freshness_score": 72.0,
-      "priority_score": 70.6,
-      "priority_label": "Relevant",
+      "freshness_score": 56.0,
+      "priority_score": 67.1,
+      "priority_label": "Latest",
       "rank": 55
     },
     {
@@ -34164,9 +36376,9 @@
       "images": [],
       "arxiv_id": "2505.04586",
       "relevance_score": 82.0,
-      "freshness_score": 72.0,
-      "priority_score": 70.6,
-      "priority_label": "Relevant",
+      "freshness_score": 56.0,
+      "priority_score": 67.1,
+      "priority_label": "Latest",
       "rank": 56
     },
     {
@@ -34202,8 +36414,8 @@
       "images": [],
       "arxiv_id": "2612.03493",
       "relevance_score": 73.8,
-      "freshness_score": 72.0,
-      "priority_score": 70.0,
+      "freshness_score": 56.0,
+      "priority_score": 66.5,
       "priority_label": "Latest",
       "rank": 72
     },
@@ -34237,8 +36449,8 @@
       "images": [],
       "arxiv_id": "2612.02877",
       "relevance_score": 73.8,
-      "freshness_score": 72.0,
-      "priority_score": 70.0,
+      "freshness_score": 56.0,
+      "priority_score": 66.5,
       "priority_label": "Latest",
       "rank": 73
     },
@@ -34273,8 +36485,8 @@
       "images": [],
       "arxiv_id": "2612.03051",
       "relevance_score": 73.8,
-      "freshness_score": 72.0,
-      "priority_score": 70.0,
+      "freshness_score": 56.0,
+      "priority_score": 66.5,
       "priority_label": "Latest",
       "rank": 74
     },
@@ -34308,8 +36520,8 @@
       "images": [],
       "arxiv_id": "2612.04123",
       "relevance_score": 65.6,
-      "freshness_score": 72.0,
-      "priority_score": 67.5,
+      "freshness_score": 56.0,
+      "priority_score": 64.0,
       "priority_label": "Latest",
       "rank": 121
     },
@@ -34346,8 +36558,8 @@
       "images": [],
       "arxiv_id": "2612.03471",
       "relevance_score": 65.6,
-      "freshness_score": 72.0,
-      "priority_score": 67.5,
+      "freshness_score": 56.0,
+      "priority_score": 64.0,
       "priority_label": "Latest",
       "rank": 134
     },
@@ -34382,8 +36594,8 @@
       "images": [],
       "arxiv_id": "2612.02758",
       "relevance_score": 59.0,
-      "freshness_score": 72.0,
-      "priority_score": 63.7,
+      "freshness_score": 56.0,
+      "priority_score": 60.2,
       "priority_label": "Latest",
       "rank": 176
     },
@@ -34416,9 +36628,9 @@
       "images": [],
       "arxiv_id": "2612.02748",
       "relevance_score": 82.0,
-      "freshness_score": 72.0,
-      "priority_score": 70.6,
-      "priority_label": "Relevant",
+      "freshness_score": 56.0,
+      "priority_score": 67.1,
+      "priority_label": "Latest",
       "rank": 57
     },
     {
@@ -34451,9 +36663,9 @@
       "images": [],
       "arxiv_id": "2612.03117",
       "relevance_score": 82.0,
-      "freshness_score": 72.0,
-      "priority_score": 70.6,
-      "priority_label": "Relevant",
+      "freshness_score": 56.0,
+      "priority_score": 67.1,
+      "priority_label": "Latest",
       "rank": 58
     },
     {
@@ -34488,8 +36700,8 @@
       "images": [],
       "arxiv_id": "2612.02557",
       "relevance_score": 73.8,
-      "freshness_score": 72.0,
-      "priority_score": 70.0,
+      "freshness_score": 56.0,
+      "priority_score": 66.5,
       "priority_label": "Latest",
       "rank": 75
     },
@@ -34523,8 +36735,8 @@
       "images": [],
       "arxiv_id": "2612.03943",
       "relevance_score": 70.5,
-      "freshness_score": 72.0,
-      "priority_score": 67.2,
+      "freshness_score": 56.0,
+      "priority_score": 63.7,
       "priority_label": "Latest",
       "rank": 133
     },
@@ -34557,8 +36769,8 @@
       "images": [],
       "arxiv_id": "2612.03070",
       "relevance_score": 65.6,
-      "freshness_score": 72.0,
-      "priority_score": 65.7,
+      "freshness_score": 56.0,
+      "priority_score": 62.2,
       "priority_label": "Latest",
       "rank": 157
     },
@@ -34592,9 +36804,9 @@
       "images": [],
       "arxiv_id": "2612.03394",
       "relevance_score": 78.7,
-      "freshness_score": 72.0,
-      "priority_score": 71.5,
-      "priority_label": "Relevant",
+      "freshness_score": 56.0,
+      "priority_score": 67.9,
+      "priority_label": "Latest",
       "rank": 102
     },
     {
@@ -34630,8 +36842,8 @@
       "images": [],
       "arxiv_id": "2612.03729",
       "relevance_score": 73.8,
-      "freshness_score": 72.0,
-      "priority_score": 68.2,
+      "freshness_score": 56.0,
+      "priority_score": 64.7,
       "priority_label": "Latest",
       "rank": 109
     },
@@ -34668,8 +36880,8 @@
       "images": [],
       "arxiv_id": "2612.02952",
       "relevance_score": 73.8,
-      "freshness_score": 72.0,
-      "priority_score": 68.2,
+      "freshness_score": 56.0,
+      "priority_score": 64.7,
       "priority_label": "Latest",
       "rank": 110
     },
@@ -34706,8 +36918,8 @@
       "images": [],
       "arxiv_id": "2612.03585",
       "relevance_score": 59.0,
-      "freshness_score": 72.0,
-      "priority_score": 63.7,
+      "freshness_score": 56.0,
+      "priority_score": 60.2,
       "priority_label": "Latest",
       "rank": 205
     },
@@ -34740,8 +36952,8 @@
       "images": [],
       "arxiv_id": "2612.02935",
       "relevance_score": 73.8,
-      "freshness_score": 72.0,
-      "priority_score": 70.0,
+      "freshness_score": 56.0,
+      "priority_score": 66.5,
       "priority_label": "Latest",
       "rank": 76
     },
@@ -34776,9 +36988,9 @@
       "images": [],
       "arxiv_id": "2612.03381",
       "relevance_score": 73.8,
-      "freshness_score": 72.0,
-      "priority_score": 71.0,
-      "priority_label": "Relevant",
+      "freshness_score": 56.0,
+      "priority_score": 67.5,
+      "priority_label": "Latest",
       "rank": 49
     },
     {
@@ -34812,9 +37024,9 @@
       "images": [],
       "arxiv_id": "2612.03266",
       "relevance_score": 78.7,
-      "freshness_score": 72.0,
-      "priority_score": 70.7,
-      "priority_label": "Relevant",
+      "freshness_score": 56.0,
+      "priority_score": 67.2,
+      "priority_label": "Latest",
       "rank": 59
     },
     {
@@ -34847,9 +37059,9 @@
       "images": [],
       "arxiv_id": "2612.02691",
       "relevance_score": 82.0,
-      "freshness_score": 72.0,
-      "priority_score": 70.6,
-      "priority_label": "Relevant",
+      "freshness_score": 56.0,
+      "priority_score": 67.1,
+      "priority_label": "Latest",
       "rank": 60
     },
     {
@@ -34882,9 +37094,9 @@
       "images": [],
       "arxiv_id": "2612.02861",
       "relevance_score": 82.0,
-      "freshness_score": 72.0,
-      "priority_score": 70.6,
-      "priority_label": "Relevant",
+      "freshness_score": 56.0,
+      "priority_score": 67.1,
+      "priority_label": "Latest",
       "rank": 61
     },
     {
@@ -34915,8 +37127,8 @@
       "images": [],
       "arxiv_id": "2612.03331",
       "relevance_score": 73.8,
-      "freshness_score": 72.0,
-      "priority_score": 70.0,
+      "freshness_score": 56.0,
+      "priority_score": 66.5,
       "priority_label": "Latest",
       "rank": 77
     },
@@ -34954,9 +37166,9 @@
       "images": [],
       "arxiv_id": "2612.02720",
       "relevance_score": 72.2,
-      "freshness_score": 72.0,
-      "priority_score": 70.1,
-      "priority_label": "Relevant",
+      "freshness_score": 56.0,
+      "priority_score": 66.6,
+      "priority_label": "Latest",
       "rank": 103
     },
     {
@@ -34990,8 +37202,8 @@
       ],
       "doi": "10.1038/s42256-026-01351-4",
       "relevance_score": 73.8,
-      "freshness_score": 72.0,
-      "priority_score": 77.6,
+      "freshness_score": 56.0,
+      "priority_score": 74.0,
       "priority_label": "Relevant",
       "rank": 15
     },
@@ -35025,8 +37237,8 @@
       ],
       "doi": "10.1038/s42256-026-01365-y",
       "relevance_score": 70.5,
-      "freshness_score": 72.0,
-      "priority_score": 76.6,
+      "freshness_score": 56.0,
+      "priority_score": 73.1,
       "priority_label": "Relevant",
       "rank": 32
     },
@@ -35072,8 +37284,8 @@
       "pmid": "43131184",
       "doi": "10.1371/journal.pdig.0001810",
       "relevance_score": 82.0,
-      "freshness_score": 72.0,
-      "priority_score": 78.0,
+      "freshness_score": 56.0,
+      "priority_score": 74.4,
       "priority_label": "Relevant",
       "rank": 13
     },
@@ -35111,8 +37323,8 @@
       "pmid": "43132271",
       "doi": "10.1016/j.drudis.2026.104867",
       "relevance_score": 70.5,
-      "freshness_score": 72.0,
-      "priority_score": 74.5,
+      "freshness_score": 56.0,
+      "priority_score": 71.0,
       "priority_label": "Relevant",
       "rank": 35
     },
@@ -35152,8 +37364,8 @@
       "pmid": "43131448",
       "doi": "10.1177/13558196261514154",
       "relevance_score": 78.7,
-      "freshness_score": 72.0,
-      "priority_score": 78.8,
+      "freshness_score": 56.0,
+      "priority_score": 75.3,
       "priority_label": "Relevant",
       "rank": 7
     },
@@ -35196,8 +37408,8 @@
       "pmid": "43130582",
       "doi": "10.1002/advs.79063",
       "relevance_score": 82.0,
-      "freshness_score": 72.0,
-      "priority_score": 79.1,
+      "freshness_score": 56.0,
+      "priority_score": 75.6,
       "priority_label": "Relevant",
       "rank": 1
     },
@@ -35242,8 +37454,8 @@
       "pmid": "43130877",
       "doi": "10.1007/s11033-026-13221-8",
       "relevance_score": 78.7,
-      "freshness_score": 72.0,
-      "priority_score": 78.5,
+      "freshness_score": 56.0,
+      "priority_score": 75.0,
       "priority_label": "Relevant",
       "rank": 9
     },
@@ -35290,8 +37502,8 @@
       "pmid": "43130614",
       "doi": "10.1007/s00261-026-05902-6",
       "relevance_score": 78.7,
-      "freshness_score": 72.0,
-      "priority_score": 78.1,
+      "freshness_score": 56.0,
+      "priority_score": 74.6,
       "priority_label": "Relevant",
       "rank": 10
     },
@@ -35332,8 +37544,8 @@
       "pmid": "43131513",
       "doi": "10.1021/acs.chemrev.6c00430",
       "relevance_score": 70.5,
-      "freshness_score": 72.0,
-      "priority_score": 74.5,
+      "freshness_score": 56.0,
+      "priority_score": 71.0,
       "priority_label": "Relevant",
       "rank": 52
     },
@@ -35384,8 +37596,8 @@
       "pmid": "43130790",
       "doi": "10.1007/s00405-026-10830-8",
       "relevance_score": 78.7,
-      "freshness_score": 72.0,
-      "priority_score": 77.0,
+      "freshness_score": 56.0,
+      "priority_score": 73.5,
       "priority_label": "Relevant",
       "rank": 19
     },
@@ -35431,8 +37643,8 @@
       "pmid": "43131332",
       "doi": "10.1371/journal.pone.0364202",
       "relevance_score": 78.7,
-      "freshness_score": 72.0,
-      "priority_score": 78.0,
+      "freshness_score": 56.0,
+      "priority_score": 74.5,
       "priority_label": "Relevant",
       "rank": 14
     },
@@ -35473,8 +37685,8 @@
       "pmid": "43132287",
       "doi": "10.1016/j.jep.2026.122748",
       "relevance_score": 78.7,
-      "freshness_score": 72.0,
-      "priority_score": 79.2,
+      "freshness_score": 56.0,
+      "priority_score": 75.7,
       "priority_label": "Relevant",
       "rank": 11
     },

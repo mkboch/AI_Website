@@ -1,9 +1,2300 @@
 {
   "schema_version": 2,
   "month": "2026-12",
-  "updated_at": "2026-12-18T05:38:31.343592+00:00",
-  "item_count": 1154,
+  "updated_at": "2026-12-18T13:02:12.378532+00:00",
+  "item_count": 1218,
   "items": [
+    {
+      "id": "1172e3c2a88539557db2",
+      "title": "Provenance Verification for Vision-Language Models Robust to Downstream Adaptation",
+      "url": "https://arxiv.org/abs/2612.28008",
+      "source": "arXiv - Computer Vision",
+      "source_id": "arxiv_cv",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-18T05:00:00+00:00",
+      "category": "Trustworthy AI",
+      "categories": [
+        "Trustworthy AI",
+        "Foundation Models"
+      ],
+      "tags": [
+        "Trustworthy AI",
+        "Multimodal",
+        "Evaluation",
+        "Vision",
+        "Open Source"
+      ],
+      "excerpt": "The widespread adoption of open-source vision-language models (VLMs) accelerates technological innovation while introducing significant risks of unlicensed reuse. Malicious users fine-tune publicly released base models and deploy them as black-box API services in commercial applications, deliberately obscuring their provenance. To mitigate this emerging copyright infringement risk, this…",
+      "authors": [
+        "Hongyi Miao, Jun Jia, Wei Sun, Dandan Zhu, Yewen Cao, Zhi Liu, Guangtao Zhai"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [
+        "https://arxiv.org/static/browse/0.3.4/images/icons/social/bibsonomy.png",
+        "https://arxiv.org/static/browse/0.3.4/images/icons/social/reddit.png"
+      ],
+      "arxiv_id": "2612.28008",
+      "relevance_score": 78.7,
+      "freshness_score": 100.0,
+      "priority_score": 78.3,
+      "priority_label": "Relevant",
+      "rank": 31
+    },
+    {
+      "id": "07b8669e458effd93192",
+      "title": "TRIPLET: Interactive Cross-scale Reasoning for Pathology Diagnosis",
+      "url": "https://arxiv.org/abs/2612.28680",
+      "source": "arXiv - Image and Video Processing",
+      "source_id": "arxiv_imaging",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-18T05:00:00+00:00",
+      "category": "Medical Imaging",
+      "categories": [
+        "Medical Imaging",
+        "Medical AI",
+        "Foundation Models"
+      ],
+      "tags": [
+        "Medical Imaging",
+        "Multimodal",
+        "Evaluation",
+        "Reasoning"
+      ],
+      "excerpt": "Histopathological diagnosis requires evidence integration across magnifications, yet cross-scale reasoning supervision remains scarce because it is labour-intensive and difficult to standardize. Here we introduce TRIPLET, a process-supervised framework that models the accumulation of pathological evidence across magnifications. TRIPLET scales diagnostic reasoning through iterative model…",
+      "authors": [
+        "Qiaochu Xue, Tianyi Zhang, Dan Hu, Yufeng Wu, Yu Xie, Chi Phan, Nuwa Xi, Linghan Cai, Yue Peng, Gang Chen, Jing Lian, Dachun Zhao, Ling Wu, Zhiyan Liu, Yong Zhang, Xiaohan Shen, Zhe Zhang, Yiyu Liu, Jin Zhang, Yuan Lin, Chenjun Lv, Yanli Zhao, Nanying Che, Wei Dong, Susu Luo, Hui Dong, Hui Liu, Changhua Zhuo, Shangqing Lyu, Le Lu, Yang Sun, Zeyu Liu, Yueming Jin"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.28680",
+      "relevance_score": 82.0,
+      "freshness_score": 100.0,
+      "priority_score": 78.6,
+      "priority_label": "Relevant",
+      "rank": 37
+    },
+    {
+      "id": "95e16d4044a92d13717b",
+      "title": "Evaluating Semantic Reliability of Text-to-Image Diffusion Models via Compact Adversarial Triggers",
+      "url": "https://arxiv.org/abs/2612.28092",
+      "source": "arXiv - Computer Vision",
+      "source_id": "arxiv_cv",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-18T05:00:00+00:00",
+      "category": "Trustworthy AI",
+      "categories": [
+        "Trustworthy AI"
+      ],
+      "tags": [
+        "Trustworthy AI",
+        "Multimodal",
+        "Safety",
+        "Evaluation",
+        "Vision"
+      ],
+      "excerpt": "Text-to-image diffusion models can generate visually convincing images while failing to preserve the semantic intent of their prompts. We study how robust this semantic alignment is to extremely short textual perturbations. We introduce a training-free black-box framework that discovers compact prompt triggers through a tree-structured search over the text-conditioning space. Instead of…",
+      "authors": [
+        "Roie Kazoom, Ofer Hadar"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.28092",
+      "relevance_score": 78.7,
+      "freshness_score": 100.0,
+      "priority_score": 77.6,
+      "priority_label": "Relevant",
+      "rank": 41
+    },
+    {
+      "id": "96fa4f925deebc56a6e5",
+      "title": "Do LLM Judges Agree With Experts? An LLM-as-a-Judge Audit of Medical AI Agent Benchmarks",
+      "url": "https://arxiv.org/abs/2612.27710",
+      "source": "arXiv - Computation and Language",
+      "source_id": "arxiv_cl",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-18T05:00:00+00:00",
+      "category": "Medical AI",
+      "categories": [
+        "Medical AI",
+        "AI Agents",
+        "Foundation Models"
+      ],
+      "tags": [
+        "Medical AI",
+        "LLM",
+        "Agents",
+        "Evaluation",
+        "Medical"
+      ],
+      "excerpt": "Language-model coders that score research documentation are often validated against a few human labels. We ask whether agreement between two coders is matched by agreement with expert assessments. Two coders from different model families scored 44 action-taking clinical agent benchmarks on MedAgentCheck, a 25-item checklist with eleven agent items. Each benchmark-item pair (a cell) took…",
+      "authors": [
+        "Rohith Reddy Bellibatlu (Florida International University), Manpreet Singh (Boston University), Rahul Joshi (Symbiosis Institute of Technology)"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.27710",
+      "relevance_score": 78.7,
+      "freshness_score": 100.0,
+      "priority_score": 76.8,
+      "priority_label": "Relevant",
+      "rank": 55
+    },
+    {
+      "id": "0e1fe99cb587edfdec8a",
+      "title": "A Unified Framework for Automated Report Generation from Multi-Sequence Fetal Brain MRI",
+      "url": "https://arxiv.org/abs/2612.27888",
+      "source": "arXiv - Computer Vision",
+      "source_id": "arxiv_cv",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-18T05:00:00+00:00",
+      "category": "Medical Imaging",
+      "categories": [
+        "Medical Imaging"
+      ],
+      "tags": [
+        "Medical Imaging",
+        "Medical",
+        "Imaging",
+        "Vision"
+      ],
+      "excerpt": "Fetal magnetic resonance imaging (MRI) complements prenatal ultrasound in assessing fetal brain abnormalities and obstetric conditions. However, reviewing images across multiple sequences and planes is time-consuming, and radiologists specializing in fetal MRI are scarce. Automated report generation could reduce radiologists' workload but remains largely unexplored in fetal MRI. To fill…",
+      "authors": [
+        "Xuguang Bai, Hongjia Yang, Zhonghan Wang, Yijin Li, Yi Liao, Yifei Chen, Zihan Li, Haibo Qu, Mingxuan Liu, Qiyuan Tian"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.27888",
+      "relevance_score": 82.0,
+      "freshness_score": 100.0,
+      "priority_score": 76.8,
+      "priority_label": "Relevant",
+      "rank": 56
+    },
+    {
+      "id": "a58c3a962bb2a7531393",
+      "title": "A Fisher Information Bound for Retrospective Motion Correction and Reconstruction in MRI",
+      "url": "https://arxiv.org/abs/2612.29145",
+      "source": "arXiv - Image and Video Processing",
+      "source_id": "arxiv_imaging",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-18T05:00:00+00:00",
+      "category": "Medical Imaging",
+      "categories": [
+        "Medical Imaging"
+      ],
+      "tags": [
+        "Medical Imaging",
+        "Medical",
+        "Imaging",
+        "Vision"
+      ],
+      "excerpt": "The performance of retrospective motion-correction methods is known to be determined by the availability of raw ($k$-space) acquisition data and prior information, yet a formal bound on reconstruction quality remains unexplored. We present a Fisher information bound following the Bayesian Cram\\'er-Rao (van Trees) inequality, evaluated with measured or estimated coil sensitivities, noise…",
+      "authors": [
+        "Alexandra G. Roberts, Tonmoy Hossain, Mark Olchanyi, Juan Eugenio Iglesias"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.29145",
+      "relevance_score": 82.0,
+      "freshness_score": 100.0,
+      "priority_score": 76.8,
+      "priority_label": "Relevant",
+      "rank": 57
+    },
+    {
+      "id": "da39afdaa60181887f64",
+      "title": "Text Judges Can't Hear: Prosodic Contrast Sets Expose Systematic Bias in Voice AI Evaluation",
+      "url": "https://arxiv.org/abs/2612.28076",
+      "source": "arXiv - Computation and Language",
+      "source_id": "arxiv_cl",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-18T05:00:00+00:00",
+      "category": "Foundation Models",
+      "categories": [
+        "Foundation Models"
+      ],
+      "tags": [
+        "Foundation Models",
+        "LLM",
+        "Evaluation"
+      ],
+      "excerpt": "Text-based LLM judges have become a standard evaluation mechanism for voice AI, yet transcript-only evaluation cannot directly verify evidence carried by the waveform. We introduce Prosodic Contrast Sets (PCS), lexically matched audio variants whose pragmatic meaning changes with prosody, together with differentiation and direction-sensitive pragmatic accuracy. We expand PCS from 124 to…",
+      "authors": [
+        "Adarsh Agrawal"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.28076",
+      "relevance_score": 73.8,
+      "freshness_score": 100.0,
+      "priority_score": 76.2,
+      "priority_label": "Relevant",
+      "rank": 77
+    },
+    {
+      "id": "d161d75257375eff33c0",
+      "title": "EnergyGradMem: Learning an Energy Function for Test-Time Memory Writing",
+      "url": "https://arxiv.org/abs/2612.28909",
+      "source": "arXiv - Computation and Language",
+      "source_id": "arxiv_cl",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-18T05:00:00+00:00",
+      "category": "Trustworthy AI",
+      "categories": [
+        "Trustworthy AI",
+        "AI Policy & Governance"
+      ],
+      "tags": [
+        "Trustworthy AI",
+        "LLM",
+        "Safety"
+      ],
+      "excerpt": "Compressing context into a compact memory state lets a language model answer future queries without retaining or reprocessing the original context. GradMem constructs such memories by test-time optimization of a fixed context-reconstruction objective chosen a priori. We introduce EnergyGradMem, which instead learns a query-independent energy function from downstream supervision. Given a…",
+      "authors": [
+        "Matvey Kairov, Ivan Rodkin, Mikhail Burtsev, Yuri Kuratov"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.28909",
+      "relevance_score": 78.7,
+      "freshness_score": 100.0,
+      "priority_score": 77.6,
+      "priority_label": "Relevant",
+      "rank": 84
+    },
+    {
+      "id": "c78bbac5c0996fdb5c10",
+      "title": "Training-Free Label Ranking with Tabular Foundation Models",
+      "url": "https://arxiv.org/abs/2612.27505",
+      "source": "arXiv - Machine Learning",
+      "source_id": "arxiv_ml",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-18T05:00:00+00:00",
+      "category": "Foundation Models",
+      "categories": [
+        "Foundation Models"
+      ],
+      "tags": [
+        "Foundation Models",
+        "Evaluation"
+      ],
+      "excerpt": "Label ranking predicts, for each instance, a ranking of a fixed set of labels. Its methods have been refined for more than fifteen years on a standard benchmark, from pairwise decomposition and instance-based learning to forests, boosting and ensembles of distance-based trees. We show that a tabular foundation model, TabPFN, used without any training or tuning as the base learner of the…",
+      "authors": [
+        "Goran Ore\\v{s}ki"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.27505",
+      "relevance_score": 73.8,
+      "freshness_score": 100.0,
+      "priority_score": 75.4,
+      "priority_label": "Relevant",
+      "rank": 107
+    },
+    {
+      "id": "b9222e18863dc0b0e018",
+      "title": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
+      "url": "https://arxiv.org/abs/2612.29037",
+      "source": "arXiv - Robotics",
+      "source_id": "arxiv_robotics",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-18T05:00:00+00:00",
+      "category": "Robotics & Embodied AI",
+      "categories": [
+        "Robotics & Embodied AI"
+      ],
+      "tags": [
+        "Robotics & Embodied AI",
+        "Multimodal",
+        "Vision"
+      ],
+      "excerpt": "Flow-matching action experts in world action models (WAMs) and vision-language-action models (VLAs) typically generate action chunks through iterative denoising. Can direct prediction reduce computation while preserving control performance? We introduce DirectAct, a deterministic approach that preserves the architecture of both the conditioning backbone and the action expert. We set the…",
+      "authors": [
+        "Yuanhao Guo, Junhao Tan, Hejun Zhang, Boxuan Dong, Bin Xiao, Junyi Hu, Zhenxiong Tan, Weihao Yu"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.29037",
+      "relevance_score": 65.6,
+      "freshness_score": 100.0,
+      "priority_score": 73.7,
+      "priority_label": "Relevant",
+      "rank": 132
+    },
+    {
+      "id": "d47bebf1bcddb4ca8501",
+      "title": "SeaRaV: A Maritime Radar-Vision Benchmark and a Radar-Centric Fusion Framework for Vessel Detection",
+      "url": "https://arxiv.org/abs/2612.28132",
+      "source": "arXiv - Computer Vision",
+      "source_id": "arxiv_cv",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-18T05:00:00+00:00",
+      "category": "Computer Vision",
+      "categories": [
+        "Computer Vision"
+      ],
+      "tags": [
+        "Computer Vision",
+        "Evaluation",
+        "Vision"
+      ],
+      "excerpt": "Maritime radar-vision object detection combines marine navigation radar and visual cameras for wide-area perception. However, large-scale datasets with explicit object-level correspondences remain scarce. Joint vessel detection and association across heterogeneous modalities and views also remain challenging. To address these issues, this paper introduces SeaRaV, a maritime radar-vision…",
+      "authors": [
+        "Kun Zuo, Shihong Liu, Ziao Li, Tingxuan Gu, Chenqiang Gao"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.28132",
+      "relevance_score": 65.6,
+      "freshness_score": 100.0,
+      "priority_score": 74.7,
+      "priority_label": "Relevant",
+      "rank": 158
+    },
+    {
+      "id": "8f060371a5623cd43a9f",
+      "title": "RAC-Nav: Benchmarking and Improving Social Robot Navigation in Dynamic Human Environments",
+      "url": "https://arxiv.org/abs/2612.28726",
+      "source": "arXiv - Robotics",
+      "source_id": "arxiv_robotics",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-18T05:00:00+00:00",
+      "category": "Foundation Models",
+      "categories": [
+        "Foundation Models",
+        "Robotics & Embodied AI"
+      ],
+      "tags": [
+        "Foundation Models",
+        "LLM",
+        "Multimodal",
+        "Evaluation",
+        "Robotics",
+        "Open Source",
+        "Regulation"
+      ],
+      "excerpt": "Navigating among people requires reaching goals, avoiding pedestrians, and obeying spatial rules, yet arrival rates capture only the first. We introduce RAC-Nav (Reach, Avoid, Comply), combining a closed-loop benchmark (RAC-NavBench) with a real-time safety harness (RAC-Harness). RAC-NavBench spans 32 indoor, outdoor, and transitional scenes (1,701,012 m$^2$), 269 routes (15.8 km), and…",
+      "authors": [
+        "Mengyang Li, Shengmin Song, Youquan Liu, Wenhui Wei, Alan Liang, Yu Yang, Runnan Chen, Yuexin Ma"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.28726",
+      "relevance_score": 73.8,
+      "freshness_score": 100.0,
+      "priority_score": 77.2,
+      "priority_label": "Relevant",
+      "rank": 54
+    },
+    {
+      "id": "0481b84c71c5ddebe2e7",
+      "title": "Spatially Varying Subspace Reconstruction for bSSFP MR Fingerprinting at 0.55 T",
+      "url": "https://arxiv.org/abs/2612.27480",
+      "source": "arXiv - Image and Video Processing",
+      "source_id": "arxiv_imaging",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-18T05:00:00+00:00",
+      "category": "Medical Imaging",
+      "categories": [
+        "Medical Imaging"
+      ],
+      "tags": [
+        "Medical Imaging"
+      ],
+      "excerpt": "Balanced steady-state free precession (bSSFP) magnetic resonance fingerprinting (MRF) is advantageous at low field because of its high SNR efficiency. However, its signal evolution is highly sensitive to $B_0$ variations. This limits dictionary compressibility in subspace reconstruction, a commonly used MRF reconstruction approach. We propose a spatially varying model that assigns each…",
+      "authors": [
+        "Mengze Gao{\\dag}, Yonatan Urman{\\dag}, Nan Wang, Congyu Liao, Yang Yang, Xiaozhi Cao, Kawin Setsompop"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.27480",
+      "relevance_score": 82.0,
+      "freshness_score": 100.0,
+      "priority_score": 76.8,
+      "priority_label": "Relevant",
+      "rank": 58
+    },
+    {
+      "id": "ddbb1d925ac755fcbea6",
+      "title": "Noise Effects on CNN, Transformer, and MambaOut Architectures in Brain MRI Classification",
+      "url": "https://arxiv.org/abs/2612.27562",
+      "source": "arXiv - Image and Video Processing",
+      "source_id": "arxiv_imaging",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-18T05:00:00+00:00",
+      "category": "Medical Imaging",
+      "categories": [
+        "Medical Imaging"
+      ],
+      "tags": [
+        "Medical Imaging",
+        "Imaging"
+      ],
+      "excerpt": "A key aspect of computer-aided diagnosis is the classification of brain tumors based on magnetic resonance imaging (MRI); however, the presence of noise in the images can cause deep learning models, despite their high accuracy, to experience a significant drop in performance. In this study, a systematic analysis for the multi-class classification of brain tumors was conducted using the…",
+      "authors": [
+        "Mohammad Hosseini, Seyed Hossein Hosseini DolatAbadi, Ahmad Reza Naghsh-Nilchi"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.27562",
+      "relevance_score": 82.0,
+      "freshness_score": 100.0,
+      "priority_score": 76.8,
+      "priority_label": "Relevant",
+      "rank": 59
+    },
+    {
+      "id": "6d76d9a50cf3cad78c0c",
+      "title": "The Matched-Outcome Paradox: Minimax Topologies for Credit Assignment in Verifiable RL",
+      "url": "https://arxiv.org/abs/2612.28033",
+      "source": "arXiv - Machine Learning",
+      "source_id": "arxiv_ml",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-18T05:00:00+00:00",
+      "category": "Trustworthy AI",
+      "categories": [
+        "Trustworthy AI"
+      ],
+      "tags": [
+        "Trustworthy AI"
+      ],
+      "excerpt": "In reinforcement learning with verifiable rewards, a pool of training tasks is often judged by the statistics of its correctness outcomes. We show that the success rate, the reward variance, and the fraction of sampled groups with mixed outcomes do not determine how fast policy gradient learns. In a selector model, a task of order $h$ consists of $h$ primitives, each requiring a choice…",
+      "authors": [
+        "Guhan Chen, Zixiong Yu, Bohan Li, Hejin Wang, Songtao Tian, Yexin Xie, Peng Yuan, Xiaojun Meng"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.28033",
+      "relevance_score": 78.7,
+      "freshness_score": 100.0,
+      "priority_score": 75.8,
+      "priority_label": "Relevant",
+      "rank": 87
+    },
+    {
+      "id": "3bdda347324a16a583c2",
+      "title": "IMPACT: Importance-Aware Prefix Alignment for Cross-Tokenizer Knowledge Distillation",
+      "url": "https://arxiv.org/abs/2612.28156",
+      "source": "arXiv - Computation and Language",
+      "source_id": "arxiv_cl",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-18T05:00:00+00:00",
+      "category": "Trustworthy AI",
+      "categories": [
+        "Trustworthy AI",
+        "AI4Education",
+        "Foundation Models"
+      ],
+      "tags": [
+        "Trustworthy AI",
+        "LLM",
+        "Safety",
+        "Education"
+      ],
+      "excerpt": "Knowledge distillation is an effective approach for compressing large language models, but most existing methods assume that teacher and student share the same tokenizer. When tokenizers differ, the same text is segmented differently, making token-level transfer unstable; differences in model depth further complicate intermediate-layer supervision. Existing cross-tokenizer distillation…",
+      "authors": [
+        "Vuong Hoang Tran, Chi Khanh Pham, Linh Van Ngo, Ngoc-Thanh Dinh, Thien Huu Nguyen"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.28156",
+      "relevance_score": 78.7,
+      "freshness_score": 100.0,
+      "priority_score": 75.8,
+      "priority_label": "Relevant",
+      "rank": 88
+    },
+    {
+      "id": "56a8e8de9a5ccd4a0ef2",
+      "title": "MIRA-MINT: A German Benchmark for Generating and Checking STEM Teaching Material with Language Models",
+      "url": "https://arxiv.org/abs/2612.29149",
+      "source": "arXiv - Computation and Language",
+      "source_id": "arxiv_cl",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-18T05:00:00+00:00",
+      "category": "AI4Education",
+      "categories": [
+        "AI4Education",
+        "AI for Science"
+      ],
+      "tags": [
+        "AI4Education",
+        "Evaluation",
+        "Education",
+        "Science"
+      ],
+      "excerpt": "Language models are increasingly used to create and revise teaching material, and it is often claimed in general terms that AI makes mistakes. How often it does, however, depends on the model and its configuration, and the quality of the resulting material is rarely measured systematically, especially in German. This paper presents MIRA-MINT, an open benchmark of 280 reviewed items for…",
+      "authors": [
+        "Stefan Pietrusky"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.29149",
+      "relevance_score": 72.2,
+      "freshness_score": 100.0,
+      "priority_score": 74.9,
+      "priority_label": "Relevant",
+      "rank": 112
+    },
+    {
+      "id": "32f002a2d74dc2e93da4",
+      "title": "SuperServo: How Can Precise System 0 Empower System 2 for Robotics?",
+      "url": "https://arxiv.org/abs/2612.28275",
+      "source": "arXiv - Robotics",
+      "source_id": "arxiv_robotics",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-18T05:00:00+00:00",
+      "category": "Robotics & Embodied AI",
+      "categories": [
+        "Robotics & Embodied AI",
+        "Foundation Models"
+      ],
+      "tags": [
+        "Robotics & Embodied AI",
+        "Robotics",
+        "Vision"
+      ],
+      "excerpt": "A foundation model such as Skydive (System 2) can plan robot actions from visual feedback without a separately trained visuomotor policy (System 1). What the model sees next depends on how accurately the low-level controller (System 0) executes its plan. Here we introduce SuperServo, which combines smooth trajectory planning with precise control to execute the decisions of a foundation…",
+      "authors": [
+        "Jindou Jia, Tuo An, Kuangji Zuo, Zhuoyuan Yu, Jingliang Li, Bofan Lyu, Jiaqi Bai, Jiahua Dong, Jianfei Yang"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.28275",
+      "relevance_score": 65.6,
+      "freshness_score": 100.0,
+      "priority_score": 73.7,
+      "priority_label": "Relevant",
+      "rank": 133
+    },
+    {
+      "id": "a40d655563159a14deec",
+      "title": "PROPEL: Global Evolutionary Latents for Autoregressive Protein Language Models",
+      "url": "https://arxiv.org/abs/2612.28043",
+      "source": "arXiv - Machine Learning",
+      "source_id": "arxiv_ml",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-18T05:00:00+00:00",
+      "category": "AI for Science",
+      "categories": [
+        "AI for Science"
+      ],
+      "tags": [
+        "AI for Science",
+        "LLM",
+        "Science"
+      ],
+      "excerpt": "Autoregressive protein language models capture rich sequence regularities, but represent protein family information implicitly through shared model parameters and token-level hidden states. We introduce PROPEL (Protein Retargeting by Optimized Posterior over Evolutionary Latents), an autoregressive protein language model with a compact global representation of evolutionary context that…",
+      "authors": [
+        "Jingbang Chen, Chunhe Wang, Edouardo Honig, Deqian Kong, Jianwen Xie, Ying Nian Wu"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.28043",
+      "relevance_score": 70.5,
+      "freshness_score": 100.0,
+      "priority_score": 75.2,
+      "priority_label": "Relevant",
+      "rank": 135
+    },
+    {
+      "id": "873f4b6dc289f29d339d",
+      "title": "Connecting the Points: Trajectory-Constrained Inference for Event-Based Tiny Object Detection",
+      "url": "https://arxiv.org/abs/2612.28083",
+      "source": "arXiv - Computer Vision",
+      "source_id": "arxiv_cv",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-18T05:00:00+00:00",
+      "category": "Computer Vision",
+      "categories": [
+        "Computer Vision"
+      ],
+      "tags": [
+        "Computer Vision"
+      ],
+      "excerpt": "Event-based tiny object detection is challenged by sparse, intermittent target responses amid overwhelming background activity. Existing methods incorporate motion and structural relationships into learned representations or training objectives, but final recognition typically relies on predicted classification scores. Weak target events may consequently remain undetected despite their…",
+      "authors": [
+        "Wuzhou Quan, Fulong Cai, Liqun Cao, Wen Guo, Mingqiang Wei"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.28083",
+      "relevance_score": 65.6,
+      "freshness_score": 100.0,
+      "priority_score": 71.9,
+      "priority_label": "Relevant",
+      "rank": 164
+    },
+    {
+      "id": "fd8924b8b3dd64d13acf",
+      "title": "PACE-Bench: Evaluating Large Language Models on Exercise Science Reasoning and Safe Clinical Exercise Prescription",
+      "url": "https://arxiv.org/abs/2612.28470",
+      "source": "arXiv - Artificial Intelligence",
+      "source_id": "arxiv_ai",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-18T05:00:00+00:00",
+      "category": "Foundation Models",
+      "categories": [
+        "Foundation Models"
+      ],
+      "tags": [
+        "Foundation Models",
+        "LLM",
+        "Medical",
+        "Reasoning",
+        "Regulation"
+      ],
+      "excerpt": "Safe exercise guidance requires large language models (LLMs) to combine exercise-science reasoning, medical risk triage, and actionable program design. Static multiple-choice exams permit guessing shortcuts, and additive rubrics can mask unsafe advice. We introduce PACE-Bench to evaluate exercise-science reasoning (Track 1) and clinical exercise prescription (Track 2). Track 1 derives…",
+      "authors": [
+        "Chao Zhang, Yiming Wang, Cankun Zhu, Ding Luo, Zhihao Zhao, Jiefeng Wu, Junzhe Tan, Lianggang Pan, Yuzhe Wang, Yuan Cao, Chenanran Kong, Kehan Chen, Yifan Zheng, Zihan Wang, Xiaoya Lin, Jiahao Liang"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.28470",
+      "relevance_score": 73.8,
+      "freshness_score": 100.0,
+      "priority_score": 77.5,
+      "priority_label": "Relevant",
+      "rank": 46
+    },
+    {
+      "id": "fe83ae55aadfe699e745",
+      "title": "Soft ROI Refinement for Small-Structure Segmentation in Fetal Cardiac Ultrasound",
+      "url": "https://arxiv.org/abs/2612.27958",
+      "source": "arXiv - Image and Video Processing",
+      "source_id": "arxiv_imaging",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-18T05:00:00+00:00",
+      "category": "Medical Imaging",
+      "categories": [
+        "Medical Imaging"
+      ],
+      "tags": [
+        "Medical Imaging",
+        "Medical",
+        "Vision"
+      ],
+      "excerpt": "Segmentation of small anatomical structures in fetal cardiac ultrasound is challenging due to speckle noise, weak boundaries, and large differences in anatomical scale. In this paper, we propose the ROI-TransUNet framework, driven by a soft region-of-interest (ROI) refinement branch, to serve as decoder-side residual capacity for a small set of weak structures, thereby improving their…",
+      "authors": [
+        "Rui Wang, Camilla Fazi, Netzahualcoyotl Hernandez-Cruz"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.27958",
+      "relevance_score": 82.0,
+      "freshness_score": 100.0,
+      "priority_score": 76.8,
+      "priority_label": "Relevant",
+      "rank": 60
+    },
+    {
+      "id": "ca65a9bb2581812243c4",
+      "title": "Optimization in Sparse 2D to Dense 3D Weakly Supervised Learning: Application to Multi-Label Segmentation of Large ex vivo MRI Data",
+      "url": "https://arxiv.org/abs/2605.12753",
+      "source": "arXiv - Image and Video Processing",
+      "source_id": "arxiv_imaging",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-18T05:00:00+00:00",
+      "category": "Medical Imaging",
+      "categories": [
+        "Medical Imaging"
+      ],
+      "tags": [
+        "Medical Imaging",
+        "Imaging",
+        "Education",
+        "Vision"
+      ],
+      "excerpt": "INTRODUCTION | Fully supervised segmentation of high-resolution ex vivo MRI is limited by the cost of volumetric annotation, so researchers often annotate only sparse 2D slices. A weakly supervised Sparse-to-Dense framework can add across-slice context, but guidelines for training such models remain ambiguous regarding human-centric visual enhancements and the transfer of optimization…",
+      "authors": [
+        "Paul Hoareau, Kuan Yi Wang, Brandon Bujak, Roy Sun, Govind Nair, Irene Cortese, Charidimos Tsagkas, Daniel S. Reich, Julien Cohen-Adad"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2605.12753",
+      "relevance_score": 82.0,
+      "freshness_score": 100.0,
+      "priority_score": 76.8,
+      "priority_label": "Relevant",
+      "rank": 61
+    },
+    {
+      "id": "6fb9e8b444026f7d17b2",
+      "title": "From Local Edits to Repository Closure: A Benchmark and Evolved Skills for LaTeX Authoring Agents",
+      "url": "https://arxiv.org/abs/2612.28517",
+      "source": "arXiv - Artificial Intelligence",
+      "source_id": "arxiv_ai",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-18T05:00:00+00:00",
+      "category": "Trustworthy AI",
+      "categories": [
+        "Trustworthy AI",
+        "Foundation Models"
+      ],
+      "tags": [
+        "Trustworthy AI",
+        "LLM",
+        "Evaluation"
+      ],
+      "excerpt": "Current large language model agents can perform local LaTeX edits, but they struggle to maintain consistency across paper repositories. Open-loop editing also lacks mechanisms for continuous verification and correction. We define reliable scientific writing as preserving valid content while achieving Run Closure, Synchronization Closure, and Delivery Closure. Within this framework, we…",
+      "authors": [
+        "Ruohan Xu, Anjie Xu, Leye Wang"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.28517",
+      "relevance_score": 78.7,
+      "freshness_score": 100.0,
+      "priority_score": 76.8,
+      "priority_label": "Relevant",
+      "rank": 67
+    },
+    {
+      "id": "262ad342720c07a2c7ac",
+      "title": "Decoupling Medical LLM Reasoning with AgentTool Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.27998",
+      "source": "arXiv - Computation and Language",
+      "source_id": "arxiv_cl",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-18T05:00:00+00:00",
+      "category": "Foundation Models",
+      "categories": [
+        "Foundation Models"
+      ],
+      "tags": [
+        "Foundation Models",
+        "LLM",
+        "Evaluation",
+        "Medical",
+        "Reasoning"
+      ],
+      "excerpt": "Large language models (LLMs) have achieved strong performance on medical question answering, yet single-number accuracy obscures where they fail. We introduce a diagnostic framework that decomposes static medical QA into three complementary, operationally measured abilities: Knowledge, recognition of question-relevant facts; Recall, spontaneous retrieval of those facts; and Inference,…",
+      "authors": [
+        "Zehan Qi, Xiaoyu Fan, Wei Xu"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.27998",
+      "relevance_score": 73.8,
+      "freshness_score": 100.0,
+      "priority_score": 76.2,
+      "priority_label": "Relevant",
+      "rank": 78
+    },
+    {
+      "id": "79078ab845aa15e699a7",
+      "title": "Evaluating the epidemiological fidelity of LLM-generated synthetic cardiovascular cohorts: A multi-country benchmarking study",
+      "url": "https://arxiv.org/abs/2612.27883",
+      "source": "arXiv - Machine Learning",
+      "source_id": "arxiv_ml",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-18T05:00:00+00:00",
+      "category": "Foundation Models",
+      "categories": [
+        "Foundation Models",
+        "Medical AI"
+      ],
+      "tags": [
+        "Foundation Models",
+        "LLM",
+        "Evaluation",
+        "Medical",
+        "Reasoning"
+      ],
+      "excerpt": "Objectives: Large language models (LLMs) can generate synthetic healthcare data, but their suitability for epidemiological research is uncertain. We assessed whether LLM-generated cardiovascular cohorts reproduce benchmark population characteristics and risk relationships, and whether epidemiologically informed prompts improve fidelity. Methods: Twenty-four open-weight and proprietary…",
+      "authors": [
+        "Nicholas I-Hsien Kuo, Blanca Gallego, Louisa Jorm"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.27883",
+      "relevance_score": 73.8,
+      "freshness_score": 100.0,
+      "priority_score": 75.4,
+      "priority_label": "Relevant",
+      "rank": 108
+    },
+    {
+      "id": "80232870b59d955a55ca",
+      "title": "Merge Once, Then Distill: Rethinking When to Use Expert Weights in Multi-Teacher On-Policy Distillation",
+      "url": "https://arxiv.org/abs/2612.28478",
+      "source": "arXiv - Artificial Intelligence",
+      "source_id": "arxiv_ai",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-18T05:00:00+00:00",
+      "category": "AI4Education",
+      "categories": [
+        "AI4Education"
+      ],
+      "tags": [
+        "AI4Education",
+        "Education"
+      ],
+      "excerpt": "Multi-teacher on-policy distillation (MOPD) consolidates the capabilities of multiple domain experts to build a single model that can perform tasks across these domains. However, existing MOPD methods face the twin challenges of slow convergence from a supervised fine-tuning (SFT) model and incomplete recovery of expert performance. In this paper, we rethink when to use expert weights…",
+      "authors": [
+        "Yongxian Wei, Jiafei Lyu, Saiyong Yang, Chun Yuan, Li Shen"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.28478",
+      "relevance_score": 72.2,
+      "freshness_score": 100.0,
+      "priority_score": 73.8,
+      "priority_label": "Relevant",
+      "rank": 126
+    },
+    {
+      "id": "28ecb61af4128fe1bc31",
+      "title": "ClinTRACE: Benchmarking Clinical Reasoning as Evidence Accumulates",
+      "url": "https://arxiv.org/abs/2612.29148",
+      "source": "arXiv - Computation and Language",
+      "source_id": "arxiv_cl",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-18T05:00:00+00:00",
+      "category": "Medical AI",
+      "categories": [
+        "Medical AI"
+      ],
+      "tags": [
+        "Medical AI",
+        "LLM",
+        "Evaluation",
+        "Medical",
+        "Reasoning"
+      ],
+      "excerpt": "AI-assisted clinical decision support requires large language models (LLMs) to reason and make decisions as evidence accumulates, rather than merely predict final diagnoses. However, existing benchmarks rarely provide expert reasoning traces aligned with the evidence available at each stage, making it difficult to assess how models reason and adapt to new information. To address this…",
+      "authors": [
+        "Zhiwen You, Austin C. Rezigh, Zihui Yun, Alec B. Rezigh, Saman Nematollahi, Yue Guo"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.29148",
+      "relevance_score": 78.7,
+      "freshness_score": 100.0,
+      "priority_score": 75.8,
+      "priority_label": "Relevant",
+      "rank": 89
+    },
+    {
+      "id": "f011fb997aa5b8c35ae2",
+      "title": "Teaching Artificial Intelligence through Physical Robot Path Planning without Prior ROS Knowledge",
+      "url": "https://arxiv.org/abs/2612.28887",
+      "source": "arXiv - Robotics",
+      "source_id": "arxiv_robotics",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-18T05:00:00+00:00",
+      "category": "AI4Education",
+      "categories": [
+        "AI4Education",
+        "Robotics & Embodied AI"
+      ],
+      "tags": [
+        "AI4Education",
+        "Education",
+        "Robotics"
+      ],
+      "excerpt": "Teaching search algorithms through physical robots can help students connect AI concepts to real-world applications, but introducing robotics middleware such as ROS 2 often shifts the learning focus from AI to software integration. This paper presents and evaluates a path-planning activity for undergraduate Artificial Intelligence courses that enables students to experience realistic…",
+      "authors": [
+        "Fabricio Jailson Barth, Diego Pavan Soler, Rafael Corsi Ferr\\~ao"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.28887",
+      "relevance_score": 72.2,
+      "freshness_score": 100.0,
+      "priority_score": 75.7,
+      "priority_label": "Relevant",
+      "rank": 101
+    },
+    {
+      "id": "6651ca9b5256e8997ef5",
+      "title": "Dependency-guided Partitioning and Scheduling for Accelerating Vision-Language-Action Inference",
+      "url": "https://arxiv.org/abs/2612.28082",
+      "source": "arXiv - Artificial Intelligence",
+      "source_id": "arxiv_ai",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-18T05:00:00+00:00",
+      "category": "Robotics & Embodied AI",
+      "categories": [
+        "Robotics & Embodied AI"
+      ],
+      "tags": [
+        "Robotics & Embodied AI",
+        "Multimodal"
+      ],
+      "excerpt": "Diffusion-based vision-language-action (VLA) models incur substantial computation and data movement during iterative action generation, challenging real-time robot control. Identifying reusable computation across these iterations is difficult because reuse boundaries depend on model-specific attention and conditioning mechanisms. We introduce VLA-DPS, a dependency-guided partitioning…",
+      "authors": [
+        "Whoi Ree Ha, Tackgeun You, Hwasup Lim"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.28082",
+      "relevance_score": 65.6,
+      "freshness_score": 100.0,
+      "priority_score": 73.7,
+      "priority_label": "Relevant",
+      "rank": 134
+    },
+    {
+      "id": "10e7940f5e9568e4bfe7",
+      "title": "Benchmarking design-of-experiments guidance in physics-grounded engineering simulations",
+      "url": "https://arxiv.org/abs/2612.28262",
+      "source": "arXiv - Machine Learning",
+      "source_id": "arxiv_ml",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-18T05:00:00+00:00",
+      "category": "AI Policy & Governance",
+      "categories": [
+        "AI Policy & Governance",
+        "AI for Science",
+        "Trustworthy AI"
+      ],
+      "tags": [
+        "AI Policy & Governance",
+        "Evaluation",
+        "Regulation"
+      ],
+      "excerpt": "Engineering practitioners use design-of-experiments guidance to select surrogate models, allocate simulation budgets and estimate failure probabilities. Yet guidance derived from analytical test functions may not capture the response structures and failure boundaries of engineering systems. We introduce DOE-Benchmark to examine where this guidance holds and where case-specific checks…",
+      "authors": [
+        "Binglin Wang, Shaoxiong Cai, Junbo Zhang, Xiaojun Duan, Yongdao Zhou, Fasheng Sun, Zhaohui Li, Jianguo Sun"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.28262",
+      "relevance_score": 59.0,
+      "freshness_score": 100.0,
+      "priority_score": 74.1,
+      "priority_label": "Relevant",
+      "rank": 150
+    },
+    {
+      "id": "edda26ee35a8b51ef3bd",
+      "title": "PeekTok: Pre-Encoder Nested Tokenization for High-Resolution Transformers",
+      "url": "https://arxiv.org/abs/2612.28346",
+      "source": "arXiv - Computer Vision",
+      "source_id": "arxiv_cv",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-18T05:00:00+00:00",
+      "category": "AI Systems & Hardware",
+      "categories": [
+        "AI Systems & Hardware",
+        "Foundation Models"
+      ],
+      "tags": [
+        "AI Systems & Hardware",
+        "Multimodal",
+        "Vision",
+        "Hardware"
+      ],
+      "excerpt": "Uniform patch grids drive high-resolution Transformers into prefill speed and memory walls. Existing token reducers either prune too late (running dense layers first, stalling batching, and dropping multi-turn context) or split too blind (blurring small targets, chasing texture, or running sequential crops). We introduce PeekTok, a pre-encoder nested tokenizer that separates where to…",
+      "authors": [
+        "Othman Sbai"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.28346",
+      "relevance_score": 59.0,
+      "freshness_score": 100.0,
+      "priority_score": 71.7,
+      "priority_label": "Relevant",
+      "rank": 169
+    },
+    {
+      "id": "51f6070630cbde8e9bd8",
+      "title": "Interpret Like A Radiologist: Deliberative (System 2) Inference for Medical Vision-Language Models",
+      "url": "https://arxiv.org/abs/2612.27418",
+      "source": "arXiv - Image and Video Processing",
+      "source_id": "arxiv_imaging",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-18T05:00:00+00:00",
+      "category": "Medical Imaging",
+      "categories": [
+        "Medical Imaging",
+        "Foundation Models"
+      ],
+      "tags": [
+        "Medical Imaging",
+        "Multimodal",
+        "Medical",
+        "Imaging"
+      ],
+      "excerpt": "Radiologists balance rapid pattern recognition (System 1) with deliberate analytical thinking (System 2) to allocate effort based on findings they observe. However, existing medical vision-language models (VLMs) apply fixed computational effort to every finding without indicating which required further examination. We introduce RADLER, a deliberative energy-based inference framework…",
+      "authors": [
+        "Pranav Kulkarni, Heng Huang, Florence X. Doo"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [
+        "https://arxiv.org/icons/licenses/by-4.0.png",
+        "https://arxiv.org/static/browse/0.3.4/images/icons/social/bibsonomy.png",
+        "https://arxiv.org/static/browse/0.3.4/images/icons/social/reddit.png"
+      ],
+      "arxiv_id": "2612.27418",
+      "relevance_score": 82.0,
+      "freshness_score": 100.0,
+      "priority_score": 78.6,
+      "priority_label": "Relevant",
+      "rank": 30
+    },
+    {
+      "id": "596b05ccf592fe3d68a4",
+      "title": "acumen: optimizing package-specific agentic skills",
+      "url": "https://arxiv.org/abs/2612.27552",
+      "source": "arXiv - Artificial Intelligence",
+      "source_id": "arxiv_ai",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-18T05:00:00+00:00",
+      "category": "AI Agents",
+      "categories": [
+        "AI Agents"
+      ],
+      "tags": [
+        "AI Agents",
+        "Agents",
+        "Evaluation"
+      ],
+      "excerpt": "General-purpose coding agents can use written instructions (agent skills) to acquire package-specific knowledge without modifying model parameters. It remains unclear whether most available skills improve agent performance on relevant tasks or whether agents even decide to load them. Here, we introduce acumen, a framework for developing and optimizing package-specific skills through…",
+      "authors": [
+        "Pau Badia-i-Mompel, Severin Dicks, Tim Treis, Fabian J. Theis, Anshul Kundaje"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.27552",
+      "relevance_score": 73.8,
+      "freshness_score": 100.0,
+      "priority_score": 76.2,
+      "priority_label": "Relevant",
+      "rank": 79
+    },
+    {
+      "id": "b5469a739132482fe0ff",
+      "title": "SAKI-RL: Kernel-Independent Sampling-Time Alignment for Aggressive Reinforcement Learning Rollouts",
+      "url": "https://arxiv.org/abs/2612.28051",
+      "source": "arXiv - Machine Learning",
+      "source_id": "arxiv_ml",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-18T05:00:00+00:00",
+      "category": "Trustworthy AI",
+      "categories": [
+        "Trustworthy AI",
+        "AI Systems & Hardware",
+        "Foundation Models"
+      ],
+      "tags": [
+        "Trustworthy AI",
+        "LLM",
+        "Safety"
+      ],
+      "excerpt": "Reinforcement learning (RL) for large language models spends most of its time generating rollouts. Standard systems place two coupled jobs inside one rollout engine: performing the computation required for generation and determining the training data distribution. Smaller, quantized, or stale rollouts therefore alter training data, while post-hoc weighting cannot extract signal from…",
+      "authors": [
+        "Songyan Dai"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.28051",
+      "relevance_score": 78.7,
+      "freshness_score": 100.0,
+      "priority_score": 75.8,
+      "priority_label": "Relevant",
+      "rank": 90
+    },
+    {
+      "id": "9ec2b999572a1c4688b5",
+      "title": "Representation Regularization and Human Alignment in Embedding-Based Text Evaluation",
+      "url": "https://arxiv.org/abs/2612.27932",
+      "source": "arXiv - Computation and Language",
+      "source_id": "arxiv_cl",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-18T05:00:00+00:00",
+      "category": "Trustworthy AI",
+      "categories": [
+        "Trustworthy AI"
+      ],
+      "tags": [
+        "Trustworthy AI",
+        "Safety",
+        "Evaluation"
+      ],
+      "excerpt": "Embedding-based text evaluation metrics rely on contextual representations to assess semantic similarity, yet the influence of representation regularization on their alignment with human judgments remains insufficiently understood. This study investigates whether modifying BERT encoder training through different regularization strategies can improve human-aligned summary evaluation.…",
+      "authors": [
+        "Zahra Sadeghi, Gabriel Spadon, Evangelos Milios"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.27932",
+      "relevance_score": 78.7,
+      "freshness_score": 100.0,
+      "priority_score": 75.8,
+      "priority_label": "Relevant",
+      "rank": 91
+    },
+    {
+      "id": "f8f2c6d527519272a322",
+      "title": "Act, Observe, Evolve: Dynamics-Grounded Real2Sim2Real for Adaptive Deformable Manipulation",
+      "url": "https://arxiv.org/abs/2612.28265",
+      "source": "arXiv - Robotics",
+      "source_id": "arxiv_robotics",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-18T05:00:00+00:00",
+      "category": "AI Agents",
+      "categories": [
+        "AI Agents",
+        "Robotics & Embodied AI",
+        "Trustworthy AI"
+      ],
+      "tags": [
+        "AI Agents",
+        "Agents",
+        "Evaluation"
+      ],
+      "excerpt": "How can robots learn to manipulate complex deformable objects through scalable physical experimentation? Real-world trials are costly and difficult to reproduce, while simulation requires accurate predictions of object responses to new actions. Our key insight is that object dynamics connects physical world modeling and manipulation policy learning. We introduce Act, Observe, Evolve…",
+      "authors": [
+        "Jingchen Nie, Ningyue Wang, Rongjin Zheng, Guangqi Jiang, Yuxuan Xu, Kunqi Xu, Mengdi Xu, Mingyu Ding, Xueyan Zou"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.28265",
+      "relevance_score": 73.8,
+      "freshness_score": 100.0,
+      "priority_score": 76.2,
+      "priority_label": "Relevant",
+      "rank": 111
+    },
+    {
+      "id": "0cfbafa012902f28b3ed",
+      "title": "Adaptive Human Oversight for Targeting: A Dynamic State Variable Framework",
+      "url": "https://arxiv.org/abs/2612.27429",
+      "source": "arXiv - Artificial Intelligence",
+      "source_id": "arxiv_ai",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-18T05:00:00+00:00",
+      "category": "AI Policy & Governance",
+      "categories": [
+        "AI Policy & Governance"
+      ],
+      "tags": [
+        "AI Policy & Governance",
+        "Regulation"
+      ],
+      "excerpt": "AI-enabled targeting can shift delay from nomination to human validation and authorization. This paper models commander/target-release-authority attention as a limited resource in a time-sensitive targeting simulation motivated by systems such as Palantir's Maven Smart System. An oversight policy selects approval, guidance, escalation, deferral, or execution within delegated limits.…",
+      "authors": [
+        "Matthew L. Corbett"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.27429",
+      "relevance_score": 59.0,
+      "freshness_score": 100.0,
+      "priority_score": 72.8,
+      "priority_label": "Relevant",
+      "rank": 186
+    },
+    {
+      "id": "d15b06194f6985a64ceb",
+      "title": "Beyond Visual Denoising:A Physiology-Grounded Benchmark for Low-Count Dynamic SPECT",
+      "url": "https://arxiv.org/abs/2612.27796",
+      "source": "arXiv - Image and Video Processing",
+      "source_id": "arxiv_imaging",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-18T05:00:00+00:00",
+      "category": "Medical Imaging",
+      "categories": [
+        "Medical Imaging"
+      ],
+      "tags": [
+        "Medical Imaging",
+        "Evaluation",
+        "Imaging",
+        "Vision"
+      ],
+      "excerpt": "Low-count dynamic single-photon emission computed tomography (SPECT) denoising is usually optimized for image similarity, although its downstream purpose is often quantitative physiology. We introduce DynaSPECT-Bench, a reproducible benchmark containing 200 synthetic identities, paired rest (REST) and pharmacologic-stress (STRESS) sessions, 22 dynamic frames, and four count ratios.…",
+      "authors": [
+        "Yifei Zhang, Yufan Gu, Yaotian Yang, Dandan Zhang, Wei Fang, Hui Liu, Lei Wang, Jing Wu"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [
+        "https://arxiv.org/icons/licenses/by-4.0.png",
+        "https://arxiv.org/static/browse/0.3.4/images/icons/social/bibsonomy.png",
+        "https://arxiv.org/static/browse/0.3.4/images/icons/social/reddit.png"
+      ],
+      "arxiv_id": "2612.27796",
+      "relevance_score": 82.0,
+      "freshness_score": 100.0,
+      "priority_score": 79.7,
+      "priority_label": "Relevant",
+      "rank": 24
+    },
+    {
+      "id": "2c69194aafc8b666b291",
+      "title": "Combining Neural Networks and Physics-Based Analysis for Elemental Identification in X-Ray Fluorescence Spectra",
+      "url": "https://arxiv.org/abs/2612.28409",
+      "source": "arXiv - Image and Video Processing",
+      "source_id": "arxiv_imaging",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-18T05:00:00+00:00",
+      "category": "Medical Imaging",
+      "categories": [
+        "Medical Imaging",
+        "Trustworthy AI"
+      ],
+      "tags": [
+        "Medical Imaging",
+        "Evaluation",
+        "Imaging"
+      ],
+      "excerpt": "Elemental identification in X-ray fluorescence (XRF) spectra can be challenging due to overlapping emission lines, weak signals and detector artefacts. This study presents a method combining synthetic spectrum generation, deep learning and physics-based spectral analysis. A convolutional neural network (CNN), a Vision Transformer (ViT) and a hybrid CNN-ViT were trained on synthetic…",
+      "authors": [
+        "Thomas Ammendola"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.28409",
+      "relevance_score": 82.0,
+      "freshness_score": 100.0,
+      "priority_score": 76.8,
+      "priority_label": "Relevant",
+      "rank": 62
+    },
+    {
+      "id": "8b05a93187cb9bf98f86",
+      "title": "MolToken: Scaling a Molecular Foundation Model with Unified Graph Tokenization across Chemical and Biological Space",
+      "url": "https://arxiv.org/abs/2612.28622",
+      "source": "arXiv - Artificial Intelligence",
+      "source_id": "arxiv_ai",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-18T05:00:00+00:00",
+      "category": "Foundation Models",
+      "categories": [
+        "Foundation Models"
+      ],
+      "tags": [
+        "Foundation Models"
+      ],
+      "excerpt": "A central goal of molecular foundation modeling is to jointly model chemical and biological space. However, existing molecular foundation models often retain class-specific representations and encoding schemes even in joint modeling, while scaling behavior under a unified chemical representation remains underexplored. We introduce MolToken, a molecular foundation model with unified…",
+      "authors": [
+        "Shanyuan Cui, Zeyuan Guo, Enmao Diao, Xinhao Song, Chunchen Wang, Li Sun, Philip S. Yu, Chuan Shi"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.28622",
+      "relevance_score": 73.8,
+      "freshness_score": 100.0,
+      "priority_score": 76.2,
+      "priority_label": "Relevant",
+      "rank": 80
+    },
+    {
+      "id": "fd57490fe5f02ca5d5ee",
+      "title": "Not All Features Need Fusion: Rethinking Physical Complementarity in RGB-T Object Detection",
+      "url": "https://arxiv.org/abs/2612.28114",
+      "source": "arXiv - Computer Vision",
+      "source_id": "arxiv_cv",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-18T05:00:00+00:00",
+      "category": "Computer Vision",
+      "categories": [
+        "Computer Vision",
+        "Foundation Models"
+      ],
+      "tags": [
+        "Computer Vision"
+      ],
+      "excerpt": "RGB-T Object Detection has been extensively researched due to its broad applications, yet remains challenging under severe illumination variations. However, existing methods usually treat visible and infrared modalities as generic images without distinguishing distinct roles of underlying physical factors, resulting in illumination interference and insufficient cross-modal material…",
+      "authors": [
+        "Duanni Meng, Xinhui Huang, Maoxun Yuan, Xingxing Wei"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.28114",
+      "relevance_score": 65.6,
+      "freshness_score": 100.0,
+      "priority_score": 71.9,
+      "priority_label": "Relevant",
+      "rank": 165
+    },
+    {
+      "id": "c28781236c0faa82f060",
+      "title": "What Does Topography Tell a Flood Map Downscaling Model? An Empirical Study of Topographic Guidance",
+      "url": "https://arxiv.org/abs/2612.27768",
+      "source": "arXiv - Machine Learning",
+      "source_id": "arxiv_ml",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-18T05:00:00+00:00",
+      "category": "AI Policy & Governance",
+      "categories": [
+        "AI Policy & Governance",
+        "Foundation Models"
+      ],
+      "tags": [
+        "AI Policy & Governance",
+        "Evaluation",
+        "Open Source",
+        "Regulation"
+      ],
+      "excerpt": "Simulating accurate, high-resolution flood maps with hydrodynamic models on fine grids is computationally expensive and time-consuming for large catchments. A cheaper and faster alternative is to simulate the flood on a coarse grid and then apply flood map downscaling, which refines the resulting flood maps onto a fine grid. To address the ill-posedness of the refinement, flood map…",
+      "authors": [
+        "Zihao Luo, Zhonghou Xu, Conrad Zorn, Emily M. Lane, Jingfeng Zhang"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.27768",
+      "relevance_score": 59.0,
+      "freshness_score": 100.0,
+      "priority_score": 71.2,
+      "priority_label": "Relevant",
+      "rank": 184
+    },
+    {
+      "id": "3a3a73773918edc5ca41",
+      "title": "Solving the Inverse Problem for the Bloch--McConnell Equations in Quantitative CEST MRI",
+      "url": "https://arxiv.org/abs/2612.27629",
+      "source": "arXiv - Machine Learning",
+      "source_id": "arxiv_ml",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-18T05:00:00+00:00",
+      "category": "Medical Imaging",
+      "categories": [
+        "Medical Imaging"
+      ],
+      "tags": [
+        "Medical Imaging",
+        "Imaging"
+      ],
+      "excerpt": "Recovering spatially varying pool fractions and exchange rates from finitely sampled chemical exchange saturation transfer (CEST) Z-spectra is a nonlinear parameter-identification problem with coupled and repeatedly evaluated Bloch-McConnell (BM) dynamics. We formulate this problem using an implicit neural representation (INR) of the unknown parameter field and a differentiable BM…",
+      "authors": [
+        "Chu Chen, Raymond H. Chan, Graham Treece, Kannie W. Y. Chan, Carola-Bibiane Sch\\\"onlieb, Davide Murari"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.27629",
+      "relevance_score": 82.0,
+      "freshness_score": 100.0,
+      "priority_score": 76.8,
+      "priority_label": "Relevant",
+      "rank": 63
+    },
+    {
+      "id": "61b6f97428fe27ea6ea7",
+      "title": "Don't Put All Your Trust in One Bucket: Support-Preserving LLM-Guided Restarts for High-Dimensional Bayesian Optimization",
+      "url": "https://arxiv.org/abs/2612.28041",
+      "source": "arXiv - Machine Learning",
+      "source_id": "arxiv_ml",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-18T05:00:00+00:00",
+      "category": "Foundation Models",
+      "categories": [
+        "Foundation Models",
+        "Trustworthy AI"
+      ],
+      "tags": [
+        "Foundation Models",
+        "LLM",
+        "Safety",
+        "Regulation"
+      ],
+      "excerpt": "High-dimensional scientific design is central to materials discovery and formulation optimization, but often permits only tens to hundreds of expensive evaluations, making it difficult to localize promising regions from sparse initial observations. Large language models (LLMs) can provide useful semantic guidance at this stage, but such guidance may be incomplete or misleading. We…",
+      "authors": [
+        "Yuxin Li (Shanghai Artificial Intelligence Laboratory, Zhejiang University), Xinzhe Yuan (Harbin Institute of Technology, Shanghai Artificial Intelligence Laboratory), Jianshu Zhang (Shanghai Jiao Tong University, Shanghai Artificial Intelligence Laboratory), Nanyang Ye (Shanghai Jiao Tong University, Shanghai Artificial Intelligence Laboratory), Tianhang Zhou (China University of Petroleum), Qinying Gu (Shanghai Artificial Intelligence Laboratory)"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.28041",
+      "relevance_score": 73.8,
+      "freshness_score": 100.0,
+      "priority_score": 75.6,
+      "priority_label": "Relevant",
+      "rank": 103
+    },
+    {
+      "id": "0d84ae11b1c823bb0618",
+      "title": "Advantage-Guided Query Policy Optimization for Incremental Vision-Language Object Detection",
+      "url": "https://arxiv.org/abs/2612.27992",
+      "source": "arXiv - Computer Vision",
+      "source_id": "arxiv_cv",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-18T05:00:00+00:00",
+      "category": "Computer Vision",
+      "categories": [
+        "Computer Vision"
+      ],
+      "tags": [
+        "Computer Vision",
+        "Multimodal",
+        "Vision"
+      ],
+      "excerpt": "Incremental Vision-Language Object Detection (IVLOD) requires adapting a pre-trained open-vocabulary detector to sequential downstream tasks without accessing historical data, while learning new objects, mitigating catastrophic forgetting, and preserving inherited zero-shot generalization. Existing IVLOD methods mainly rely on parameter-efficient adaptation or modular updates, but…",
+      "authors": [
+        "Huaijie Wang, De Cheng, Lingfeng He, Zhipeng Xu, Jie Li, Nannan Wang, Xinbo Gao"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.27992",
+      "relevance_score": 65.6,
+      "freshness_score": 100.0,
+      "priority_score": 71.9,
+      "priority_label": "Relevant",
+      "rank": 166
+    },
+    {
+      "id": "3cbfc10f8991b80808cc",
+      "title": "PhysOne 1.0: Geometry-Aware Attention and Mixture-of-Experts for Physics Foundation Model",
+      "url": "https://arxiv.org/abs/2612.27674",
+      "source": "arXiv - Machine Learning",
+      "source_id": "arxiv_ml",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-18T05:00:00+00:00",
+      "category": "Foundation Models",
+      "categories": [
+        "Foundation Models"
+      ],
+      "tags": [
+        "Foundation Models"
+      ],
+      "excerpt": "Training a single neural simulator across engineering domains is difficult because both the geometry and the governing equations vary across tasks. We introduce PhysOne, a sparse neural operator that shares geometric representations across domains and uses specialized experts for physics-dependent transformations. A continuous encoder represents each computational point using its…",
+      "authors": [
+        "Jiashan Gao, Kaifeng Jiang, Ruijie Wang, Haixu Zhao, Hao Chen"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.27674",
+      "relevance_score": 73.8,
+      "freshness_score": 100.0,
+      "priority_score": 76.2,
+      "priority_label": "Relevant",
+      "rank": 81
+    },
+    {
+      "id": "a0a432e16fdadc53fab3",
+      "title": "Stem Fission: Source Separation Using Pre-learned Embeddings",
+      "url": "https://arxiv.org/abs/2612.27694",
+      "source": "arXiv - Machine Learning",
+      "source_id": "arxiv_ml",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-18T05:00:00+00:00",
+      "category": "Foundation Models",
+      "categories": [
+        "Foundation Models"
+      ],
+      "tags": [
+        "Foundation Models",
+        "Evaluation"
+      ],
+      "excerpt": "Music source separation is conventionally formulated as a purely supervised learning problem, where models train on mixtures paired with ground-truth isolated stems. However, high-quality multitrack recordings with separated stems are scarce compared to the vast corpora of mixed audio available for self-supervised representation learning. We introduce Stem Fission, a music source…",
+      "authors": [
+        "Reuben Dunn, Labinot Polisi, Zhentian Qian, Jiahui Cheng, Gene-Ping Yang"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.27694",
+      "relevance_score": 73.8,
+      "freshness_score": 100.0,
+      "priority_score": 76.2,
+      "priority_label": "Relevant",
+      "rank": 82
+    },
+    {
+      "id": "5cf60aec3920a4a05468",
+      "title": "Where Does the Alignment Lie? What Language Models and Reading Brains Actually Share",
+      "url": "https://arxiv.org/abs/2612.28320",
+      "source": "arXiv - Computation and Language",
+      "source_id": "arxiv_cl",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-18T05:00:00+00:00",
+      "category": "Trustworthy AI",
+      "categories": [
+        "Trustworthy AI",
+        "Foundation Models"
+      ],
+      "tags": [
+        "Trustworthy AI",
+        "LLM",
+        "Safety"
+      ],
+      "excerpt": "Language models can predict neural activity recorded during reading, and this is frequently interpreted as evidence that models and human brains process language in similar ways. However, prediction alone does not explain what is being shared. We therefore ask which model features are responsible for this predictive alignment, testing the question at the word level where semantic…",
+      "authors": [
+        "Maria K. Tzevelekou, Alexandros Barmperis, George K. Matsopoulos"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.28320",
+      "relevance_score": 78.7,
+      "freshness_score": 100.0,
+      "priority_score": 75.8,
+      "priority_label": "Relevant",
+      "rank": 92
+    },
+    {
+      "id": "3d14f6c4bef968a55927",
+      "title": "ForceLab: A Benchmark for Exploring Force Integration in Contact-Rich Manipulation",
+      "url": "https://arxiv.org/abs/2612.28978",
+      "source": "arXiv - Robotics",
+      "source_id": "arxiv_robotics",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-18T05:00:00+00:00",
+      "category": "Robotics & Embodied AI",
+      "categories": [
+        "Robotics & Embodied AI"
+      ],
+      "tags": [
+        "Robotics & Embodied AI",
+        "Multimodal",
+        "Evaluation",
+        "Vision",
+        "Regulation"
+      ],
+      "excerpt": "Force/torque feedback complements vision and helps robots regulate contact in manipulation. Yet varying observation and control settings across studies hinder comparing policy force integration. We introduce ForceLab, an eight-task simulation benchmark spanning stable holding, contact sensing and regulation, constrained assembly, and sustained sliding contact. It unifies visual,…",
+      "authors": [
+        "Linqi Han, Yifu Yuan, Yaoting Huang, Shuoheng Zhang, Xianze Yao, Jiarui He, Chengwen Li, Pengyi Li, Hongyao Tang, Yan Zheng, Jianye Hao"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.28978",
+      "relevance_score": 65.6,
+      "freshness_score": 100.0,
+      "priority_score": 76.0,
+      "priority_label": "Relevant",
+      "rank": 85
+    },
+    {
+      "id": "790a5f6324ff87d0933e",
+      "title": "Spec-WAM: Efficient World-Action Models with Feedback-Grounded Speculative Inference",
+      "url": "https://arxiv.org/abs/2612.29141",
+      "source": "arXiv - Robotics",
+      "source_id": "arxiv_robotics",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-18T05:00:00+00:00",
+      "category": "Trustworthy AI",
+      "categories": [
+        "Trustworthy AI",
+        "Robotics & Embodied AI"
+      ],
+      "tags": [
+        "Trustworthy AI",
+        "Evaluation",
+        "Vision"
+      ],
+      "excerpt": "World-action models (WAMs) generate robot actions from video-generation priors, but their iterative denoising delays every response to a new observation. Computing ahead during action execution can reduce this delay, yet the predicted video and actions may become inconsistent with the observations that actually arrive. We introduce Spec-WAM, a training-free speculative inference…",
+      "authors": [
+        "Siyuan Yang, Ping He, Soheil Kolouri, Zhengzhong Tu"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.29141",
+      "relevance_score": 78.7,
+      "freshness_score": 100.0,
+      "priority_score": 77.6,
+      "priority_label": "Relevant",
+      "rank": 104
+    },
+    {
+      "id": "ed6af1e01cc07fff1108",
+      "title": "Seek Before Fusion: Adaptive Thermal Retrieval for Unaligned RGB-T Salient Object Detection",
+      "url": "https://arxiv.org/abs/2612.28143",
+      "source": "arXiv - Computer Vision",
+      "source_id": "arxiv_cv",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-18T05:00:00+00:00",
+      "category": "Computer Vision",
+      "categories": [
+        "Computer Vision"
+      ],
+      "tags": [
+        "Computer Vision",
+        "Vision",
+        "Regulation"
+      ],
+      "excerpt": "Unaligned RGB-Thermal (RGB-T) salient object detection aims to integrate original visible and thermal infrared image pairs for accurate detection without manual registration. Existing methods mainly follow a correspondence-centric paradigm, establishing modality correspondence through explicit geometric transformation or implicit feature correlation. Although alleviating spatial…",
+      "authors": [
+        "Kunpeng Wang, Shuo Zhang, Qiao Lin Ye"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.28143",
+      "relevance_score": 65.6,
+      "freshness_score": 100.0,
+      "priority_score": 71.9,
+      "priority_label": "Relevant",
+      "rank": 167
+    },
+    {
+      "id": "bea27258d6d95f81b434",
+      "title": "Assessing Cross-Cohort Generalization of Medical Foundation Models for MRI-based Alzheimer's Disease Classification",
+      "url": "https://arxiv.org/abs/2612.28298",
+      "source": "arXiv - Artificial Intelligence",
+      "source_id": "arxiv_ai",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-18T05:00:00+00:00",
+      "category": "Medical Imaging",
+      "categories": [
+        "Medical Imaging",
+        "Foundation Models",
+        "Medical AI"
+      ],
+      "tags": [
+        "Medical Imaging",
+        "Medical",
+        "Imaging"
+      ],
+      "excerpt": "Foundation models (FMs) are trained to learn generalizable features that can be adapted to downstream tasks with limited labeled data. However, their features may encode cohort-specific information that could bias downstream classifiers toward the cohort used for adaptation. We investigated whether the separability of the adaptation and target cohorts in the FM feature space is…",
+      "authors": [
+        "Kaouther Mouheb, Gennady V. Roshchupkin, Racha Badreddine, Myrthe F. van Haaften, Wenjie Kang, Stefan Klein, Esther E. Bron, for the Alzheimer's Disease Neuroimaging Initiative"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.28298",
+      "relevance_score": 82.0,
+      "freshness_score": 100.0,
+      "priority_score": 76.8,
+      "priority_label": "Relevant",
+      "rank": 64
+    },
+    {
+      "id": "7bd7f384fbb107624dad",
+      "title": "PLD-Tooth: Prior-Guided Latent Diffusion for 3D Tooth Reconstruction from Panoramic Radiograph and Crown",
+      "url": "https://arxiv.org/abs/2612.28237",
+      "source": "arXiv - Computer Vision",
+      "source_id": "arxiv_cv",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-18T05:00:00+00:00",
+      "category": "Medical Imaging",
+      "categories": [
+        "Medical Imaging"
+      ],
+      "tags": [
+        "Medical Imaging",
+        "Medical"
+      ],
+      "excerpt": "Reconstructing accurate 3D tooth geometry from panoramic radiographs is clinically important yet highly challenging, as panoramic imaging provides ambiguous 2D projections with severe overlap and limited depth information. Existing methods typically learn a direct mapping from panoramic radiographs to 3D tooth shapes, making it difficult to recover anatomically plausible tooth…",
+      "authors": [
+        "Yaqian Liang, Baidong Zhao, Shaofeng Wang, Hongxia Deng, Yanwen Guo"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.28237",
+      "relevance_score": 82.0,
+      "freshness_score": 100.0,
+      "priority_score": 76.8,
+      "priority_label": "Relevant",
+      "rank": 65
+    },
+    {
+      "id": "a0708418b6b94a7810c2",
+      "title": "View-aware Semi-supervised Multi-task Learning Framework for Fetal Cardiac Ultrasound",
+      "url": "https://arxiv.org/abs/2612.28165",
+      "source": "arXiv - Computer Vision",
+      "source_id": "arxiv_cv",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-18T05:00:00+00:00",
+      "category": "Medical Imaging",
+      "categories": [
+        "Medical Imaging"
+      ],
+      "tags": [
+        "Medical Imaging",
+        "Medical"
+      ],
+      "excerpt": "Fetal cardiac ultrasound interpretation is particularly challenging for semi-supervised learning due to small, low-contrast structures, substantial variation in fetal pose, acoustic shadowing, and the scarcity of labeled data. We present a View-Aware Semi-supervised Multi-Task(VAST) framework for fetal cardiac ultrasound segmentation and classification. VAST consists of three…",
+      "authors": [
+        "Qiujin Wang, Wenzheng Huang, Jiachen Yuan, Zhennong Chen, Silvia Spinato, Netzahualcoyotl Hernandez-Cruz"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.28165",
+      "relevance_score": 82.0,
+      "freshness_score": 100.0,
+      "priority_score": 76.8,
+      "priority_label": "Relevant",
+      "rank": 66
+    },
+    {
+      "id": "44f18487995a9acdf2ae",
+      "title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
+      "url": "https://arxiv.org/abs/2612.29005",
+      "source": "arXiv - Computation and Language",
+      "source_id": "arxiv_cl",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-18T05:00:00+00:00",
+      "category": "AI Agents",
+      "categories": [
+        "AI Agents"
+      ],
+      "tags": [
+        "AI Agents",
+        "LLM",
+        "Multimodal",
+        "Agents",
+        "Vision",
+        "Regulation"
+      ],
+      "excerpt": "In face-to-face conversation, unspoken meaning often surfaces through fleeting nonverbal shifts: brief visual or vocal departures from personal baselines in dyadic context. Prior paradigms treat behavior as fixed-label clip classification or generic video QA, missing dyadic interaction. We introduce Agentic Behavioral Perception, framing behavioral observation as active,…",
+      "authors": [
+        "Junjie Chen, Yanbin Hao, Pengyu Liu, Meng Wang"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.29005",
+      "relevance_score": 73.8,
+      "freshness_score": 100.0,
+      "priority_score": 76.2,
+      "priority_label": "Relevant",
+      "rank": 83
+    },
+    {
+      "id": "5256329537ec7a3378ae",
+      "title": "Comparison of a report-based clinical FJUN TI-RADS workflow and static-image commercial ultrasound image-analysis workflows for thyroid nodules: a retrospective diagnostic accuracy study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43206782",
+      "source": "PubMed - Medical AI",
+      "source_id": "pubmed_medical_ai",
+      "source_class": "Biomedical Index",
+      "source_tier": 1,
+      "content_type": "Biomedical",
+      "publication_status": "Journal Article",
+      "date": "2026-12-18T00:00:00+00:00",
+      "category": "Medical Imaging",
+      "categories": [
+        "Medical Imaging",
+        "Medical AI"
+      ],
+      "tags": [
+        "Medical Imaging",
+        "Medical",
+        "Imaging",
+        "Vision"
+      ],
+      "excerpt": "Commercial artificial intelligence-based ultrasound image-analysis systems differ in image inputs and embedded risk frameworks, and comparisons with report-based clinical assessment may be affected by unequal information inputs. We compared one report-based clinical Fujian Union Hospital thyroid imaging reporting and data system (FJUN TI-RADS) workflow with three static-image commercial…",
+      "authors": [
+        "Zhenyan Fang",
+        "Meijuan Zheng",
+        "Zhiyong Li",
+        "Shun Chen",
+        "Cong Chen",
+        "Zhenhu Lin",
+        "Rongxi Liang",
+        "Huanzhong Su"
+      ],
+      "venue": "BMC medical imaging",
+      "manual": false,
+      "related": [],
+      "images": [
+        "https://media.springernature.com/m685/springer-static/image/art%3A10.1186%2Fs12880-026-02961-5/MediaObjects/12880_2026_2961_Fig1_HTML.png",
+        "https://media.springernature.com/w215h120/springer-static/image/art%3A10.1007%2Fs00330-025-11434-2/MediaObjects/330_2025_11434_Fig1_HTML.png",
+        "https://media.springernature.com/w215h120/springer-static/image/art%3A10.1007%2Fs10278-024-01120-y/MediaObjects/10278_2024_1120_Fig1_HTML.png",
+        "https://media.springernature.com/w215h120/springer-static/image/art%3A10.1007%2Fs12020-025-04198-8/MediaObjects/12020_2025_4198_Fig1_HTML.png"
+      ],
+      "pmid": "43206782",
+      "doi": "10.1186/s12880-026-02961-5",
+      "relevance_score": 82.0,
+      "freshness_score": 100.0,
+      "priority_score": 84.1,
+      "priority_label": "High relevance",
+      "rank": 2
+    },
+    {
+      "id": "949206b6fb0069b106ca",
+      "title": "Intraoperative Artificial Intelligence in Lung Cancer Surgery: Current Advances and Future Directions.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43207548",
+      "source": "PubMed - Medical AI",
+      "source_id": "pubmed_medical_ai",
+      "source_class": "Biomedical Index",
+      "source_tier": 1,
+      "content_type": "Biomedical",
+      "publication_status": "Journal Article",
+      "date": "2026-12-18T00:00:00+00:00",
+      "category": "Medical Imaging",
+      "categories": [
+        "Medical Imaging",
+        "Medical AI"
+      ],
+      "tags": [
+        "Medical Imaging",
+        "Multimodal",
+        "Evaluation",
+        "Medical",
+        "Imaging",
+        "Robotics",
+        "Vision"
+      ],
+      "excerpt": "Artificial intelligence (AI) is being investigated for anatomical recognition, surgical navigation, and intraoperative decision-making in video-assisted thoracoscopic and robot-assisted thoracic surgery. Although AI has been studied extensively for preoperative planning and postoperative analysis, most intraoperative applications remain in research or early clinical validation. This…",
+      "authors": [
+        "Jieun Oh",
+        "Min-Woong Kang"
+      ],
+      "venue": "Journal of chest surgery",
+      "manual": false,
+      "related": [],
+      "images": [
+        "https://www.jchestsurg.org/asset/images/og-img.jpg",
+        "https://www.jchestsurg.org/asset/images/sub/ic-split.png",
+        "https://www.jchestsurg.org/journal/img/orcid.png",
+        "https://www.jchestsurg.org/asset/images/sub/ic-split-pdf.png"
+      ],
+      "pmid": "43207548",
+      "doi": "10.5090/jcs.26.222",
+      "relevance_score": 82.0,
+      "freshness_score": 100.0,
+      "priority_score": 84.1,
+      "priority_label": "High relevance",
+      "rank": 3
+    },
+    {
+      "id": "63af7e5b722570446d76",
+      "title": "Tumor Organoids as Next-generation Models for Cancer Research and Personalized Medicine.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43207463",
+      "source": "PubMed - Medical AI",
+      "source_id": "pubmed_medical_ai",
+      "source_class": "Biomedical Index",
+      "source_tier": 1,
+      "content_type": "Biomedical",
+      "publication_status": "Journal Article",
+      "date": "2026-12-18T00:00:00+00:00",
+      "category": "Medical AI",
+      "categories": [
+        "Medical AI"
+      ],
+      "tags": [
+        "Medical AI",
+        "Medical",
+        "Vision"
+      ],
+      "excerpt": "Tumor organoids rose quickly and reshaped cancer research. Grown directly from patient tumors, these three-dimensional cultures keep the genetic layout, behavior patterns, and drug reactions of the original tissue with striking accuracy. Their ability to hold onto the chaotic mix of cell types inside a single tumor gives them sharP value in personalized treatment planning, and their…",
+      "authors": [
+        "Ganesh S Bose",
+        "Richa Kumari",
+        "Prajakta Reur",
+        "Smriti P K Mittal",
+        "Abhijeet P Kulkarni",
+        "Rashmi A Gudur",
+        "Anand K Gudur",
+        "Kailas D Datkhile"
+      ],
+      "venue": "Annals of African medicine",
+      "manual": false,
+      "related": [],
+      "images": [
+        "https://www.ovid.com//images/og_image_white.webp"
+      ],
+      "pmid": "43207463",
+      "doi": "10.4103/aam.aam_590_26",
+      "relevance_score": 78.7,
+      "freshness_score": 100.0,
+      "priority_score": 83.1,
+      "priority_label": "High relevance",
+      "rank": 9
+    },
+    {
+      "id": "a6631d989f7750d69989",
+      "title": "Advances in radiomics and multi-omics for risk stratification in cerebral cavernous malformations: a systematic review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43207125",
+      "source": "PubMed - Medical AI",
+      "source_id": "pubmed_medical_ai",
+      "source_class": "Biomedical Index",
+      "source_tier": 1,
+      "content_type": "Biomedical",
+      "publication_status": "Journal Article",
+      "date": "2026-12-18T00:00:00+00:00",
+      "category": "Medical AI",
+      "categories": [
+        "Medical AI"
+      ],
+      "tags": [
+        "Medical AI",
+        "Multimodal",
+        "Medical",
+        "Science",
+        "Privacy"
+      ],
+      "excerpt": "Risk stratification for hemorrhage and surgical decision-making remain the cornerstone of managing cerebral cavernous malformations (CCMs). Because current clinical grading systems often fail to capture the biological heterogeneity of these lesions, the integration of high-dimensional omics data via computational modeling has emerged as a critical translational frontier. Following…",
+      "authors": [
+        "Xuchen Dong",
+        "Hongfei Zhang",
+        "Zongze Li",
+        "Ganglei Li",
+        "Ying Xiao",
+        "Tonglin Pan",
+        "Yu Ma",
+        "Kai Quan"
+      ],
+      "venue": "Chinese neurosurgical journal",
+      "manual": false,
+      "related": [],
+      "images": [
+        "https://media.springernature.com/m685/springer-static/image/art%3A10.1186%2Fs41016-026-00453-7/MediaObjects/41016_2026_453_Fig1_HTML.png",
+        "https://media.springernature.com/w215h120/springer-static/image/art%3A10.1038%2Fs41598-026-72428-8/MediaObjects/41598_2026_72428_Fig1_HTML.png",
+        "https://media.springernature.com/w215h120/springer-static/image/art%3A10.1186%2Fs41016-019-0183-6/MediaObjects/41016_2019_183_Fig1_HTML.png",
+        "https://media.springernature.com/lw685/springer-static/image/art%3A10.1186%2Fs41016-026-00453-7/MediaObjects/41016_2026_453_Fig2_HTML.png?as=webp"
+      ],
+      "pmid": "43207125",
+      "doi": "10.1186/s41016-026-00453-7",
+      "relevance_score": 78.7,
+      "freshness_score": 100.0,
+      "priority_score": 84.2,
+      "priority_label": "High relevance",
+      "rank": 10
+    },
+    {
+      "id": "146c789862840a0a5789",
+      "title": "Artificial Intelligence in Cancer and Infectious Diseases Therapeutics: Current State-of-the-Art, Challenges, and Perspectives.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43208129",
+      "source": "PubMed - Medical AI",
+      "source_id": "pubmed_medical_ai",
+      "source_class": "Biomedical Index",
+      "source_tier": 1,
+      "content_type": "Biomedical",
+      "publication_status": "Journal Article",
+      "date": "2026-12-18T00:00:00+00:00",
+      "category": "Medical AI",
+      "categories": [
+        "Medical AI",
+        "Medical Imaging",
+        "Trustworthy AI"
+      ],
+      "tags": [
+        "Medical AI",
+        "Multimodal",
+        "Medical",
+        "Privacy"
+      ],
+      "excerpt": "Cancer and infectious diseases continue to be major global health challenges, causing significant morbidity and mortality across diverse populations. Recent breakthroughs in artificial intelligence (AI) are transforming biomedical research by enabling data-driven approaches to diagnosis, treatment selection, disease monitoring, and outcome prediction. In oncology, AI-based tools…",
+      "authors": [
+        "Subramanian Muthamil",
+        "Pandiyan Muthuramalingam",
+        "Ravi Jothi",
+        "Subramani Pandian",
+        "Periyasamy Rathinapriya",
+        "Collince Omondi Awere",
+        "Palanichamy Selvaraj",
+        "Ji-Hyo Lyu"
+      ],
+      "venue": "MedComm",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "pmid": "43208129",
+      "doi": "10.1002/mco2.71225",
+      "relevance_score": 78.7,
+      "freshness_score": 100.0,
+      "priority_score": 83.5,
+      "priority_label": "High relevance",
+      "rank": 6
+    },
+    {
+      "id": "40bdb60fcfe715fbd0b6",
+      "title": "Beyond the scores: the added value of clinical context in AI-assisted neuropsychological diagnosis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43207394",
+      "source": "PubMed - Medical AI",
+      "source_id": "pubmed_medical_ai",
+      "source_class": "Biomedical Index",
+      "source_tier": 1,
+      "content_type": "Biomedical",
+      "publication_status": "Journal Article",
+      "date": "2026-12-18T00:00:00+00:00",
+      "category": "Medical AI",
+      "categories": [
+        "Medical AI",
+        "Foundation Models"
+      ],
+      "tags": [
+        "Medical AI",
+        "LLM",
+        "Medical"
+      ],
+      "excerpt": "Neuropsychological diagnosis requires integration of psychometric findings with behavioral observations, clinical history, and contextual information; however, the performance of language models (LLMs) on diagnosis-extraction and diagnostic-inference tasks, and the contribution of additional clinical context, remain unclear. This study evaluated LLM performance for (1) automated…",
+      "authors": [
+        "April D Thames",
+        "Brittany Wolff",
+        "Douglas S Bell"
+      ],
+      "venue": "Journal of clinical and experimental neuropsychology",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "pmid": "43207394",
+      "doi": "10.1080/13803395.2026.2777227",
+      "relevance_score": 78.7,
+      "freshness_score": 100.0,
+      "priority_score": 83.1,
+      "priority_label": "High relevance",
+      "rank": 11
+    },
     {
       "id": "b1fba7af952dba661b68",
       "title": "To adapt an AI model to a small device, keep its training notes concise",
@@ -477,8 +2768,8 @@
         "https://mistral.ai/_astro/mistral-monorepo-prs-pass-1(2)_Z9r7ou.webp?dpl=6b2456e57eadbd7ed4e5ee07"
       ],
       "relevance_score": 73.8,
-      "freshness_score": 100.0,
-      "priority_score": 82.0,
+      "freshness_score": 94.0,
+      "priority_score": 80.7,
       "priority_label": "High relevance",
       "rank": 15
     },
@@ -516,8 +2807,8 @@
       "related": [],
       "images": [],
       "relevance_score": 73.8,
-      "freshness_score": 100.0,
-      "priority_score": 77.6,
+      "freshness_score": 94.0,
+      "priority_score": 76.3,
       "priority_label": "Relevant",
       "rank": 44
     },
@@ -548,8 +2839,8 @@
         "https://www.datocms-assets.com/64837/1797437069-molmo3-vllm-six-steps-cover.png?w=200"
       ],
       "relevance_score": 47.6,
-      "freshness_score": 100.0,
-      "priority_score": 73.4,
+      "freshness_score": 94.0,
+      "priority_score": 72.1,
       "priority_label": "Relevant",
       "rank": 197
     },
@@ -2769,6 +5060,51 @@
       "rank": 9
     },
     {
+      "id": "afc5a8c0e4f601ec2bd0",
+      "title": "Denture care-AI: An expert-based evaluation of a voice-driven artificial intelligence agent for complete denture follow-up.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43206243",
+      "source": "PubMed - Medical AI",
+      "source_id": "pubmed_medical_ai",
+      "source_class": "Biomedical Index",
+      "source_tier": 1,
+      "content_type": "Biomedical",
+      "publication_status": "Journal Article",
+      "date": "2026-12-17T00:00:00+00:00",
+      "category": "AI Agents",
+      "categories": [
+        "AI Agents",
+        "Foundation Models",
+        "Medical AI"
+      ],
+      "tags": [
+        "AI Agents",
+        "LLM",
+        "Agents",
+        "Evaluation",
+        "Medical"
+      ],
+      "excerpt": "Voice-based artificial intelligence (AI) conversational agents have been increasingly proposed for remote dental follow-up; however, their conversational quality, emotional appropriateness, and contextual adaptability in prosthodontic teleconsultation remain insufficiently evaluated. The purpose of this study was to comparatively assess the conversational performance of 3 frontier large…",
+      "authors": [
+        "Aryender Singh",
+        "Balavignesh Senthilvel Palani",
+        "Manu Rathee",
+        "Sarthak Singh Tomar",
+        "Shefali Singla",
+        "Nang Nalika Moungkhom"
+      ],
+      "venue": "The Journal of prosthetic dentistry",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "pmid": "43206243",
+      "doi": "10.1016/j.prosdent.2026.11.023",
+      "relevance_score": 73.8,
+      "freshness_score": 94.0,
+      "priority_score": 80.3,
+      "priority_label": "High relevance",
+      "rank": 26
+    },
+    {
       "id": "3fdfb1c60c8b5cf9d86e",
       "title": "Genetic algorithms in neuroradiology: a systematic review.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43200125",
@@ -3425,6 +5761,46 @@
       "priority_score": 79.8,
       "priority_label": "Relevant",
       "rank": 30
+    },
+    {
+      "id": "404e3ce5cee05bb7337a",
+      "title": "Narrative review on the development of multi target pharmacological agents for the management of Inflammation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43206327",
+      "source": "PubMed - Medical AI",
+      "source_id": "pubmed_medical_ai",
+      "source_class": "Biomedical Index",
+      "source_tier": 1,
+      "content_type": "Biomedical",
+      "publication_status": "Journal Article",
+      "date": "2026-12-17T00:00:00+00:00",
+      "category": "AI for Science",
+      "categories": [
+        "AI for Science",
+        "Medical AI"
+      ],
+      "tags": [
+        "AI for Science",
+        "Medical",
+        "Science"
+      ],
+      "excerpt": "Inflammation is a biological response that is a complex process and involves multiple and intricate pathways. These pathways include NF-κB, JAK-STAT, MAPK, and COX pathways. Conventional anti-inflammatory agents have been developed and proven effective in treating inflammation. However, their use is limited in that they are only partially effective. In this narrative review, the…",
+      "authors": [
+        "Milan Chauhan",
+        "Anjna Rani",
+        "Rupa Mazumder",
+        "Rakhi Mishra"
+      ],
+      "venue": "Immunopharmacology and immunotoxicology",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "pmid": "43206327",
+      "doi": "10.1080/08923973.2026.2781599",
+      "relevance_score": 70.5,
+      "freshness_score": 94.0,
+      "priority_score": 79.4,
+      "priority_label": "Relevant",
+      "rank": 38
     },
     {
       "id": "3752fe967b6e03d1d0e6",
@@ -7727,8 +10103,8 @@
       "related": [],
       "images": [],
       "relevance_score": 73.8,
-      "freshness_score": 94.0,
-      "priority_score": 72.2,
+      "freshness_score": 86.0,
+      "priority_score": 70.5,
       "priority_label": "Relevant",
       "rank": 142
     },
@@ -7759,8 +10135,8 @@
       "related": [],
       "images": [],
       "relevance_score": 73.8,
-      "freshness_score": 94.0,
-      "priority_score": 72.2,
+      "freshness_score": 86.0,
+      "priority_score": 70.5,
       "priority_label": "Relevant",
       "rank": 139
     },
@@ -7794,9 +10170,9 @@
         "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bun.2e16d0ba.fill-300x300.format-webp.webp"
       ],
       "relevance_score": 73.8,
-      "freshness_score": 94.0,
-      "priority_score": 80.7,
-      "priority_label": "High relevance",
+      "freshness_score": 86.0,
+      "priority_score": 78.9,
+      "priority_label": "Relevant",
       "rank": 10
     },
     {
@@ -7831,8 +10207,8 @@
       "related": [],
       "images": [],
       "relevance_score": 65.6,
-      "freshness_score": 94.0,
-      "priority_score": 72.3,
+      "freshness_score": 86.0,
+      "priority_score": 70.5,
       "priority_label": "Relevant",
       "rank": 152
     },
@@ -7866,9 +10242,9 @@
         "https://images.ctfassets.net/kftzwdyauwt9/6Nl6jE7skz5Ae5kqacPdTm/c8226e2327bcea10b957b6a8dfbb0f14/Sierra-Art-Card-1080.png?w=3840&q=90&fm=webp"
       ],
       "relevance_score": 73.8,
-      "freshness_score": 94.0,
-      "priority_score": 80.7,
-      "priority_label": "High relevance",
+      "freshness_score": 86.0,
+      "priority_score": 78.9,
+      "priority_label": "Relevant",
       "rank": 38
     },
     {
@@ -7902,9 +10278,9 @@
         "https://images.ctfassets.net/kftzwdyauwt9/6IxY662lnaZansOYahraPR/944ebce591f1e329775a9007130d67bb/millennium-expands-openai-access-cover.png?w=3840&q=90&fm=webp"
       ],
       "relevance_score": 73.8,
-      "freshness_score": 94.0,
-      "priority_score": 80.7,
-      "priority_label": "High relevance",
+      "freshness_score": 86.0,
+      "priority_score": 78.9,
+      "priority_label": "Relevant",
       "rank": 23
     },
     {
@@ -15502,9 +17878,9 @@
       "related": [],
       "images": [],
       "relevance_score": 73.8,
-      "freshness_score": 86.0,
-      "priority_score": 70.5,
-      "priority_label": "Relevant",
+      "freshness_score": 72.0,
+      "priority_score": 67.4,
+      "priority_label": "Latest",
       "rank": 142
     },
     {
@@ -33388,8 +35764,8 @@
       "related": [],
       "images": [],
       "relevance_score": 73.8,
-      "freshness_score": 72.0,
-      "priority_score": 67.4,
+      "freshness_score": 56.0,
+      "priority_score": 63.9,
       "priority_label": "Latest",
       "rank": 145
     },
@@ -33428,8 +35804,8 @@
         "https://bair.berkeley.edu/static/blog/bair-at-neurips-2026/cover.jpg"
       ],
       "relevance_score": 73.8,
-      "freshness_score": 72.0,
-      "priority_score": 75.2,
+      "freshness_score": 56.0,
+      "priority_score": 71.6,
       "priority_label": "Relevant",
       "rank": 21
     },

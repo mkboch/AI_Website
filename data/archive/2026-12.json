@@ -1,9 +1,587 @@
 {
   "schema_version": 2,
   "month": "2026-12",
-  "updated_at": "2026-12-21T15:49:10.277453+00:00",
-  "item_count": 1369,
+  "updated_at": "2026-12-22T00:50:03.531550+00:00",
+  "item_count": 1395,
   "items": [
+    {
+      "id": "1e16abba1f4299890116",
+      "title": "Hardening Neural Networks for Space",
+      "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence",
+      "source": "Berkeley AI Research",
+      "source_id": "bair",
+      "source_class": "Academic Lab",
+      "source_tier": 1,
+      "content_type": "Research",
+      "publication_status": "Research",
+      "date": "2026-12-21T21:30:00+00:00",
+      "category": "Trustworthy AI",
+      "categories": [
+        "Trustworthy AI",
+        "AI Systems & Hardware",
+        "Foundation Models"
+      ],
+      "tags": [
+        "Trustworthy AI",
+        "Safety",
+        "Vision",
+        "Hardware"
+      ],
+      "excerpt": "With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardware itself is hard to protect, like spacecraft, particle detectors, and reactors. A model’s weights, stored in memory, remain susceptible to degradation from a high-energy particle that can…",
+      "authors": [],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [
+        "https://bair.berkeley.edu/static/blog/hardening-intelligence/image1.jpg",
+        "https://bair.berkeley.edu/static/blog/hardening-intelligence/image2.png"
+      ],
+      "arxiv_id": "2610.27621",
+      "relevance_score": 78.7,
+      "freshness_score": 100.0,
+      "priority_score": 82.8,
+      "priority_label": "High relevance",
+      "rank": 18
+    },
+    {
+      "id": "695ac4b79f5277eca554",
+      "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+      "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation",
+      "source": "AWS Machine Learning Blog",
+      "source_id": "aws_ml",
+      "source_class": "Engineering Lab",
+      "source_tier": 2,
+      "content_type": "Engineering",
+      "publication_status": "Engineering",
+      "date": "2026-12-21T21:20:55+00:00",
+      "category": "Trustworthy AI",
+      "categories": [
+        "Trustworthy AI",
+        "Foundation Models"
+      ],
+      "tags": [
+        "Trustworthy AI",
+        "LLM",
+        "Agents",
+        "Safety",
+        "Evaluation",
+        "Medical",
+        "Reasoning"
+      ],
+      "excerpt": "An LLM-as-a-judge (LLMaaJ) uses a large language model (LLM) to review and score the responses or actions taken by a non-deterministic system. LLMaaJ allows for evaluation that is not purely deterministic and requires reasoning such as understanding the intent of queries and using context to judge aspects such as accuracy and tone. Teams use LLMaaJ continuously to evaluate many agent…",
+      "authors": [
+        "Aman Arora"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [
+        "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/21/ML-21844-1.png",
+        "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/21/ML-21844-2.png",
+        "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/21/ML-21844-3.png",
+        "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/21/ML-21844-4.png"
+      ],
+      "relevance_score": 78.7,
+      "freshness_score": 100.0,
+      "priority_score": 79.6,
+      "priority_label": "Relevant",
+      "rank": 23
+    },
+    {
+      "id": "9675dbc04ec29f8017e6",
+      "title": "Learning Continually from Inference Compute",
+      "url": "https://bair.berkeley.edu/blog/2026/12/21/population-serving",
+      "source": "Berkeley AI Research",
+      "source_id": "bair",
+      "source_class": "Academic Lab",
+      "source_tier": 1,
+      "content_type": "Research",
+      "publication_status": "Research",
+      "date": "2026-12-21T20:54:00+00:00",
+      "category": "Trustworthy AI",
+      "categories": [
+        "Trustworthy AI",
+        "Foundation Models",
+        "AI Systems & Hardware"
+      ],
+      "tags": [
+        "Trustworthy AI",
+        "LLM",
+        "Agents",
+        "Safety",
+        "Evaluation",
+        "Reasoning",
+        "Hardware"
+      ],
+      "excerpt": "Figure 1. Population serving. Left: today, every user is served the exact same model, and the compute spent serving it is not reused. Right: we propose population serving, where (1) we add a small amount of Gaussian noise to a common source model \\(\\theta_t\\) to create a population of \\(N\\) perturbations and serve users a population of models instead of a single model, (2) each…",
+      "authors": [],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [
+        "https://bair.berkeley.edu/static/blog/population-serving/card.png"
+      ],
+      "arxiv_id": "2509.24372",
+      "doi": "10.18653/v1/2026.acl-short.18",
+      "relevance_score": 78.7,
+      "freshness_score": 100.0,
+      "priority_score": 82.8,
+      "priority_label": "High relevance",
+      "rank": 7
+    },
+    {
+      "id": "df07f0946063f670d3a1",
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws",
+      "source": "AWS Machine Learning Blog",
+      "source_id": "aws_ml",
+      "source_class": "Engineering Lab",
+      "source_tier": 2,
+      "content_type": "Engineering",
+      "publication_status": "Engineering",
+      "date": "2026-12-21T19:58:28+00:00",
+      "category": "AI Agents",
+      "categories": [
+        "AI Agents",
+        "Foundation Models"
+      ],
+      "tags": [
+        "AI Agents",
+        "Agents",
+        "Evaluation",
+        "Vision",
+        "Privacy"
+      ],
+      "excerpt": "Today, we’re announcing Claude Opus 5.6 and Claude Sonnet 5.6 on Amazon Bedrock and Claude Platform on AWS . Claude Opus 5.6 is the most intelligent Opus model for complex coding and professional work. Claude Sonnet 5.6 is a step up for the coding, agent, and knowledge work teams run on every day. AWS provides tools you can use to apply controls to your use of both models hosted on…",
+      "authors": [
+        "Dani Mitchell"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [
+        "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/21/ml-22349-fig1.png",
+        "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/21/ML-22349-2.jpg",
+        "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/21/ML-22349-3.jpg",
+        "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/21/ML-22349-4.jpg"
+      ],
+      "relevance_score": 73.8,
+      "freshness_score": 100.0,
+      "priority_score": 78.9,
+      "priority_label": "Relevant",
+      "rank": 28
+    },
+    {
+      "id": "0cad844ca666f567bbbd",
+      "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore",
+      "source": "AWS Machine Learning Blog",
+      "source_id": "aws_ml",
+      "source_class": "Engineering Lab",
+      "source_tier": 2,
+      "content_type": "Engineering",
+      "publication_status": "Engineering",
+      "date": "2026-12-21T19:48:44+00:00",
+      "category": "Trustworthy AI",
+      "categories": [
+        "Trustworthy AI",
+        "Foundation Models"
+      ],
+      "tags": [
+        "Trustworthy AI",
+        "Agents",
+        "Safety",
+        "Vision",
+        "Reasoning"
+      ],
+      "excerpt": "Many enterprises still run thousands of integration workflows on platforms such as Informatica PowerCenter and IBM DataStage. These platforms were built for on-premises data centers and scheduled batch jobs, not for cloud-native architectures or AI-driven applications. Moving them off is hard. A manual migration typically takes 12–18 months, costs millions of dollars, and depends on…",
+      "authors": [
+        "Arnab Sinha"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [
+        "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/18/ML-22297-1-1.png",
+        "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/18/ML-22297-2-1.jpg",
+        "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/18/ML-22297-3-1.jpg",
+        "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/18/ML-22297-4-1.jpg"
+      ],
+      "relevance_score": 78.7,
+      "freshness_score": 100.0,
+      "priority_score": 78.6,
+      "priority_label": "Relevant",
+      "rank": 35
+    },
+    {
+      "id": "b99044d568ce43858f3d",
+      "title": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making",
+      "source": "AWS Machine Learning Blog",
+      "source_id": "aws_ml",
+      "source_class": "Engineering Lab",
+      "source_tier": 2,
+      "content_type": "Engineering",
+      "publication_status": "Engineering",
+      "date": "2026-12-21T19:01:49+00:00",
+      "category": "AI Systems & Hardware",
+      "categories": [
+        "AI Systems & Hardware"
+      ],
+      "tags": [
+        "AI Systems & Hardware",
+        "LLM",
+        "Agents",
+        "Vision",
+        "Open Source",
+        "Hardware"
+      ],
+      "excerpt": "We are pleased to introduce the fifth generation of the AWS Elastic Fabric Adapter (EFA), built on the AWS Nitro System. EFAv5 is available on Amazon Elastic Compute Cloud (Amazon EC2) P7n UltraServers, accelerated by NVIDIA Vera Rubin NVL72, along with the Trn3SR, Trn4, and C9gn instances. EFAv5 provides up to a 10x message rate improvement, a 4x throughput improvement, and a step…",
+      "authors": [
+        "Brian Barrett"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [
+        "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/17/ML-20859-3.jpg",
+        "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/17/ML-20859-4.jpg",
+        "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/17/ML-20859-5-docx.jpg"
+      ],
+      "relevance_score": 59.0,
+      "freshness_score": 100.0,
+      "priority_score": 74.5,
+      "priority_label": "Relevant",
+      "rank": 111
+    },
+    {
+      "id": "d2096e0d252338baf69f",
+      "title": "Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift",
+      "url": "https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift",
+      "source": "AWS Machine Learning Blog",
+      "source_id": "aws_ml",
+      "source_class": "Engineering Lab",
+      "source_tier": 2,
+      "content_type": "Engineering",
+      "publication_status": "Engineering",
+      "date": "2026-12-21T19:00:09+00:00",
+      "category": "Foundation Models",
+      "categories": [
+        "Foundation Models"
+      ],
+      "tags": [
+        "Foundation Models",
+        "LLM",
+        "Multimodal",
+        "Evaluation",
+        "Reasoning",
+        "Regulation"
+      ],
+      "excerpt": "Tax and regulatory authorities expect a business to substantiate every financial transaction it reports. A transaction is rarely a single event in a single system. Paying a supplier, for example, depends on a chain of processes: the goods or services are ordered, delivered, invoiced, and finally paid. Each process produces its own documents, such as a purchase order, a delivery note, an…",
+      "authors": [
+        "Animesh Gupta"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [
+        "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/15/ML-21570-1.png",
+        "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/15/ML-21570-2.png",
+        "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/15/ML-21570-3.jpg",
+        "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/15/ML-21570-4.jpg"
+      ],
+      "relevance_score": 73.8,
+      "freshness_score": 100.0,
+      "priority_score": 78.4,
+      "priority_label": "Relevant",
+      "rank": 38
+    },
+    {
+      "id": "a5f3fd9c45c2d89f94bf",
+      "title": "Cyber security LLM training and long-context inference at TrendAI",
+      "url": "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai",
+      "source": "AWS Machine Learning Blog",
+      "source_id": "aws_ml",
+      "source_class": "Engineering Lab",
+      "source_tier": 2,
+      "content_type": "Engineering",
+      "publication_status": "Engineering",
+      "date": "2026-12-21T18:57:41+00:00",
+      "category": "Foundation Models",
+      "categories": [
+        "Foundation Models",
+        "Trustworthy AI",
+        "AI Systems & Hardware"
+      ],
+      "tags": [
+        "Foundation Models",
+        "LLM",
+        "Agents",
+        "Safety",
+        "Evaluation",
+        "Robotics",
+        "Vision"
+      ],
+      "excerpt": "This post was co-written by TrendAI and Amazon Web Services (AWS) with technical advisory from the AWS Forward Deployed Engineering (FDE). Cyber security professionals analyze large volumes of endpoint and security telemetry to distinguish genuine attacks from benign operational activity. Getting this distinction right has direct operational and business impact: false positives consume…",
+      "authors": [
+        "Greta Pan"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [
+        "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/17/ML-22019-1-1.png",
+        "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/17/ML-22019-2-1.png",
+        "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/17/ML-22019-3-1.png",
+        "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/17/ML-22019-4-1.jpg"
+      ],
+      "relevance_score": 73.8,
+      "freshness_score": 100.0,
+      "priority_score": 77.1,
+      "priority_label": "Relevant",
+      "rank": 53
+    },
+    {
+      "id": "5d9ac9548a57a0decb41",
+      "title": "Open source local AI for text, speech, and LLMs with memory on macOS",
+      "url": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos",
+      "source": "AWS Machine Learning Blog",
+      "source_id": "aws_ml",
+      "source_class": "Engineering Lab",
+      "source_tier": 2,
+      "content_type": "Engineering",
+      "publication_status": "Engineering",
+      "date": "2026-12-21T18:55:13+00:00",
+      "category": "Foundation Models",
+      "categories": [
+        "Foundation Models",
+        "Trustworthy AI"
+      ],
+      "tags": [
+        "Foundation Models",
+        "LLM",
+        "Agents",
+        "Safety",
+        "Evaluation",
+        "Vision",
+        "Open Source"
+      ],
+      "excerpt": "Knowledge workers context-switch constantly, and reaching for local AI assistance adds another switch to the pile. You’re drafting an email, editing a Slack message, or writing code comments. Each time you need it, you copy text out of your app, switch to a chat window, paste, prompt, wait, copy the result, and paste it back. Five context switches per interaction, dozens of times per…",
+      "authors": [
+        "Joseph Cottingham"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [
+        "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/14/ML-21155-1.png",
+        "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/14/ML-21155-2.png",
+        "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/14/ML-21155-3.png",
+        "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/14/ML-21155-4.png"
+      ],
+      "relevance_score": 73.8,
+      "freshness_score": 100.0,
+      "priority_score": 77.8,
+      "priority_label": "Relevant",
+      "rank": 44
+    },
+    {
+      "id": "573baa22f4c74270bedf",
+      "title": "Another AI employee leaves Google over frontier pacing concerns",
+      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns",
+      "source": "TechCrunch - AI",
+      "source_id": "techcrunch_ai",
+      "source_class": "Technology News",
+      "source_tier": 3,
+      "content_type": "News",
+      "publication_status": "News",
+      "date": "2026-12-21T18:13:37+00:00",
+      "category": "Trustworthy AI",
+      "categories": [
+        "Trustworthy AI"
+      ],
+      "tags": [
+        "Trustworthy AI"
+      ],
+      "excerpt": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+      "authors": [
+        "Rebecca Bellan"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "relevance_score": 78.7,
+      "freshness_score": 100.0,
+      "priority_score": 75.0,
+      "priority_label": "Relevant",
+      "rank": 149
+    },
+    {
+      "id": "b2c1c3eca715260efa94",
+      "title": "Proton takes on Google Translate with a privacy-focused translation service",
+      "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service",
+      "source": "TechCrunch - AI",
+      "source_id": "techcrunch_ai",
+      "source_class": "Technology News",
+      "source_tier": 3,
+      "content_type": "News",
+      "publication_status": "News",
+      "date": "2026-12-21T17:42:29+00:00",
+      "category": "Trustworthy AI",
+      "categories": [
+        "Trustworthy AI"
+      ],
+      "tags": [
+        "Trustworthy AI",
+        "Privacy"
+      ],
+      "excerpt": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+      "authors": [
+        "Sarah Perez"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "relevance_score": 78.7,
+      "freshness_score": 100.0,
+      "priority_score": 75.0,
+      "priority_label": "Relevant",
+      "rank": 114
+    },
+    {
+      "id": "52890464b930b8e67fe1",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "source": "Hugging Face",
+      "source_id": "huggingface",
+      "source_class": "Open Source AI",
+      "source_tier": 2,
+      "content_type": "Engineering",
+      "publication_status": "Engineering",
+      "date": "2026-12-21T17:08:49+00:00",
+      "category": "AI Agents",
+      "categories": [
+        "AI Agents"
+      ],
+      "tags": [
+        "AI Agents",
+        "Agents"
+      ],
+      "excerpt": "",
+      "authors": [],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "relevance_score": 73.8,
+      "freshness_score": 100.0,
+      "priority_score": 77.1,
+      "priority_label": "Relevant",
+      "rank": 54
+    },
+    {
+      "id": "03c0ca85acbc4827aca7",
+      "title": "Earendil releases Pi Roam, an open source agentic operating system",
+      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system",
+      "source": "TechCrunch - AI",
+      "source_id": "techcrunch_ai",
+      "source_class": "Technology News",
+      "source_tier": 3,
+      "content_type": "News",
+      "publication_status": "News",
+      "date": "2026-12-21T17:00:00+00:00",
+      "category": "AI Agents",
+      "categories": [
+        "AI Agents"
+      ],
+      "tags": [
+        "AI Agents",
+        "Agents",
+        "Open Source"
+      ],
+      "excerpt": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+      "authors": [
+        "Tim Fernholz"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "relevance_score": 73.8,
+      "freshness_score": 100.0,
+      "priority_score": 75.8,
+      "priority_label": "Relevant",
+      "rank": 83
+    },
+    {
+      "id": "817078e406db368bb91e",
+      "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence",
+      "source": "TechCrunch - AI",
+      "source_id": "techcrunch_ai",
+      "source_class": "Technology News",
+      "source_tier": 3,
+      "content_type": "News",
+      "publication_status": "News",
+      "date": "2026-12-21T16:42:11+00:00",
+      "category": "AI Agents",
+      "categories": [
+        "AI Agents"
+      ],
+      "tags": [
+        "AI Agents",
+        "Agents"
+      ],
+      "excerpt": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+      "authors": [
+        "Rebecca Bellan"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "relevance_score": 73.8,
+      "freshness_score": 100.0,
+      "priority_score": 73.6,
+      "priority_label": "Relevant",
+      "rank": 132
+    },
+    {
+      "id": "f4ae65540302e79dac62",
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026",
+      "source": "Google AI",
+      "source_id": "google_ai_blog",
+      "source_class": "Frontier Lab",
+      "source_tier": 1,
+      "content_type": "Official",
+      "publication_status": "Official",
+      "date": "2026-12-21T16:00:00+00:00",
+      "category": "Foundation Models",
+      "categories": [
+        "Foundation Models"
+      ],
+      "tags": [
+        "Foundation Models"
+      ],
+      "excerpt": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+      "authors": [
+        "Molly McHugh-Johnson"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [
+        "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/tips-2026-social-share-helpful-.max-600x600.format-webp.webp"
+      ],
+      "relevance_score": 73.8,
+      "freshness_score": 100.0,
+      "priority_score": 82.0,
+      "priority_label": "High relevance",
+      "rank": 24
+    },
     {
       "id": "d0d62d9c79f15de0d28b",
       "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
@@ -23,7 +601,7 @@
         "AI Agents",
         "Agents"
       ],
-      "excerpt": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
+      "excerpt": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
       "authors": [
         "Sarah Perez"
       ],
@@ -35,7 +613,7 @@
       "freshness_score": 100.0,
       "priority_score": 73.6,
       "priority_label": "Relevant",
-      "rank": 131
+      "rank": 133
     },
     {
       "id": "446ffdd3202a17c57ae8",
@@ -484,6 +1062,40 @@
       "related": [],
       "images": [],
       "arxiv_id": "2612.30134",
+      "relevance_score": 59.0,
+      "freshness_score": 100.0,
+      "priority_score": 71.7,
+      "priority_label": "Relevant",
+      "rank": 188
+    },
+    {
+      "id": "d33fa90532945d1592c2",
+      "title": "DancingThings: Procedural Data Generation for Optical Flow with Spline-Based Deformation",
+      "url": "https://arxiv.org/abs/2612.30142",
+      "source": "arXiv - Computer Vision",
+      "source_id": "arxiv_cv",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-21T05:00:00+00:00",
+      "category": "AI Policy & Governance",
+      "categories": [
+        "AI Policy & Governance"
+      ],
+      "tags": [
+        "AI Policy & Governance",
+        "Vision"
+      ],
+      "excerpt": "Existing optical flow methods do not perform well on non-rigid movement. We remedy this problem by introducing a procedural data generator focusing on non-rigid motion that can generate unlimited data for optical flow. Our generator takes a scene mesh as input and outputs an animated version of the scene where objects are deformed with a novel spline-based deformation method called SPD.…",
+      "authors": [
+        "Stamatis Alexandropoulos, Karhan Kayan, Jia Deng"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.30142",
       "relevance_score": 59.0,
       "freshness_score": 100.0,
       "priority_score": 71.7,
@@ -1073,6 +1685,45 @@
       "rank": 142
     },
     {
+      "id": "5d9b3e98d78f9ac17ece",
+      "title": "Look Where You Reason: Reasoning-Guided Spatial Grounding for Distilling Reasoning Segmentation Models",
+      "url": "https://arxiv.org/abs/2612.29883",
+      "source": "arXiv - Computer Vision",
+      "source_id": "arxiv_cv",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-21T05:00:00+00:00",
+      "category": "AI4Education",
+      "categories": [
+        "AI4Education",
+        "Foundation Models"
+      ],
+      "tags": [
+        "AI4Education",
+        "LLM",
+        "Multimodal",
+        "Education",
+        "Vision",
+        "Reasoning"
+      ],
+      "excerpt": "Reasoning segmentation requires multimodal large language models (MLLMs) to identify and segment target regions through visual reasoning. However, existing methods face two key challenges: (1) inaccurate reasoning and (2) a mismatch between reasoning and spatial grounding, where correct reasoning does not always lead to correct localization. To address these challenges, we propose Look…",
+      "authors": [
+        "Wanjun Du, Zifeng Yuan, Tingting Chen, Yuhao Su, Fucai Ke, Xianda Guo, Qian Zhou, Jiang Xin, Beibei Lin, Shunli Zhang"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.29883",
+      "relevance_score": 72.2,
+      "freshness_score": 100.0,
+      "priority_score": 73.8,
+      "priority_label": "Relevant",
+      "rank": 144
+    },
+    {
       "id": "319b5cdac6e7ae932f07",
       "title": "An Efficient Fairness Analysis and Optimization-Aware Heat Stress Risk Forecasting System Using RSDML and EST-SATRON",
       "url": "https://arxiv.org/abs/2612.29857",
@@ -1500,6 +2151,43 @@
       "priority_score": 72.3,
       "priority_label": "Relevant",
       "rank": 143
+    },
+    {
+      "id": "6a32d388d02ed6929e05",
+      "title": "Credit-Guided Scaffolding for Reinforcement Learning of LLM Reasoning",
+      "url": "https://arxiv.org/abs/2612.30147",
+      "source": "arXiv - Machine Learning",
+      "source_id": "arxiv_ml",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2026-12-21T05:00:00+00:00",
+      "category": "Foundation Models",
+      "categories": [
+        "Foundation Models",
+        "AI4Education"
+      ],
+      "tags": [
+        "Foundation Models",
+        "LLM",
+        "Education",
+        "Reasoning"
+      ],
+      "excerpt": "Reinforcement learning with verifiable rewards (RLVR) has become the dominant paradigm for eliciting sophisticated reasoning in large language models, but it often suffers from low sample efficiency when the initial policy struggles to explore high-reward trajectories: on the hardest problems -- those where the base policy rarely produces a correct rollout -- few positive trajectories…",
+      "authors": [
+        "Guangming Lu, Huimin Han, Cong Feng, Mengyin Lu, Yu Sun"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.30147",
+      "relevance_score": 73.8,
+      "freshness_score": 100.0,
+      "priority_score": 74.3,
+      "priority_label": "Relevant",
+      "rank": 120
     },
     {
       "id": "045b63f8273238f9e5e9",
@@ -2922,8 +3610,8 @@
       ],
       "doi": "10.1038/s42256-026-01361-2",
       "relevance_score": 70.5,
-      "freshness_score": 100.0,
-      "priority_score": 82.7,
+      "freshness_score": 94.0,
+      "priority_score": 81.4,
       "priority_label": "High relevance",
       "rank": 25
     },
@@ -2960,10 +3648,120 @@
       ],
       "doi": "10.1038/s42256-026-01342-5",
       "relevance_score": 73.8,
-      "freshness_score": 100.0,
-      "priority_score": 83.7,
+      "freshness_score": 94.0,
+      "priority_score": 82.4,
       "priority_label": "High relevance",
       "rank": 7
+    },
+    {
+      "id": "7bcfd617ed679f324479",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "source": "OpenAI",
+      "source_id": "openai_news",
+      "source_class": "Frontier Lab",
+      "source_tier": 1,
+      "content_type": "Official",
+      "publication_status": "Official",
+      "date": "2026-12-21T00:00:00+00:00",
+      "category": "Foundation Models",
+      "categories": [
+        "Foundation Models"
+      ],
+      "tags": [
+        "Foundation Models"
+      ],
+      "excerpt": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "authors": [],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [
+        "https://images.ctfassets.net/kftzwdyauwt9/5C62B5WttiYAEpHKVDuw3C/f6a54e387803ef737a81d1465a9a0cbd/gpt-6-2-cyber-open-graph.png?w=1600&h=900&fit=fill",
+        "https://cdn.openai.com/daybreak/ee25fc5a-8b88-4c38-bbad-51100fdb463a/dawn-hero-pre-dawn-bef6fd1e46bd.webp",
+        "https://images.ctfassets.net/kftzwdyauwt9/2l8kytn7TT6XHnGk6Zghgd/a21f1f6b424a28cf490507469dcfeb98/uk-aisi-zero-energy.png?w=3840&q=90&fm=webp",
+        "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/9b750b69-9cb0-7359-2a8b-c7268181fadf.f8b6a317.png"
+      ],
+      "relevance_score": 73.8,
+      "freshness_score": 94.0,
+      "priority_score": 82.5,
+      "priority_label": "High relevance",
+      "rank": 12
+    },
+    {
+      "id": "dddb47cfb9befdde0670",
+      "title": "Piloting a speed limit on AI self-improvement",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "source": "Anthropic",
+      "source_id": "anthropic_news",
+      "source_class": "Frontier Lab",
+      "source_tier": 1,
+      "content_type": "Official",
+      "publication_status": "Official",
+      "date": "2026-12-21T00:00:00+00:00",
+      "category": "General AI",
+      "categories": [
+        "General AI"
+      ],
+      "tags": [
+        "General AI"
+      ],
+      "excerpt": "What we learned from holding a new frontier model back from capabilities research for 14 days. Policy Dec 21, 2026",
+      "authors": [],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "relevance_score": 47.6,
+      "freshness_score": 94.0,
+      "priority_score": 74.4,
+      "priority_label": "Relevant",
+      "rank": 183
+    },
+    {
+      "id": "693e5a199b8d8195b38f",
+      "title": "Large Language Model-Based Virtual Patients to Probe Emergency Medicine Trainee Decision-Making About Pulmonary Embolism Testing: Multisite Pilot Study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43222449",
+      "source": "PubMed - Medical AI",
+      "source_id": "pubmed_medical_ai",
+      "source_class": "Biomedical Index",
+      "source_tier": 1,
+      "content_type": "Biomedical",
+      "publication_status": "Journal Article",
+      "date": "2026-12-21T00:00:00+00:00",
+      "category": "Medical Imaging",
+      "categories": [
+        "Medical Imaging",
+        "Foundation Models"
+      ],
+      "tags": [
+        "Medical Imaging",
+        "LLM",
+        "Medical",
+        "Imaging"
+      ],
+      "excerpt": "Emergency department use of computed tomography pulmonary angiography (CTPA) for suspected pulmonary embolism (PE) has grown, while diagnostic yield has fallen, suggesting gaps in how clinicians weigh specific clinical features. Observational data cannot isolate the effect of individual features, and traditional simulation is expensive and hard to scale. Large language models (LLMs) can…",
+      "authors": [
+        "Alexander T Janke",
+        "David Wu",
+        "William B Stubblefield",
+        "Lauren M Westafer",
+        "Florian F Schmitzberger",
+        "Adam Rodman",
+        "Keith E Kocher",
+        "Adrian D Haimovich"
+      ],
+      "venue": "JMIR formative research",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "pmid": "43222449",
+      "doi": "10.2196/103522",
+      "relevance_score": 82.0,
+      "freshness_score": 94.0,
+      "priority_score": 82.8,
+      "priority_label": "High relevance",
+      "rank": 8
     },
     {
       "id": "ddb77d230a19a4457a68",
@@ -3005,10 +3803,51 @@
       "pmid": "43219228",
       "doi": "10.2174/0115734056517475261202110317",
       "relevance_score": 82.0,
-      "freshness_score": 100.0,
-      "priority_score": 84.1,
+      "freshness_score": 94.0,
+      "priority_score": 82.8,
       "priority_label": "High relevance",
       "rank": 4
+    },
+    {
+      "id": "1a0ca81a20149bfa9915",
+      "title": "New approved and emerging pharmacological approaches to alcohol use disorder: an updated review of recent clinical studies.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43221682",
+      "source": "PubMed - Medical AI",
+      "source_id": "pubmed_medical_ai",
+      "source_class": "Biomedical Index",
+      "source_tier": 1,
+      "content_type": "Biomedical",
+      "publication_status": "Journal Article",
+      "date": "2026-12-21T00:00:00+00:00",
+      "category": "Medical AI",
+      "categories": [
+        "Medical AI"
+      ],
+      "tags": [
+        "Medical AI",
+        "Medical"
+      ],
+      "excerpt": "Despite advances in our understanding of the neurobiology of alcohol use disorder (AUD), there remains a paucity of approved pharmacotherapies with robust efficacy. This review examines alternative and off-label pharmacotherapies for AUD, including nalmefene, baclofen, topiramate and gabapentin, and emerging pharmacotherapies evaluated in double-blind randomized controlled trials since…",
+      "authors": [
+        "Tristan Hurzeler",
+        "Paul S Haber",
+        "Connie Badolato",
+        "Timothy Rowe",
+        "Alicia Foran",
+        "Joshua Watt",
+        "Kirsten C Morley"
+      ],
+      "venue": "Expert opinion on pharmacotherapy",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "pmid": "43221682",
+      "doi": "10.1080/14656566.2026.2782475",
+      "relevance_score": 78.7,
+      "freshness_score": 94.0,
+      "priority_score": 83.0,
+      "priority_label": "High relevance",
+      "rank": 2
     },
     {
       "id": "69545bbd763debdbd5d7",
@@ -3049,10 +3888,89 @@
       "pmid": "43219229",
       "doi": "10.2174/0115734056529381261212113855",
       "relevance_score": 82.0,
-      "freshness_score": 100.0,
-      "priority_score": 85.2,
+      "freshness_score": 94.0,
+      "priority_score": 83.8,
       "priority_label": "High relevance",
       "rank": 1
+    },
+    {
+      "id": "a41005c0c9b5506aa3b2",
+      "title": "Neural Decoding of Pain from Routine FDG-PET Using Interpretable Machine Learning.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43222503",
+      "source": "PubMed - Medical AI",
+      "source_id": "pubmed_medical_ai",
+      "source_class": "Biomedical Index",
+      "source_tier": 1,
+      "content_type": "Biomedical",
+      "publication_status": "Journal Article",
+      "date": "2026-12-21T00:00:00+00:00",
+      "category": "Medical Imaging",
+      "categories": [
+        "Medical Imaging"
+      ],
+      "tags": [
+        "Medical Imaging",
+        "Medical",
+        "Imaging"
+      ],
+      "excerpt": "Objective characterization of pain-related brain activity remains challenging in clinical settings. We developed an interpretable machine learning framework to decode cancer pain and identify pain-related neural signatures using 18F-fluoro-2-deoxyglucose positron emission tomography (FDG-PET) images acquired for routine cancer staging. Brain glucose metabolism was analyzed from brain…",
+      "authors": [
+        "Nawara Mahmood Broti",
+        "Wen Ying Lin",
+        "Mayuko Ogawa",
+        "Axelle Vendrely Drier",
+        "Yumie Ono"
+      ],
+      "venue": "IEEE transactions on neural systems and rehabilitation engineering : a publication of the IEEE Engineering in Medicine and Biology Society",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "pmid": "43222503",
+      "doi": "10.1109/TNSRE.2026.3765747",
+      "relevance_score": 82.0,
+      "freshness_score": 94.0,
+      "priority_score": 82.8,
+      "priority_label": "High relevance",
+      "rank": 10
+    },
+    {
+      "id": "7439f76e446f43069d57",
+      "title": "Prompt Sensitivity and Reproducibility in Large Language Model-Based Clinical Response Evaluation: Experimental Study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43222638",
+      "source": "PubMed - Medical AI",
+      "source_id": "pubmed_medical_ai",
+      "source_class": "Biomedical Index",
+      "source_tier": 1,
+      "content_type": "Biomedical",
+      "publication_status": "Journal Article",
+      "date": "2026-12-21T00:00:00+00:00",
+      "category": "Foundation Models",
+      "categories": [
+        "Foundation Models",
+        "Trustworthy AI"
+      ],
+      "tags": [
+        "Foundation Models",
+        "LLM",
+        "Evaluation",
+        "Medical"
+      ],
+      "excerpt": "Large language models (LLMs) are increasingly used to evaluate model-generated clinical responses, yet the reliability of LLM evaluators remains insufficiently characterized. An evaluator may reproduce its own scores consistently while differing systematically from other evaluators, and controlled reformulation of the evaluation prompt may introduce additional variability. This study…",
+      "authors": [
+        "Rasit Dinc",
+        "Nurittin Ardiç"
+      ],
+      "venue": "JMIR AI",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "pmid": "43222638",
+      "doi": "10.2196/112349",
+      "relevance_score": 73.8,
+      "freshness_score": 94.0,
+      "priority_score": 82.2,
+      "priority_label": "High relevance",
+      "rank": 14
     },
     {
       "id": "104df60fe67b3a3ad871",
@@ -3094,8 +4012,8 @@
       "pmid": "43218430",
       "doi": "10.1186/s12902-026-02408-6",
       "relevance_score": 78.7,
-      "freshness_score": 100.0,
-      "priority_score": 84.4,
+      "freshness_score": 94.0,
+      "priority_score": 83.1,
       "priority_label": "High relevance",
       "rank": 3
     },
@@ -3138,8 +4056,8 @@
       "pmid": "43219133",
       "doi": "10.1021/acssensors.5c04236",
       "relevance_score": 78.7,
-      "freshness_score": 100.0,
-      "priority_score": 83.1,
+      "freshness_score": 94.0,
+      "priority_score": 81.8,
       "priority_label": "High relevance",
       "rank": 9
     },
@@ -3185,8 +4103,8 @@
       "pmid": "43218739",
       "doi": "10.1007/s13187-026-03083-w",
       "relevance_score": 73.8,
-      "freshness_score": 100.0,
-      "priority_score": 83.0,
+      "freshness_score": 94.0,
+      "priority_score": 81.6,
       "priority_label": "High relevance",
       "rank": 11
     },
@@ -3230,8 +4148,8 @@
       "pmid": "43218710",
       "doi": "10.1002/jcu.70479",
       "relevance_score": 82.0,
-      "freshness_score": 100.0,
-      "priority_score": 84.1,
+      "freshness_score": 94.0,
+      "priority_score": 82.8,
       "priority_label": "High relevance",
       "rank": 5
     },
@@ -3269,10 +4187,52 @@
       "pmid": "43219599",
       "doi": "10.1016/j.bas.2026.107779",
       "relevance_score": 78.7,
-      "freshness_score": 100.0,
-      "priority_score": 83.1,
+      "freshness_score": 94.0,
+      "priority_score": 81.8,
       "priority_label": "High relevance",
       "rank": 10
+    },
+    {
+      "id": "c95976b75bba5b551b2b",
+      "title": "Clinical Natural Language Processing for Electronic Health Records in Mainland Scandinavian Languages: Systematic Review of Norwegian, Swedish, and Danish Studies.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43222533",
+      "source": "PubMed - Medical AI",
+      "source_id": "pubmed_medical_ai",
+      "source_class": "Biomedical Index",
+      "source_tier": 1,
+      "content_type": "Biomedical",
+      "publication_status": "Journal Article",
+      "date": "2026-12-21T00:00:00+00:00",
+      "category": "Medical AI",
+      "categories": [
+        "Medical AI"
+      ],
+      "tags": [
+        "Medical AI",
+        "Medical"
+      ],
+      "excerpt": "Clinical natural language processing (NLP) refers to computational methods for extracting, processing, and analyzing unstructured clinical text data, and holds huge potential to transform health care. The advancement of deep learning, augmented by the recent emergence of transformers, has been pivotal to the success of NLP across various domains. While these advancements have…",
+      "authors": [
+        "Ashenafi Zebene Woldaregay",
+        "Jørgen Aarmo Lund",
+        "Phuong Dinh Ngo",
+        "Maryam Tayefi",
+        "Joel Burman",
+        "Stine Hansen",
+        "Martin Hylleholt Sillesen",
+        "Hercules Dalianis"
+      ],
+      "venue": "Journal of medical Internet research",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "pmid": "43222533",
+      "doi": "10.2196/91880",
+      "relevance_score": 78.7,
+      "freshness_score": 94.0,
+      "priority_score": 82.9,
+      "priority_label": "High relevance",
+      "rank": 5
     },
     {
       "id": "fa8d0c6d99e9cf6ca411",
@@ -3308,10 +4268,53 @@
       "pmid": "43219223",
       "doi": "10.2174/0131173853527014261205102425",
       "relevance_score": 78.7,
-      "freshness_score": 100.0,
-      "priority_score": 84.7,
+      "freshness_score": 94.0,
+      "priority_score": 83.4,
       "priority_label": "High relevance",
       "rank": 2
+    },
+    {
+      "id": "710c572c6b922d91073b",
+      "title": "A Biomarker Signature from Erythrocyte Extracellular Vesicles Distinguishes Parkinson's Disease.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43220099",
+      "source": "PubMed - Medical AI",
+      "source_id": "pubmed_medical_ai",
+      "source_class": "Biomedical Index",
+      "source_tier": 1,
+      "content_type": "Biomedical",
+      "publication_status": "Journal Article",
+      "date": "2026-12-21T00:00:00+00:00",
+      "category": "Medical AI",
+      "categories": [
+        "Medical AI"
+      ],
+      "tags": [
+        "Medical AI",
+        "Medical",
+        "Science"
+      ],
+      "excerpt": "The diagnosis of Parkinson's disease (PD) remains primarily clinical and is often delayed, highlighting the need for accessible blood-based biomarkers to support earlier identification and referral. The aim was to determine whether erythrocyte-derived extracellular vesicles (EEV) carry proteomic signatures that distinguish PD patients from healthy controls. In a multicenter…",
+      "authors": [
+        "Catalina Cerquera-Cleves",
+        "Thomas Ricard",
+        "Thyago R Cardim-Pires",
+        "Martine Saint-Pierre",
+        "Myriam Vaillancourt",
+        "Hélèna L Denis",
+        "Shireen Salem",
+        "Clarisse Gotti"
+      ],
+      "venue": "Movement disorders : official journal of the Movement Disorder Society",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "pmid": "43220099",
+      "doi": "10.1002/mds.70629",
+      "relevance_score": 78.7,
+      "freshness_score": 94.0,
+      "priority_score": 83.0,
+      "priority_label": "High relevance",
+      "rank": 4
     },
     {
       "id": "93466a91228598e7673c",
@@ -4139,8 +5142,8 @@
       "pmid": "43212301",
       "doi": "10.1038/s12276-026-01916-8",
       "relevance_score": 78.7,
-      "freshness_score": 94.0,
-      "priority_score": 81.8,
+      "freshness_score": 86.0,
+      "priority_score": 80.1,
       "priority_label": "High relevance",
       "rank": 4
     },
@@ -4172,9 +5175,9 @@
         "https://storage.googleapis.com/gweb-research2023-media/original_images/Open_Graph.jpg"
       ],
       "relevance_score": 78.7,
-      "freshness_score": 94.0,
-      "priority_score": 81.5,
-      "priority_label": "High relevance",
+      "freshness_score": 86.0,
+      "priority_score": 79.7,
+      "priority_label": "Relevant",
       "rank": 14
     },
     {
@@ -4204,9 +5207,9 @@
         "https://storage.googleapis.com/gweb-research2023-media/original_images/Open_Graph.jpg"
       ],
       "relevance_score": 73.8,
-      "freshness_score": 94.0,
-      "priority_score": 80.0,
-      "priority_label": "High relevance",
+      "freshness_score": 86.0,
+      "priority_score": 78.2,
+      "priority_label": "Relevant",
       "rank": 18
     },
     {
@@ -4247,9 +5250,9 @@
         "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/17/ML-22415-4-1.png"
       ],
       "relevance_score": 59.0,
-      "freshness_score": 94.0,
-      "priority_score": 71.4,
-      "priority_label": "Relevant",
+      "freshness_score": 86.0,
+      "priority_score": 69.6,
+      "priority_label": "Latest",
       "rank": 151
     },
     {
@@ -4288,8 +5291,8 @@
         "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/17/ML-22669-6.png"
       ],
       "relevance_score": 73.8,
-      "freshness_score": 94.0,
-      "priority_score": 75.8,
+      "freshness_score": 86.0,
+      "priority_score": 74.0,
       "priority_label": "Relevant",
       "rank": 55
     },
@@ -4325,8 +5328,8 @@
         "https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/dynamo-crop-768x432.png"
       ],
       "relevance_score": 59.0,
-      "freshness_score": 94.0,
-      "priority_score": 73.9,
+      "freshness_score": 86.0,
+      "priority_score": 72.1,
       "priority_label": "Relevant",
       "rank": 110
     },
@@ -4362,9 +5365,9 @@
         "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp"
       ],
       "relevance_score": 73.8,
-      "freshness_score": 94.0,
-      "priority_score": 80.7,
-      "priority_label": "High relevance",
+      "freshness_score": 86.0,
+      "priority_score": 78.9,
+      "priority_label": "Relevant",
       "rank": 15
     },
     {
@@ -4400,8 +5403,8 @@
         "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT_Concerto-Bio-01-press.jpg?itok=oFdPHHfu"
       ],
       "relevance_score": 78.7,
-      "freshness_score": 94.0,
-      "priority_score": 78.8,
+      "freshness_score": 86.0,
+      "priority_score": 77.0,
       "priority_label": "Relevant",
       "rank": 41
     },
@@ -18073,9 +19076,9 @@
       "related": [],
       "images": [],
       "relevance_score": 47.6,
-      "freshness_score": 86.0,
-      "priority_score": 71.0,
-      "priority_label": "Relevant",
+      "freshness_score": 72.0,
+      "priority_score": 68.0,
+      "priority_label": "Latest",
       "rank": 200
     },
     {
@@ -18108,8 +19111,8 @@
         "https://assets.claude.com/f9a076122038a8f90b40a07bf1d63f1aa7eccb73.webp?w=2560&q=70&fm=webp&fit=max"
       ],
       "relevance_score": 73.8,
-      "freshness_score": 86.0,
-      "priority_score": 78.9,
+      "freshness_score": 72.0,
+      "priority_score": 75.8,
       "priority_label": "Relevant",
       "rank": 17
     },
@@ -18157,9 +19160,9 @@
       "pmid": "43187892",
       "doi": "10.1007/s10278-026-02636-1",
       "relevance_score": 82.0,
-      "freshness_score": 86.0,
-      "priority_score": 81.0,
-      "priority_label": "High relevance",
+      "freshness_score": 72.0,
+      "priority_score": 78.0,
+      "priority_label": "Relevant",
       "rank": 2
     },
     {
@@ -18206,8 +19209,8 @@
       "pmid": "43188415",
       "doi": "10.1097/MAT.0000000000002947",
       "relevance_score": 73.8,
-      "freshness_score": 86.0,
-      "priority_score": 78.6,
+      "freshness_score": 72.0,
+      "priority_score": 75.5,
       "priority_label": "Relevant",
       "rank": 12
     },
@@ -18247,9 +19250,9 @@
       "pmid": "43193350",
       "doi": "10.14444/9014",
       "relevance_score": 78.7,
-      "freshness_score": 86.0,
-      "priority_score": 80.1,
-      "priority_label": "High relevance",
+      "freshness_score": 72.0,
+      "priority_score": 77.0,
+      "priority_label": "Relevant",
       "rank": 12
     },
     {
@@ -18290,9 +19293,9 @@
       "pmid": "43187955",
       "doi": "10.1007/s13187-026-03074-x",
       "relevance_score": 78.7,
-      "freshness_score": 86.0,
-      "priority_score": 80.1,
-      "priority_label": "High relevance",
+      "freshness_score": 72.0,
+      "priority_score": 77.0,
+      "priority_label": "Relevant",
       "rank": 8
     },
     {
@@ -18328,9 +19331,9 @@
       "pmid": "43192851",
       "doi": "10.1016/j.jvsv.2026.102673",
       "relevance_score": 82.0,
-      "freshness_score": 86.0,
-      "priority_score": 81.0,
-      "priority_label": "High relevance",
+      "freshness_score": 72.0,
+      "priority_score": 78.0,
+      "priority_label": "Relevant",
       "rank": 5
     },
     {
@@ -18368,9 +19371,9 @@
       "pmid": "43192520",
       "doi": "10.1016/j.compbiomed.2026.112110",
       "relevance_score": 82.0,
-      "freshness_score": 86.0,
-      "priority_score": 81.0,
-      "priority_label": "High relevance",
+      "freshness_score": 72.0,
+      "priority_score": 78.0,
+      "priority_label": "Relevant",
       "rank": 6
     },
     {
@@ -18419,9 +19422,9 @@
       "pmid": "43190894",
       "doi": "10.1007/s11547-026-02330-w",
       "relevance_score": 82.0,
-      "freshness_score": 86.0,
-      "priority_score": 81.0,
-      "priority_label": "High relevance",
+      "freshness_score": 72.0,
+      "priority_score": 78.0,
+      "priority_label": "Relevant",
       "rank": 7
     },
     {
@@ -18456,9 +19459,9 @@
       "pmid": "43191130",
       "doi": "10.1515/cclm-2026-2017",
       "relevance_score": 78.7,
-      "freshness_score": 86.0,
-      "priority_score": 80.4,
-      "priority_label": "High relevance",
+      "freshness_score": 72.0,
+      "priority_score": 77.4,
+      "priority_label": "Relevant",
       "rank": 8
     },
     {
@@ -18501,9 +19504,9 @@
       "pmid": "43191850",
       "doi": "10.1097/WNP.0000000000001318",
       "relevance_score": 78.7,
-      "freshness_score": 86.0,
-      "priority_score": 81.4,
-      "priority_label": "High relevance",
+      "freshness_score": 72.0,
+      "priority_score": 78.3,
+      "priority_label": "Relevant",
       "rank": 11
     },
     {
@@ -18541,8 +19544,8 @@
       "pmid": "43192079",
       "doi": "10.2196/92896",
       "relevance_score": 73.8,
-      "freshness_score": 86.0,
-      "priority_score": 79.6,
+      "freshness_score": 72.0,
+      "priority_score": 76.5,
       "priority_label": "Relevant",
       "rank": 14
     },
@@ -18587,8 +19590,8 @@
       "pmid": "43191794",
       "doi": "10.1080/15257770.2026.2776334",
       "relevance_score": 70.5,
-      "freshness_score": 86.0,
-      "priority_score": 78.9,
+      "freshness_score": 72.0,
+      "priority_score": 75.8,
       "priority_label": "Relevant",
       "rank": 16
     },
@@ -18629,9 +19632,9 @@
       "pmid": "43187843",
       "doi": "10.1007/s11910-026-01558-3",
       "relevance_score": 78.7,
-      "freshness_score": 86.0,
-      "priority_score": 80.1,
-      "priority_label": "High relevance",
+      "freshness_score": 72.0,
+      "priority_score": 77.0,
+      "priority_label": "Relevant",
       "rank": 9
     },
     {
@@ -18671,9 +19674,9 @@
       "pmid": "43187896",
       "doi": "10.1007/s10278-026-02638-z",
       "relevance_score": 82.0,
-      "freshness_score": 86.0,
-      "priority_score": 82.1,
-      "priority_label": "High relevance",
+      "freshness_score": 72.0,
+      "priority_score": 79.0,
+      "priority_label": "Relevant",
       "rank": 1
     },
     {
@@ -18718,9 +19721,9 @@
       "pmid": "43187873",
       "doi": "10.1186/s13619-026-00312-x",
       "relevance_score": 78.7,
-      "freshness_score": 86.0,
-      "priority_score": 80.1,
-      "priority_label": "High relevance",
+      "freshness_score": 72.0,
+      "priority_score": 77.0,
+      "priority_label": "Relevant",
       "rank": 6
     },
     {
@@ -18756,8 +19759,8 @@
       "pmid": "43192360",
       "doi": "10.1016/j.jsurg.2026.104272",
       "relevance_score": 72.2,
-      "freshness_score": 86.0,
-      "priority_score": 78.1,
+      "freshness_score": 72.0,
+      "priority_score": 75.0,
       "priority_label": "Relevant",
       "rank": 35
     },
@@ -18799,9 +19802,9 @@
       "pmid": "43188360",
       "doi": "10.1111/vco.70137",
       "relevance_score": 82.0,
-      "freshness_score": 86.0,
-      "priority_score": 81.0,
-      "priority_label": "High relevance",
+      "freshness_score": 72.0,
+      "priority_score": 78.0,
+      "priority_label": "Relevant",
       "rank": 3
     },
     {
@@ -18847,9 +19850,9 @@
       "pmid": "43187895",
       "doi": "10.1007/s10278-026-02396-y",
       "relevance_score": 82.0,
-      "freshness_score": 86.0,
-      "priority_score": 81.0,
-      "priority_label": "High relevance",
+      "freshness_score": 72.0,
+      "priority_score": 78.0,
+      "priority_label": "Relevant",
       "rank": 4
     },
     {
@@ -18894,8 +19897,8 @@
       "pmid": "43187837",
       "doi": "10.1007/s11060-026-05909-5",
       "relevance_score": 73.8,
-      "freshness_score": 86.0,
-      "priority_score": 79.8,
+      "freshness_score": 72.0,
+      "priority_score": 76.7,
       "priority_label": "Relevant",
       "rank": 16
     },
@@ -18934,9 +19937,9 @@
       "pmid": "43192063",
       "doi": "10.2196/108729",
       "relevance_score": 78.7,
-      "freshness_score": 86.0,
-      "priority_score": 81.6,
-      "priority_label": "High relevance",
+      "freshness_score": 72.0,
+      "priority_score": 78.5,
+      "priority_label": "Relevant",
       "rank": 3
     },
     {
@@ -18975,8 +19978,8 @@
       "pmid": "43191067",
       "doi": "10.1177/09287329261515550",
       "relevance_score": 73.8,
-      "freshness_score": 86.0,
-      "priority_score": 79.6,
+      "freshness_score": 72.0,
+      "priority_score": 76.5,
       "priority_label": "Relevant",
       "rank": 15
     },
@@ -19020,8 +20023,8 @@
       "pmid": "43191778",
       "doi": "10.1371/journal.pcbi.1015000",
       "relevance_score": 78.7,
-      "freshness_score": 86.0,
-      "priority_score": 83.2,
+      "freshness_score": 72.0,
+      "priority_score": 80.1,
       "priority_label": "High relevance",
       "rank": 1
     },
@@ -19062,9 +20065,9 @@
       "pmid": "43188900",
       "doi": "10.4097/kja.26762",
       "relevance_score": 78.7,
-      "freshness_score": 86.0,
-      "priority_score": 80.1,
-      "priority_label": "High relevance",
+      "freshness_score": 72.0,
+      "priority_score": 77.0,
+      "priority_label": "Relevant",
       "rank": 10
     },
     {
@@ -19104,8 +20107,8 @@
         "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/10/ML-22548-4.png"
       ],
       "relevance_score": 78.7,
-      "freshness_score": 86.0,
-      "priority_score": 75.5,
+      "freshness_score": 72.0,
+      "priority_score": 72.4,
       "priority_label": "Relevant",
       "rank": 36
     },
@@ -19136,9 +20139,9 @@
       "related": [],
       "images": [],
       "relevance_score": 73.8,
-      "freshness_score": 86.0,
-      "priority_score": 70.5,
-      "priority_label": "Relevant",
+      "freshness_score": 72.0,
+      "priority_score": 67.4,
+      "priority_label": "Latest",
       "rank": 141
     },
     {
@@ -19179,8 +20182,8 @@
         "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/14/ML-22511-4.png"
       ],
       "relevance_score": 73.8,
-      "freshness_score": 86.0,
-      "priority_score": 74.0,
+      "freshness_score": 72.0,
+      "priority_score": 70.9,
       "priority_label": "Relevant",
       "rank": 85
     },
@@ -19215,9 +20218,9 @@
       "related": [],
       "images": [],
       "relevance_score": 73.8,
-      "freshness_score": 86.0,
-      "priority_score": 73.0,
-      "priority_label": "Relevant",
+      "freshness_score": 72.0,
+      "priority_score": 69.9,
+      "priority_label": "Latest",
       "rank": 108
     },
     {
@@ -19251,8 +20254,8 @@
         "https://images.ctfassets.net/kftzwdyauwt9/5HdminBqr4TZQsE5iFClGm/23242635382e36b97bd9e38a958fbd80/introducing-ai-futures-card-ocean-blue-1080x1080.png?w=3840&q=90&fm=webp"
       ],
       "relevance_score": 73.8,
-      "freshness_score": 86.0,
-      "priority_score": 78.9,
+      "freshness_score": 72.0,
+      "priority_score": 75.8,
       "priority_label": "Relevant",
       "rank": 17
     },
@@ -19288,9 +20291,9 @@
         "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-Huttenlocher-01-press.jpg?itok=7KcKWk_5"
       ],
       "relevance_score": 65.6,
-      "freshness_score": 86.0,
-      "priority_score": 73.1,
-      "priority_label": "Relevant",
+      "freshness_score": 72.0,
+      "priority_score": 70.0,
+      "priority_label": "Latest",
       "rank": 114
     },
     {
@@ -19332,9 +20335,9 @@
         "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/image-3Mark_FoolsGold_MSRBLG_NewFig.png"
       ],
       "relevance_score": 73.8,
-      "freshness_score": 86.0,
-      "priority_score": 80.1,
-      "priority_label": "High relevance",
+      "freshness_score": 72.0,
+      "priority_score": 77.0,
+      "priority_label": "Relevant",
       "rank": 7
     },
     {
@@ -19368,8 +20371,8 @@
         "https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/cuopt-mip-three-industrial-datasets.webp"
       ],
       "relevance_score": 73.8,
-      "freshness_score": 86.0,
-      "priority_score": 76.5,
+      "freshness_score": 72.0,
+      "priority_score": 73.5,
       "priority_label": "Relevant",
       "rank": 30
     },
@@ -19407,8 +20410,8 @@
         "https://developer-blogs.nvidia.com/wp-content/uploads/2026/11/techblog_featured2_1520x855-768x432.jpg"
       ],
       "relevance_score": 73.8,
-      "freshness_score": 86.0,
-      "priority_score": 77.6,
+      "freshness_score": 72.0,
+      "priority_score": 74.5,
       "priority_label": "Relevant",
       "rank": 18
     },
@@ -19439,9 +20442,9 @@
       "related": [],
       "images": [],
       "relevance_score": 73.8,
-      "freshness_score": 86.0,
-      "priority_score": 70.5,
-      "priority_label": "Relevant",
+      "freshness_score": 72.0,
+      "priority_score": 67.4,
+      "priority_label": "Latest",
       "rank": 142
     },
     {
@@ -28618,7 +29621,8 @@
       "images": [
         "https://assets.claude.com/b9a149de706259b05deef7e99e59b198cde76a93.jpg?w=2560&q=70&fm=webp&fit=max",
         "https://www.anthropic.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F4zrzovbb%2Fwebsite%2F85410c829e8e291b039820baee3006caf5283b52-1920x1080.webp&w=3840&q=75",
-        "https://assets.claude.com/3897bb01a63f2f5c37325d6fe22af6746f1964f4.jpg?w=3840&q=75&fm=webp&fit=max"
+        "https://assets.claude.com/3897bb01a63f2f5c37325d6fe22af6746f1964f4.jpg?w=3840&q=75&fm=webp&fit=max",
+        "https://assets.claude.com/ba1fe722d9aab8f6fb9b56367670f34eefc08d1d.webp?w=2560&q=70&fm=webp&fit=max"
       ],
       "relevance_score": 47.6,
       "freshness_score": 72.0,
@@ -35986,8 +36990,8 @@
       "pmid": "43152828",
       "doi": "10.1016/j.jacr.2026.11.007",
       "relevance_score": 82.0,
-      "freshness_score": 72.0,
-      "priority_score": 79.3,
+      "freshness_score": 56.0,
+      "priority_score": 75.7,
       "priority_label": "Relevant",
       "rank": 1
     },
@@ -36024,8 +37028,8 @@
       "pmid": "43150812",
       "doi": "10.1093/europace/euag349",
       "relevance_score": 78.7,
-      "freshness_score": 72.0,
-      "priority_score": 78.5,
+      "freshness_score": 56.0,
+      "priority_score": 75.0,
       "priority_label": "Relevant",
       "rank": 3
     },
@@ -36069,8 +37073,8 @@
       "pmid": "43150399",
       "doi": "10.1186/s40662-026-00522-z",
       "relevance_score": 82.0,
-      "freshness_score": 72.0,
-      "priority_score": 78.0,
+      "freshness_score": 56.0,
+      "priority_score": 74.4,
       "priority_label": "Relevant",
       "rank": 5
     },
@@ -36117,8 +37121,8 @@
       "pmid": "43152532",
       "doi": "10.1097/HTR.0000000000001248",
       "relevance_score": 82.0,
-      "freshness_score": 72.0,
-      "priority_score": 78.0,
+      "freshness_score": 56.0,
+      "priority_score": 74.4,
       "priority_label": "Relevant",
       "rank": 4
     },
@@ -36162,8 +37166,8 @@
       "pmid": "43149880",
       "doi": "10.1007/s10072-026-09593-1",
       "relevance_score": 78.7,
-      "freshness_score": 72.0,
-      "priority_score": 77.0,
+      "freshness_score": 56.0,
+      "priority_score": 73.5,
       "priority_label": "Relevant",
       "rank": 9
     },
@@ -36206,8 +37210,8 @@
       "pmid": "43150815",
       "doi": "10.1093/eurjpc/zwag616",
       "relevance_score": 78.7,
-      "freshness_score": 72.0,
-      "priority_score": 78.1,
+      "freshness_score": 56.0,
+      "priority_score": 74.6,
       "priority_label": "Relevant",
       "rank": 8
     },
@@ -36248,8 +37252,8 @@
       "pmid": "43152451",
       "doi": "10.1177/19373368261513450",
       "relevance_score": 82.0,
-      "freshness_score": 72.0,
-      "priority_score": 78.0,
+      "freshness_score": 56.0,
+      "priority_score": 74.4,
       "priority_label": "Relevant",
       "rank": 6
     },
@@ -36289,8 +37293,8 @@
       "pmid": "43151462",
       "doi": "10.1002/hsr2.73639",
       "relevance_score": 78.7,
-      "freshness_score": 72.0,
-      "priority_score": 78.0,
+      "freshness_score": 56.0,
+      "priority_score": 74.5,
       "priority_label": "Relevant",
       "rank": 7
     },
@@ -36322,8 +37326,8 @@
       "related": [],
       "images": [],
       "relevance_score": 73.8,
-      "freshness_score": 72.0,
-      "priority_score": 68.7,
+      "freshness_score": 56.0,
+      "priority_score": 65.2,
       "priority_label": "Latest",
       "rank": 110
     },
@@ -36362,8 +37366,8 @@
         "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/07/ML-22379-4.png"
       ],
       "relevance_score": 59.0,
-      "freshness_score": 72.0,
-      "priority_score": 68.3,
+      "freshness_score": 56.0,
+      "priority_score": 64.8,
       "priority_label": "Latest",
       "rank": 118
     },
@@ -36394,8 +37398,8 @@
       "related": [],
       "images": [],
       "relevance_score": 73.8,
-      "freshness_score": 72.0,
-      "priority_score": 69.9,
+      "freshness_score": 56.0,
+      "priority_score": 66.4,
       "priority_label": "Latest",
       "rank": 142
     },
@@ -36430,8 +37434,8 @@
         "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchm.max-600x600.format-webp.webp"
       ],
       "relevance_score": 47.6,
-      "freshness_score": 72.0,
-      "priority_score": 68.0,
+      "freshness_score": 56.0,
+      "priority_score": 64.4,
       "priority_label": "Latest",
       "rank": 205
     },
@@ -36472,9 +37476,9 @@
         "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/20/ML-21080-4.png"
       ],
       "relevance_score": 73.8,
-      "freshness_score": 72.0,
-      "priority_score": 70.9,
-      "priority_label": "Relevant",
+      "freshness_score": 56.0,
+      "priority_score": 67.4,
+      "priority_label": "Latest",
       "rank": 51
     },
     {
@@ -36517,9 +37521,9 @@
         "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/02/ML-21792-5-1.jpg"
       ],
       "relevance_score": 73.8,
-      "freshness_score": 72.0,
-      "priority_score": 70.9,
-      "priority_label": "Relevant",
+      "freshness_score": 56.0,
+      "priority_score": 67.4,
+      "priority_label": "Latest",
       "rank": 52
     },
     {
@@ -36556,9 +37560,9 @@
         "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/24/ML-22417-4.png"
       ],
       "relevance_score": 73.8,
-      "freshness_score": 72.0,
-      "priority_score": 70.9,
-      "priority_label": "Relevant",
+      "freshness_score": 56.0,
+      "priority_score": 67.4,
+      "priority_label": "Latest",
       "rank": 53
     },
     {
@@ -36599,8 +37603,8 @@
         "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/23/ML-22240-4.jpg"
       ],
       "relevance_score": 78.7,
-      "freshness_score": 72.0,
-      "priority_score": 74.0,
+      "freshness_score": 56.0,
+      "priority_score": 70.5,
       "priority_label": "Relevant",
       "rank": 23
     },
@@ -36644,9 +37648,9 @@
         "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/27/ML-21467-4.jpg"
       ],
       "relevance_score": 73.8,
-      "freshness_score": 72.0,
-      "priority_score": 70.9,
-      "priority_label": "Relevant",
+      "freshness_score": 56.0,
+      "priority_score": 67.4,
+      "priority_label": "Latest",
       "rank": 54
     },
     {
@@ -36685,9 +37689,9 @@
         "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/27/ML-21941-4.png"
       ],
       "relevance_score": 73.8,
-      "freshness_score": 72.0,
-      "priority_score": 70.9,
-      "priority_label": "Relevant",
+      "freshness_score": 56.0,
+      "priority_score": 67.4,
+      "priority_label": "Latest",
       "rank": 55
     },
     {
@@ -36729,9 +37733,9 @@
         "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/23/ML-21433-4.png"
       ],
       "relevance_score": 73.8,
-      "freshness_score": 72.0,
-      "priority_score": 70.9,
-      "priority_label": "Relevant",
+      "freshness_score": 56.0,
+      "priority_score": 67.4,
+      "priority_label": "Latest",
       "rank": 105
     },
     {
@@ -36771,9 +37775,9 @@
         "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/03/ML-22313-4.jpg"
       ],
       "relevance_score": 73.8,
-      "freshness_score": 72.0,
-      "priority_score": 70.9,
-      "priority_label": "Relevant",
+      "freshness_score": 56.0,
+      "priority_score": 67.4,
+      "priority_label": "Latest",
       "rank": 106
     },
     {
@@ -36811,9 +37815,9 @@
         "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/02/ML-22368-4.jpg"
       ],
       "relevance_score": 73.8,
-      "freshness_score": 72.0,
-      "priority_score": 72.2,
-      "priority_label": "Relevant",
+      "freshness_score": 56.0,
+      "priority_score": 68.7,
+      "priority_label": "Latest",
       "rank": 35
     },
     {
@@ -41097,7 +42101,8 @@
       ],
       "images": [
         "https://assets.claude.com/3897bb01a63f2f5c37325d6fe22af6746f1964f4.jpg?w=2560&q=70&fm=webp&fit=max",
-        "https://assets.claude.com/b9a149de706259b05deef7e99e59b198cde76a93.jpg?w=2560&q=70&fm=webp&fit=max"
+        "https://assets.claude.com/b9a149de706259b05deef7e99e59b198cde76a93.jpg?w=2560&q=70&fm=webp&fit=max",
+        "https://assets.claude.com/6af9b4a2fb0703fb1360e78d7875f74eaf6665be.jpg?w=2560&q=70&fm=webp&fit=max"
       ],
       "relevance_score": 59.0,
       "freshness_score": 56.0,

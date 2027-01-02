@@ -1,9 +1,329 @@
 {
   "schema_version": 2,
   "month": "2027-01",
-  "updated_at": "2027-01-01T20:05:51.102487+00:00",
-  "item_count": 56,
+  "updated_at": "2027-01-02T06:48:14.704549+00:00",
+  "item_count": 67,
   "items": [
+    {
+      "id": "9da2bd76db27344124a7",
+      "title": "What Does a Compressed AI Safeguard Miss? Counting the Detections Lost After Quantization",
+      "url": "https://arxiv.org/abs/2612.49790",
+      "source": "arXiv - Machine Learning",
+      "source_id": "arxiv_ml",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2027-01-02T05:00:00+00:00",
+      "category": "AI Systems & Hardware",
+      "categories": [
+        "AI Systems & Hardware",
+        "Foundation Models"
+      ],
+      "tags": [
+        "AI Systems & Hardware"
+      ],
+      "excerpt": "Safeguards are models that flag unsafe requests to an AI system. To save memory and cost, they are often replaced by quantized versions, which store their numbers with fewer bits. The new version can have almost the same average score and still miss unsafe requests that the old one caught. We ask how many detections are lost in this way, and whether published totals can show it. For two…",
+      "authors": [
+        "Stanley Nwakamma, Lucius Nwakamma"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.49790",
+      "relevance_score": 59.0,
+      "freshness_score": 100.0,
+      "priority_score": 69.9,
+      "priority_label": "Latest",
+      "rank": 174
+    },
+    {
+      "id": "aba46dc70bf9a24fbad0",
+      "title": "On the reliability of introspective self-reports in language models",
+      "url": "https://arxiv.org/abs/2612.49305",
+      "source": "arXiv - Artificial Intelligence",
+      "source_id": "arxiv_ai",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2027-01-02T05:00:00+00:00",
+      "category": "Trustworthy AI",
+      "categories": [
+        "Trustworthy AI"
+      ],
+      "tags": [
+        "Trustworthy AI",
+        "LLM",
+        "Evaluation"
+      ],
+      "excerpt": "Language models can report on their internal states, but it is unclear whether these reports reflect internal representations, or expectations communicated via the prompt. This study evaluates the validity of these reports by comparing contrastive activation addition with norm-matched orthogonal sham interventions, and by independently manipulating textual expectations. The experiments…",
+      "authors": [
+        "Lucky Adoh"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.49305",
+      "relevance_score": 78.7,
+      "freshness_score": 100.0,
+      "priority_score": 75.8,
+      "priority_label": "Relevant",
+      "rank": 38
+    },
+    {
+      "id": "ed19f6117e351ab2dae4",
+      "title": "Rigorous Knowledge and Efficient Queries for Trustworthy AI, Proceedings of the 5th Workshop on Logic and Practice of Programming (LPOP)",
+      "url": "https://arxiv.org/abs/2612.49312",
+      "source": "arXiv - Artificial Intelligence",
+      "source_id": "arxiv_ai",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2027-01-02T05:00:00+00:00",
+      "category": "Trustworthy AI",
+      "categories": [
+        "Trustworthy AI"
+      ],
+      "tags": [
+        "Trustworthy AI"
+      ],
+      "excerpt": "This proceedings contains abstracts and position papers for the work presented at the fifth Logic and Practice of Programming (LPOP) Workshop. The workshop was held in Lisbon, Portugal, on July 25, 2026, in conjunction with the Federated Logic Conference (FLOC). The focus of this workshop is Rigorous Knowledge and Efficient Queries for Trustworthy AI, with invited talks by Carla Gomes,…",
+      "authors": [
+        "David S. Warren, Joost Vennekens, Simon Vandevelde, Yanhong A. Liu"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.49312",
+      "relevance_score": 78.7,
+      "freshness_score": 100.0,
+      "priority_score": 75.8,
+      "priority_label": "Relevant",
+      "rank": 39
+    },
+    {
+      "id": "20e33aa43fddb9df9dbd",
+      "title": "Localizing Numerical Failure Modes in Large Language Model-Based Fault Diagnosis for Predictive Maintenance: A Step-Level Evaluation Across Models",
+      "url": "https://arxiv.org/abs/2612.50131",
+      "source": "arXiv - Machine Learning",
+      "source_id": "arxiv_ml",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2027-01-02T05:00:00+00:00",
+      "category": "Foundation Models",
+      "categories": [
+        "Foundation Models"
+      ],
+      "tags": [
+        "Foundation Models",
+        "LLM",
+        "Evaluation",
+        "Reasoning"
+      ],
+      "excerpt": "Large language models (LLMs) are increasingly proposed as diagnostic assistants in industrial automation, yet their ability to execute deterministic physical rules remains insufficiently evaluated at the reasoning-step level. This study addresses fine-grained fault diagnosis using the AI4I 2020 benchmark dataset, covering five machine failure modes with differing arithmetic complexity.…",
+      "authors": [
+        "A. F. M. Farhad, Sukanta Nath, Dipta Dhar, Md Sadman Hafiz"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.50131",
+      "relevance_score": 73.8,
+      "freshness_score": 100.0,
+      "priority_score": 75.4,
+      "priority_label": "Relevant",
+      "rank": 62
+    },
+    {
+      "id": "9913d093ebe657cca663",
+      "title": "LDIS: Efficient Long-Context Training Data Synthesis via Interleaved Study",
+      "url": "https://arxiv.org/abs/2612.49969",
+      "source": "arXiv - Machine Learning",
+      "source_id": "arxiv_ml",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2027-01-02T05:00:00+00:00",
+      "category": "AI4Education",
+      "categories": [
+        "AI4Education",
+        "Foundation Models"
+      ],
+      "tags": [
+        "AI4Education",
+        "LLM",
+        "Education"
+      ],
+      "excerpt": "Long-context modeling enables large language models to process complete documents, code repositories, and extended interaction histories. However, natural text provides sparse supervision for long-range dependencies, while recent hybrid models further face additional constraints from finite memory capacity. We propose Long-context training Data synthesis via Interleaved Study (LDIS): A…",
+      "authors": [
+        "Miao Lu, Zhiding Yu, Jose Blanchet, Oreste Villa, Yaosheng Fu"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.49969",
+      "relevance_score": 72.2,
+      "freshness_score": 100.0,
+      "priority_score": 73.8,
+      "priority_label": "Relevant",
+      "rank": 115
+    },
+    {
+      "id": "c6249ba74516313e2c04",
+      "title": "Verifiable State-Machine Plans for Small Language Model Agents",
+      "url": "https://arxiv.org/abs/2612.49260",
+      "source": "arXiv - Artificial Intelligence",
+      "source_id": "arxiv_ai",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2027-01-02T05:00:00+00:00",
+      "category": "Trustworthy AI",
+      "categories": [
+        "Trustworthy AI"
+      ],
+      "tags": [
+        "Trustworthy AI",
+        "LLM",
+        "Reasoning",
+        "Hardware"
+      ],
+      "excerpt": "Language-model agents usually perform tool calls sequentially. Each call appends to the context, and each decision is a new chance to err, with no way to inspect the agent's reasoning before it acts. We study an alternative in which the model writes its tool calls as a state machine. The plan language has a finite set of states, with one tool call per state and no mutable variables. A…",
+      "authors": [
+        "Ahmed Elsheikh, Zachary Land, Ahmed Samir, Rem Collier, Omar Bayomie"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.49260",
+      "relevance_score": 78.7,
+      "freshness_score": 100.0,
+      "priority_score": 75.8,
+      "priority_label": "Relevant",
+      "rank": 40
+    },
+    {
+      "id": "66acf1339621f25e1cac",
+      "title": "A Tale of Two Centers: Understanding and Improving Reward Fine-Tuning of Flow Models",
+      "url": "https://arxiv.org/abs/2612.49175",
+      "source": "arXiv - Machine Learning",
+      "source_id": "arxiv_ml",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2027-01-02T05:00:00+00:00",
+      "category": "AI Policy & Governance",
+      "categories": [
+        "AI Policy & Governance"
+      ],
+      "tags": [
+        "AI Policy & Governance",
+        "Regulation"
+      ],
+      "excerpt": "Reward-based fine-tuning is central to aligning flow models and few-step models, improving their performance on downstream tasks. Practical use requires support for rollouts with classifier-free guidance (CFG), off-policy rollouts, and few-step models. CFG substantially improves sample quality, off-policy training allows multiple updates on the same samples, and few-step models enable…",
+      "authors": [
+        "Jaemoo Choi, Wei Guo, Molei Tao, Arash Vahdat, Julius Berner, Yongxin Chen"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.49175",
+      "relevance_score": 59.0,
+      "freshness_score": 100.0,
+      "priority_score": 71.2,
+      "priority_label": "Relevant",
+      "rank": 183
+    },
+    {
+      "id": "66c4b0cbe14a9ea820fa",
+      "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+      "url": "https://arxiv.org/abs/2612.49335",
+      "source": "arXiv - Artificial Intelligence",
+      "source_id": "arxiv_ai",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2027-01-02T05:00:00+00:00",
+      "category": "Foundation Models",
+      "categories": [
+        "Foundation Models"
+      ],
+      "tags": [
+        "Foundation Models",
+        "LLM",
+        "Education",
+        "Reasoning"
+      ],
+      "excerpt": "Deploying a tool-using LLM agent on an edge device means lossy cuts at every layer, from control flow and prompts to weights, reasoning, model and decoder, and the losses are behavioral: an unrequested write or a wrong recipient is invisible to perplexity, throughput and often aggregate accuracy. We present Assayer, an agent compiler whose passes span six layers and whose builds ship…",
+      "authors": [
+        "Agastya Seth, Yash Tomar, Sehej Jain"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [
+        "https://arxiv.org/icons/licenses/by-4.0.png",
+        "https://arxiv.org/static/browse/0.3.4/images/icons/social/bibsonomy.png",
+        "https://arxiv.org/static/browse/0.3.4/images/icons/social/reddit.png"
+      ],
+      "arxiv_id": "2612.49335",
+      "relevance_score": 73.8,
+      "freshness_score": 100.0,
+      "priority_score": 75.9,
+      "priority_label": "Relevant",
+      "rank": 33
+    },
+    {
+      "id": "49792e014634c059b3d0",
+      "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+      "url": "https://arxiv.org/abs/2612.49247",
+      "source": "arXiv - Artificial Intelligence",
+      "source_id": "arxiv_ai",
+      "source_class": "Research Preprint",
+      "source_tier": 2,
+      "content_type": "Preprint",
+      "publication_status": "Preprint",
+      "date": "2027-01-02T05:00:00+00:00",
+      "category": "AI Agents",
+      "categories": [
+        "AI Agents",
+        "Trustworthy AI"
+      ],
+      "tags": [
+        "AI Agents",
+        "Agents",
+        "Regulation"
+      ],
+      "excerpt": "Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art. 12), protect them against tampering and deletion (DORA), erase personal data on request (GDPR Art. 17), keep people in control of the agents (AI Act Art. 14), and report incidents on fixed clocks. This paper evaluates every core feature of ZizkaDB, an agent-native…",
+      "authors": [
+        "Mir Arshad Ali Talpur"
+      ],
+      "venue": "",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "arxiv_id": "2612.49247",
+      "relevance_score": 73.8,
+      "freshness_score": 100.0,
+      "priority_score": 75.6,
+      "priority_label": "Relevant",
+      "rank": 51
+    },
     {
       "id": "ffb87b54e971492fd0a8",
       "title": "StrayKeys: Counterfactual Analysis of Policy-Grounded Credential Disclosure in Language Model Agents",
@@ -38,8 +358,8 @@
       ],
       "arxiv_id": "2612.49931",
       "relevance_score": 73.8,
-      "freshness_score": 100.0,
-      "priority_score": 77.2,
+      "freshness_score": 94.0,
+      "priority_score": 75.9,
       "priority_label": "Relevant",
       "rank": 34
     },
@@ -72,8 +392,8 @@
       "images": [],
       "arxiv_id": "2612.50619",
       "relevance_score": 73.8,
-      "freshness_score": 100.0,
-      "priority_score": 76.2,
+      "freshness_score": 94.0,
+      "priority_score": 74.8,
       "priority_label": "Relevant",
       "rank": 55
     },
@@ -107,8 +427,8 @@
       "images": [],
       "arxiv_id": "2612.49932",
       "relevance_score": 78.7,
-      "freshness_score": 100.0,
-      "priority_score": 75.8,
+      "freshness_score": 94.0,
+      "priority_score": 74.5,
       "priority_label": "Relevant",
       "rank": 64
     },
@@ -148,8 +468,8 @@
       ],
       "arxiv_id": "2612.49350",
       "relevance_score": 82.0,
-      "freshness_score": 100.0,
-      "priority_score": 78.6,
+      "freshness_score": 94.0,
+      "priority_score": 77.3,
       "priority_label": "Relevant",
       "rank": 21
     },
@@ -186,8 +506,8 @@
       ],
       "arxiv_id": "2612.49405",
       "relevance_score": 82.0,
-      "freshness_score": 100.0,
-      "priority_score": 78.6,
+      "freshness_score": 94.0,
+      "priority_score": 77.3,
       "priority_label": "Relevant",
       "rank": 22
     },
@@ -224,8 +544,8 @@
       ],
       "arxiv_id": "2612.49639",
       "relevance_score": 78.7,
-      "freshness_score": 100.0,
-      "priority_score": 77.6,
+      "freshness_score": 94.0,
+      "priority_score": 76.3,
       "priority_label": "Relevant",
       "rank": 30
     },
@@ -260,8 +580,8 @@
       ],
       "arxiv_id": "2612.49603",
       "relevance_score": 78.7,
-      "freshness_score": 100.0,
-      "priority_score": 77.0,
+      "freshness_score": 94.0,
+      "priority_score": 75.7,
       "priority_label": "Relevant",
       "rank": 39
     },
@@ -298,8 +618,8 @@
       ],
       "arxiv_id": "2612.49470",
       "relevance_score": 82.0,
-      "freshness_score": 100.0,
-      "priority_score": 76.8,
+      "freshness_score": 94.0,
+      "priority_score": 75.5,
       "priority_label": "Relevant",
       "rank": 40
     },
@@ -331,8 +651,8 @@
       "images": [],
       "arxiv_id": "2612.50914",
       "relevance_score": 73.8,
-      "freshness_score": 100.0,
-      "priority_score": 76.2,
+      "freshness_score": 94.0,
+      "priority_score": 74.8,
       "priority_label": "Relevant",
       "rank": 51
     },
@@ -367,8 +687,8 @@
       "images": [],
       "arxiv_id": "2612.50152",
       "relevance_score": 73.8,
-      "freshness_score": 100.0,
-      "priority_score": 76.2,
+      "freshness_score": 94.0,
+      "priority_score": 74.8,
       "priority_label": "Relevant",
       "rank": 52
     },
@@ -401,8 +721,8 @@
       "images": [],
       "arxiv_id": "2612.49628",
       "relevance_score": 78.7,
-      "freshness_score": 100.0,
-      "priority_score": 75.8,
+      "freshness_score": 94.0,
+      "priority_score": 74.5,
       "priority_label": "Relevant",
       "rank": 65
     },
@@ -442,8 +762,8 @@
       ],
       "arxiv_id": "2612.49900",
       "relevance_score": 78.7,
-      "freshness_score": 100.0,
-      "priority_score": 77.1,
+      "freshness_score": 94.0,
+      "priority_score": 75.8,
       "priority_label": "Relevant",
       "rank": 32
     },
@@ -480,8 +800,8 @@
       ],
       "arxiv_id": "2612.50016",
       "relevance_score": 82.0,
-      "freshness_score": 100.0,
-      "priority_score": 78.6,
+      "freshness_score": 94.0,
+      "priority_score": 77.3,
       "priority_label": "Relevant",
       "rank": 23
     },
@@ -518,8 +838,8 @@
       ],
       "arxiv_id": "2612.50256",
       "relevance_score": 82.0,
-      "freshness_score": 100.0,
-      "priority_score": 77.8,
+      "freshness_score": 94.0,
+      "priority_score": 76.5,
       "priority_label": "Relevant",
       "rank": 27
     },
@@ -558,8 +878,8 @@
       ],
       "arxiv_id": "2612.49532",
       "relevance_score": 73.8,
-      "freshness_score": 100.0,
-      "priority_score": 77.2,
+      "freshness_score": 94.0,
+      "priority_score": 75.9,
       "priority_label": "Relevant",
       "rank": 33
     },
@@ -599,8 +919,8 @@
       ],
       "arxiv_id": "2612.51073",
       "relevance_score": 73.8,
-      "freshness_score": 100.0,
-      "priority_score": 77.2,
+      "freshness_score": 94.0,
+      "priority_score": 75.9,
       "priority_label": "Relevant",
       "rank": 35
     },
@@ -642,8 +962,8 @@
       ],
       "arxiv_id": "2612.50182",
       "relevance_score": 82.0,
-      "freshness_score": 100.0,
-      "priority_score": 76.8,
+      "freshness_score": 94.0,
+      "priority_score": 75.5,
       "priority_label": "Relevant",
       "rank": 41
     },
@@ -681,8 +1001,8 @@
       ],
       "arxiv_id": "2612.49380",
       "relevance_score": 78.7,
-      "freshness_score": 100.0,
-      "priority_score": 76.8,
+      "freshness_score": 94.0,
+      "priority_score": 75.5,
       "priority_label": "Relevant",
       "rank": 42
     },
@@ -717,8 +1037,8 @@
       "images": [],
       "arxiv_id": "2612.49577",
       "relevance_score": 82.0,
-      "freshness_score": 100.0,
-      "priority_score": 76.8,
+      "freshness_score": 94.0,
+      "priority_score": 75.5,
       "priority_label": "Relevant",
       "rank": 43
     },
@@ -751,8 +1071,8 @@
       "images": [],
       "arxiv_id": "2609.16032",
       "relevance_score": 82.0,
-      "freshness_score": 100.0,
-      "priority_score": 76.8,
+      "freshness_score": 94.0,
+      "priority_score": 75.5,
       "priority_label": "Relevant",
       "rank": 44
     },
@@ -786,8 +1106,8 @@
       "images": [],
       "arxiv_id": "2612.49288",
       "relevance_score": 73.8,
-      "freshness_score": 100.0,
-      "priority_score": 76.2,
+      "freshness_score": 94.0,
+      "priority_score": 74.8,
       "priority_label": "Relevant",
       "rank": 53
     },
@@ -821,8 +1141,8 @@
       "images": [],
       "arxiv_id": "2612.50197",
       "relevance_score": 73.8,
-      "freshness_score": 100.0,
-      "priority_score": 76.2,
+      "freshness_score": 94.0,
+      "priority_score": 74.8,
       "priority_label": "Relevant",
       "rank": 56
     },
@@ -858,8 +1178,8 @@
       "images": [],
       "arxiv_id": "2612.49310",
       "relevance_score": 59.0,
-      "freshness_score": 100.0,
-      "priority_score": 71.6,
+      "freshness_score": 94.0,
+      "priority_score": 70.3,
       "priority_label": "Relevant",
       "rank": 171
     },
@@ -894,8 +1214,8 @@
       "images": [],
       "arxiv_id": "2612.50052",
       "relevance_score": 82.0,
-      "freshness_score": 100.0,
-      "priority_score": 76.8,
+      "freshness_score": 94.0,
+      "priority_score": 75.5,
       "priority_label": "Relevant",
       "rank": 45
     },
@@ -934,8 +1254,8 @@
       "images": [],
       "arxiv_id": "2612.49210",
       "relevance_score": 73.8,
-      "freshness_score": 100.0,
-      "priority_score": 76.2,
+      "freshness_score": 94.0,
+      "priority_score": 74.8,
       "priority_label": "Relevant",
       "rank": 57
     },
@@ -968,8 +1288,8 @@
       "images": [],
       "arxiv_id": "2612.49845",
       "relevance_score": 72.2,
-      "freshness_score": 100.0,
-      "priority_score": 73.8,
+      "freshness_score": 94.0,
+      "priority_score": 72.5,
       "priority_label": "Relevant",
       "rank": 103
     },
@@ -1005,9 +1325,9 @@
       "images": [],
       "arxiv_id": "2612.49873",
       "relevance_score": 59.0,
-      "freshness_score": 100.0,
-      "priority_score": 71.2,
-      "priority_label": "Relevant",
+      "freshness_score": 94.0,
+      "priority_score": 69.9,
+      "priority_label": "Latest",
       "rank": 140
     },
     {
@@ -1040,8 +1360,8 @@
       "images": [],
       "arxiv_id": "2612.49356",
       "relevance_score": 78.7,
-      "freshness_score": 100.0,
-      "priority_score": 77.6,
+      "freshness_score": 94.0,
+      "priority_score": 76.3,
       "priority_label": "Relevant",
       "rank": 58
     },
@@ -1079,8 +1399,8 @@
       ],
       "arxiv_id": "2612.50213",
       "relevance_score": 73.8,
-      "freshness_score": 100.0,
-      "priority_score": 77.2,
+      "freshness_score": 94.0,
+      "priority_score": 75.9,
       "priority_label": "Relevant",
       "rank": 36
     },
@@ -1113,8 +1433,8 @@
       "images": [],
       "arxiv_id": "2103.09697",
       "relevance_score": 78.7,
-      "freshness_score": 100.0,
-      "priority_score": 79.6,
+      "freshness_score": 94.0,
+      "priority_score": 78.3,
       "priority_label": "Relevant",
       "rank": 38
     },
@@ -1150,8 +1470,8 @@
       "images": [],
       "arxiv_id": "2510.01666",
       "relevance_score": 82.0,
-      "freshness_score": 100.0,
-      "priority_score": 76.8,
+      "freshness_score": 94.0,
+      "priority_score": 75.5,
       "priority_label": "Relevant",
       "rank": 46
     },
@@ -1187,8 +1507,8 @@
       "images": [],
       "arxiv_id": "2612.49664",
       "relevance_score": 78.7,
-      "freshness_score": 100.0,
-      "priority_score": 76.8,
+      "freshness_score": 94.0,
+      "priority_score": 75.5,
       "priority_label": "Relevant",
       "rank": 58
     },
@@ -1223,8 +1543,8 @@
       "images": [],
       "arxiv_id": "2612.49912",
       "relevance_score": 65.6,
-      "freshness_score": 100.0,
-      "priority_score": 74.7,
+      "freshness_score": 94.0,
+      "priority_score": 73.4,
       "priority_label": "Relevant",
       "rank": 88
     },
@@ -1257,8 +1577,8 @@
       "images": [],
       "arxiv_id": "2612.49296",
       "relevance_score": 65.6,
-      "freshness_score": 100.0,
-      "priority_score": 73.7,
+      "freshness_score": 94.0,
+      "priority_score": 72.4,
       "priority_label": "Relevant",
       "rank": 115
     },
@@ -1293,8 +1613,8 @@
       "images": [],
       "arxiv_id": "2612.50336",
       "relevance_score": 59.0,
-      "freshness_score": 100.0,
-      "priority_score": 69.9,
+      "freshness_score": 94.0,
+      "priority_score": 68.6,
       "priority_label": "Latest",
       "rank": 156
     },
@@ -1327,8 +1647,8 @@
       "images": [],
       "arxiv_id": "2612.51058",
       "relevance_score": 59.0,
-      "freshness_score": 100.0,
-      "priority_score": 71.7,
+      "freshness_score": 94.0,
+      "priority_score": 70.4,
       "priority_label": "Relevant",
       "rank": 183
     },
@@ -1366,8 +1686,8 @@
       ],
       "arxiv_id": "2612.50494",
       "relevance_score": 73.8,
-      "freshness_score": 100.0,
-      "priority_score": 78.4,
+      "freshness_score": 94.0,
+      "priority_score": 77.0,
       "priority_label": "Relevant",
       "rank": 25
     },
@@ -1401,8 +1721,8 @@
       "images": [],
       "arxiv_id": "2604.12239",
       "relevance_score": 78.7,
-      "freshness_score": 100.0,
-      "priority_score": 77.6,
+      "freshness_score": 94.0,
+      "priority_score": 76.3,
       "priority_label": "Relevant",
       "rank": 60
     },
@@ -1435,8 +1755,8 @@
       "images": [],
       "arxiv_id": "2612.50230",
       "relevance_score": 78.7,
-      "freshness_score": 100.0,
-      "priority_score": 75.8,
+      "freshness_score": 94.0,
+      "priority_score": 74.5,
       "priority_label": "Relevant",
       "rank": 66
     },
@@ -1472,8 +1792,8 @@
       "images": [],
       "arxiv_id": "2612.50598",
       "relevance_score": 59.0,
-      "freshness_score": 100.0,
-      "priority_score": 69.9,
+      "freshness_score": 94.0,
+      "priority_score": 68.6,
       "priority_label": "Latest",
       "rank": 157
     },
@@ -1509,8 +1829,8 @@
       "images": [],
       "arxiv_id": "2612.49911",
       "relevance_score": 59.0,
-      "freshness_score": 100.0,
-      "priority_score": 71.7,
+      "freshness_score": 94.0,
+      "priority_score": 70.4,
       "priority_label": "Relevant",
       "rank": 168
     },
@@ -1545,8 +1865,8 @@
       "images": [],
       "arxiv_id": "2612.50755",
       "relevance_score": 73.8,
-      "freshness_score": 100.0,
-      "priority_score": 76.2,
+      "freshness_score": 94.0,
+      "priority_score": 74.8,
       "priority_label": "Relevant",
       "rank": 54
     },
@@ -1580,8 +1900,8 @@
       "images": [],
       "arxiv_id": "2612.50642",
       "relevance_score": 65.6,
-      "freshness_score": 100.0,
-      "priority_score": 74.7,
+      "freshness_score": 94.0,
+      "priority_score": 73.4,
       "priority_label": "Relevant",
       "rank": 89
     },
@@ -1616,8 +1936,8 @@
       "images": [],
       "arxiv_id": "2612.50651",
       "relevance_score": 65.6,
-      "freshness_score": 100.0,
-      "priority_score": 74.7,
+      "freshness_score": 94.0,
+      "priority_score": 73.4,
       "priority_label": "Relevant",
       "rank": 90
     },
@@ -1653,8 +1973,8 @@
       "images": [],
       "arxiv_id": "2612.49881",
       "relevance_score": 65.6,
-      "freshness_score": 100.0,
-      "priority_score": 73.7,
+      "freshness_score": 94.0,
+      "priority_score": 72.4,
       "priority_label": "Relevant",
       "rank": 106
     },
@@ -1686,8 +2006,8 @@
       "images": [],
       "arxiv_id": "2612.50218",
       "relevance_score": 59.0,
-      "freshness_score": 100.0,
-      "priority_score": 69.9,
+      "freshness_score": 94.0,
+      "priority_score": 68.6,
       "priority_label": "Latest",
       "rank": 180
     },
@@ -1722,8 +2042,8 @@
       "images": [],
       "arxiv_id": "2612.49363",
       "relevance_score": 73.8,
-      "freshness_score": 100.0,
-      "priority_score": 76.2,
+      "freshness_score": 94.0,
+      "priority_score": 74.8,
       "priority_label": "Relevant",
       "rank": 54
     },
@@ -1757,8 +2077,8 @@
       "images": [],
       "arxiv_id": "2612.50015",
       "relevance_score": 78.7,
-      "freshness_score": 100.0,
-      "priority_score": 75.8,
+      "freshness_score": 94.0,
+      "priority_score": 74.5,
       "priority_label": "Relevant",
       "rank": 67
     },
@@ -1793,8 +2113,8 @@
       "images": [],
       "arxiv_id": "2612.49308",
       "relevance_score": 65.6,
-      "freshness_score": 100.0,
-      "priority_score": 73.7,
+      "freshness_score": 94.0,
+      "priority_score": 72.4,
       "priority_label": "Relevant",
       "rank": 107
     },
@@ -1829,8 +2149,8 @@
       "images": [],
       "arxiv_id": "2612.51117",
       "relevance_score": 73.8,
-      "freshness_score": 100.0,
-      "priority_score": 76.2,
+      "freshness_score": 94.0,
+      "priority_score": 74.8,
       "priority_label": "Relevant",
       "rank": 59
     },
@@ -1863,8 +2183,8 @@
       "images": [],
       "arxiv_id": "2106.10718",
       "relevance_score": 78.7,
-      "freshness_score": 100.0,
-      "priority_score": 78.4,
+      "freshness_score": 94.0,
+      "priority_score": 77.1,
       "priority_label": "Relevant",
       "rank": 62
     },
@@ -1901,8 +2221,8 @@
       ],
       "arxiv_id": "2612.50905",
       "relevance_score": 73.8,
-      "freshness_score": 100.0,
-      "priority_score": 77.2,
+      "freshness_score": 94.0,
+      "priority_score": 75.9,
       "priority_label": "Relevant",
       "rank": 37
     },
@@ -1935,8 +2255,8 @@
       "images": [],
       "arxiv_id": "2612.51007",
       "relevance_score": 78.7,
-      "freshness_score": 100.0,
-      "priority_score": 77.6,
+      "freshness_score": 94.0,
+      "priority_score": 76.3,
       "priority_label": "Relevant",
       "rank": 79
     },
@@ -1972,8 +2292,8 @@
       "images": [],
       "arxiv_id": "2612.49553",
       "relevance_score": 59.0,
-      "freshness_score": 100.0,
-      "priority_score": 69.9,
+      "freshness_score": 94.0,
+      "priority_score": 68.6,
       "priority_label": "Latest",
       "rank": 171
     },
@@ -2012,10 +2332,102 @@
       "pmid": "43263559",
       "doi": "10.1016/j.beth.2026.07.004",
       "relevance_score": 78.7,
-      "freshness_score": 100.0,
-      "priority_score": 84.3,
+      "freshness_score": 94.0,
+      "priority_score": 83.0,
       "priority_label": "High relevance",
       "rank": 2
+    },
+    {
+      "id": "696475c5e883a303f8ae",
+      "title": "FIMR-Net: A Traceable Deep Learning Framework for Risk Stratification of Gastric Antral Intestinal Metaplasia from FOLH1 Immunohistochemistry Whole-Slide Images.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43265416",
+      "source": "PubMed - Medical AI",
+      "source_id": "pubmed_medical_ai",
+      "source_class": "Biomedical Index",
+      "source_tier": 1,
+      "content_type": "Biomedical",
+      "publication_status": "Journal Article",
+      "date": "2027-01-01T00:00:00+00:00",
+      "category": "Trustworthy AI",
+      "categories": [
+        "Trustworthy AI",
+        "Medical AI"
+      ],
+      "tags": [
+        "Trustworthy AI",
+        "Evaluation",
+        "Medical",
+        "Vision"
+      ],
+      "excerpt": "Gastric intestinal metaplasia is a precancerous lesion of gastric cancer (GC), and accurate risk stratification is a critical step in reducing gastric cancer mortality. Folate hydrolase 1 (FOLH1) is a key biomarker for risk stratification of gastric antral intestinal metaplasia (GAIM), yet its immunohistochemical (IHC) interpretation remains dependent on the pathologist's experience.…",
+      "authors": [
+        "Xiaofei Guo",
+        "Yiming Xu",
+        "Jianpeng Wang",
+        "Weixun Zhou",
+        "Jianqi Bai",
+        "Yuan Wang",
+        "Qin Ouyang",
+        "Hongmei Su"
+      ],
+      "venue": "IEEE journal of biomedical and health informatics",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "pmid": "43265416",
+      "doi": "10.1109/JBHI.2026.3769769",
+      "relevance_score": 78.7,
+      "freshness_score": 94.0,
+      "priority_score": 81.8,
+      "priority_label": "High relevance",
+      "rank": 8
+    },
+    {
+      "id": "5886b2e3b5a51fcb71c2",
+      "title": "Dataset and Benchmark for Vascular and Pigmentary Diseases with SAM Fine-tuning.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43265414",
+      "source": "PubMed - Medical AI",
+      "source_id": "pubmed_medical_ai",
+      "source_class": "Biomedical Index",
+      "source_tier": 1,
+      "content_type": "Biomedical",
+      "publication_status": "Journal Article",
+      "date": "2027-01-01T00:00:00+00:00",
+      "category": "Medical Imaging",
+      "categories": [
+        "Medical Imaging",
+        "Medical AI",
+        "Foundation Models"
+      ],
+      "tags": [
+        "Medical Imaging",
+        "Evaluation",
+        "Medical",
+        "Imaging",
+        "Vision"
+      ],
+      "excerpt": "Vascular and pigmentary diseases (VPD) are often misdiagnosed in clinical practice due to their highly similar appearances and vastly different prognoses and treatment approaches. The current main challenge lies in accurately identifying the category and location of the VPD. However, limited annotated clinical-image data and suboptimal image-analysis methods hinder comprehensive…",
+      "authors": [
+        "Jiaming Liu",
+        "Jiale Lei",
+        "Haifeng Tang",
+        "Yize Zhang",
+        "Gang Ma",
+        "Yajing Qiu",
+        "Xiaoxi Lin",
+        "Linghe Kong"
+      ],
+      "venue": "IEEE journal of biomedical and health informatics",
+      "manual": false,
+      "related": [],
+      "images": [],
+      "pmid": "43265414",
+      "doi": "10.1109/JBHI.2026.3770179",
+      "relevance_score": 82.0,
+      "freshness_score": 94.0,
+      "priority_score": 83.8,
+      "priority_label": "High relevance",
+      "rank": 1
     },
     {
       "id": "3d25fa26940f1514e87f",
@@ -2050,8 +2462,8 @@
       "pmid": "43263630",
       "doi": "10.1111/1756-185x.71026",
       "relevance_score": 78.7,
-      "freshness_score": 100.0,
-      "priority_score": 83.1,
+      "freshness_score": 94.0,
+      "priority_score": 81.8,
       "priority_label": "High relevance",
       "rank": 10
     }
